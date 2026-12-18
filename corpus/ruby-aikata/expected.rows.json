@@ -16,33 +16,41 @@
           "content": {
             "tag": "div",
             "data": {
-              "sp": "sections"
+              "sp": "blocks"
             },
             "content": [
               {
                 "tag": "div",
                 "data": {
-                  "sp": "section"
+                  "sp": "meaning"
                 },
                 "content": [
                   {
                     "tag": "div",
                     "data": {
-                      "sp": "definition"
+                      "sp": "meaning-head"
                     },
                     "content": [
-                      "〔歌舞伎の〕a samisen accompaniment (to a Kabuki recitative); 〔謡曲の",
                       {
-                        "tag": "ruby",
+                        "tag": "div",
+                        "data": {
+                          "sp": "definition"
+                        },
                         "content": [
-                          "囃子方",
+                          "〔歌舞伎の〕a samisen accompaniment (to a Kabuki recitative); 〔謡曲の",
                           {
-                            "tag": "rt",
-                            "content": "はやしかた"
-                          }
+                            "tag": "ruby",
+                            "content": [
+                              "囃子方",
+                              {
+                                "tag": "rt",
+                                "content": "はやしかた"
+                              }
+                            ]
+                          },
+                          "〕an accompaniment (to a Noh chant)"
                         ]
-                      },
-                      "〕an accompaniment (to a Noh chant)"
+                      }
                     ]
                   }
                 ]

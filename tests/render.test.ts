@@ -38,7 +38,12 @@ void describe('structured content', () => {
     const json = JSON.stringify(sc);
     assert.equal(json.includes('"style"'), false);
     assert.equal(json.includes('"sp":"entry"'), true);
+    assert.equal(json.includes('"sp":"blocks"'), true);
+    assert.equal(json.includes('"sp":"sense"'), true);
+    assert.equal(json.includes('"sp":"sense-head"'), true);
+    assert.equal(json.includes('"sp":"sense-body"'), true);
     assert.equal(json.includes('"sp":"numeral"'), true);
+    assert.equal(json.includes('"sp":"meaning"'), true);
     assert.equal(json.includes('"sp":"index"'), true);
     assert.equal(json.includes('"sp":"example"'), true);
   });

@@ -16,159 +16,177 @@
           "content": {
             "tag": "div",
             "data": {
-              "sp": "sections"
+              "sp": "blocks"
             },
             "content": [
               {
                 "tag": "div",
                 "data": {
-                  "sp": "section"
+                  "sp": "sense"
                 },
                 "content": [
                   {
                     "tag": "div",
                     "data": {
-                      "sp": "section-head"
-                    },
-                    "content": {
-                      "tag": "span",
-                      "data": {
-                        "sp": "numeral"
-                      },
-                      "content": "I"
-                    }
-                  },
-                  {
-                    "tag": "ol",
-                    "data": {
-                      "sp": "meanings"
+                      "sp": "sense-head"
                     },
                     "content": [
                       {
-                        "tag": "li",
+                        "tag": "span",
+                        "data": {
+                          "sp": "numeral"
+                        },
+                        "content": "I"
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "div",
+                    "data": {
+                      "sp": "sense-body"
+                    },
+                    "content": [
+                      {
+                        "tag": "div",
                         "data": {
                           "sp": "meaning"
                         },
                         "content": [
                           {
-                            "tag": "span",
+                            "tag": "div",
                             "data": {
-                              "sp": "index"
+                              "sp": "meaning-head"
                             },
-                            "content": "1"
+                            "content": [
+                              {
+                                "tag": "span",
+                                "data": {
+                                  "sp": "index"
+                                },
+                                "content": "1"
+                              },
+                              {
+                                "tag": "div",
+                                "data": {
+                                  "sp": "definition"
+                                },
+                                "content": [
+                                  "〔上にかぶせる〕cover"
+                                ]
+                              }
+                            ]
                           },
                           {
                             "tag": "div",
                             "data": {
-                              "sp": "definition"
-                            },
-                            "content": [
-                              "〔上にかぶせる〕cover"
-                            ]
-                          },
-                          {
-                            "tag": "ul",
-                            "data": {
-                              "sp": "examples"
+                              "sp": "meaning-body"
                             },
                             "content": [
                               {
-                                "tag": "li",
+                                "tag": "ol",
                                 "data": {
-                                  "sp": "example"
+                                  "sp": "examples"
                                 },
                                 "content": [
                                   {
-                                    "tag": "div",
+                                    "tag": "li",
                                     "data": {
-                                      "sp": "ex-jp"
-                                    },
-                                    "content": [
-                                      "雪が地面を覆った"
-                                    ]
-                                  },
-                                  {
-                                    "tag": "div",
-                                    "data": {
-                                      "sp": "ex-en"
-                                    },
-                                    "content": [
-                                      "Snow ",
-                                      {
-                                        "tag": "span",
-                                        "data": {
-                                          "sp": "emph"
-                                        },
-                                        "content": "covered"
-                                      },
-                                      " the ground."
-                                    ]
-                                  }
-                                ]
-                              },
-                              {
-                                "tag": "li",
-                                "data": {
-                                  "sp": "example"
-                                },
-                                "content": [
-                                  {
-                                    "tag": "div",
-                                    "data": {
-                                      "sp": "ex-jp"
-                                    },
-                                    "content": [
-                                      "ベールで顔を被う"
-                                    ]
-                                  },
-                                  {
-                                    "tag": "div",
-                                    "data": {
-                                      "sp": "ex-en"
+                                      "sp": "example"
                                     },
                                     "content": [
                                       {
-                                        "tag": "span",
+                                        "tag": "div",
                                         "data": {
-                                          "sp": "emph"
+                                          "sp": "ex-jp"
                                         },
-                                        "content": "veil one's"
+                                        "content": [
+                                          "雪が地面を覆った"
+                                        ]
                                       },
-                                      " face ／",
                                       {
-                                        "tag": "span",
+                                        "tag": "div",
                                         "data": {
-                                          "sp": "emph"
+                                          "sp": "ex-en"
                                         },
-                                        "content": "cover one's"
-                                      },
-                                      " face with a veil"
-                                    ]
-                                  }
-                                ]
-                              },
-                              {
-                                "tag": "li",
-                                "data": {
-                                  "sp": "example"
-                                },
-                                "content": [
-                                  {
-                                    "tag": "div",
-                                    "data": {
-                                      "sp": "ex-jp"
-                                    },
-                                    "content": [
-                                      "目を覆う惨状であった"
+                                        "content": [
+                                          "Snow ",
+                                          {
+                                            "tag": "span",
+                                            "data": {
+                                              "sp": "emph"
+                                            },
+                                            "content": "covered"
+                                          },
+                                          " the ground."
+                                        ]
+                                      }
                                     ]
                                   },
                                   {
-                                    "tag": "div",
+                                    "tag": "li",
                                     "data": {
-                                      "sp": "ex-en"
+                                      "sp": "example"
                                     },
                                     "content": [
-                                      "I could hardly bear to look at the scene of the disaster."
+                                      {
+                                        "tag": "div",
+                                        "data": {
+                                          "sp": "ex-jp"
+                                        },
+                                        "content": [
+                                          "ベールで顔を被う"
+                                        ]
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "data": {
+                                          "sp": "ex-en"
+                                        },
+                                        "content": [
+                                          {
+                                            "tag": "span",
+                                            "data": {
+                                              "sp": "emph"
+                                            },
+                                            "content": "veil one's"
+                                          },
+                                          " face ／",
+                                          {
+                                            "tag": "span",
+                                            "data": {
+                                              "sp": "emph"
+                                            },
+                                            "content": "cover one's"
+                                          },
+                                          " face with a veil"
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "li",
+                                    "data": {
+                                      "sp": "example"
+                                    },
+                                    "content": [
+                                      {
+                                        "tag": "div",
+                                        "data": {
+                                          "sp": "ex-jp"
+                                        },
+                                        "content": [
+                                          "目を覆う惨状であった"
+                                        ]
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "data": {
+                                          "sp": "ex-en"
+                                        },
+                                        "content": [
+                                          "I could hardly bear to look at the scene of the disaster."
+                                        ]
+                                      }
                                     ]
                                   }
                                 ]
@@ -178,63 +196,79 @@
                         ]
                       },
                       {
-                        "tag": "li",
+                        "tag": "div",
                         "data": {
                           "sp": "meaning"
                         },
                         "content": [
                           {
-                            "tag": "span",
+                            "tag": "div",
                             "data": {
-                              "sp": "index"
+                              "sp": "meaning-head"
                             },
-                            "content": "2"
+                            "content": [
+                              {
+                                "tag": "span",
+                                "data": {
+                                  "sp": "index"
+                                },
+                                "content": "2"
+                              },
+                              {
+                                "tag": "div",
+                                "data": {
+                                  "sp": "definition"
+                                },
+                                "content": [
+                                  "〔一面に広がる〕"
+                                ]
+                              }
+                            ]
                           },
                           {
                             "tag": "div",
                             "data": {
-                              "sp": "definition"
-                            },
-                            "content": [
-                              "〔一面に広がる〕"
-                            ]
-                          },
-                          {
-                            "tag": "ul",
-                            "data": {
-                              "sp": "examples"
+                              "sp": "meaning-body"
                             },
                             "content": [
                               {
-                                "tag": "li",
+                                "tag": "ol",
                                 "data": {
-                                  "sp": "example"
+                                  "sp": "examples"
                                 },
                                 "content": [
                                   {
-                                    "tag": "div",
+                                    "tag": "li",
                                     "data": {
-                                      "sp": "ex-jp"
+                                      "sp": "example"
                                     },
                                     "content": [
-                                      "雲が空を覆った"
-                                    ]
-                                  },
-                                  {
-                                    "tag": "div",
-                                    "data": {
-                                      "sp": "ex-en"
-                                    },
-                                    "content": [
-                                      "The sky ",
                                       {
-                                        "tag": "span",
+                                        "tag": "div",
                                         "data": {
-                                          "sp": "emph"
+                                          "sp": "ex-jp"
                                         },
-                                        "content": "was overcast"
+                                        "content": [
+                                          "雲が空を覆った"
+                                        ]
                                       },
-                                      "."
+                                      {
+                                        "tag": "div",
+                                        "data": {
+                                          "sp": "ex-en"
+                                        },
+                                        "content": [
+                                          "The sky ",
+                                          {
+                                            "tag": "span",
+                                            "data": {
+                                              "sp": "emph"
+                                            },
+                                            "content": "was overcast"
+                                          },
+                                          "."
+                                        ]
+                                      }
                                     ]
                                   }
                                 ]
@@ -250,115 +284,141 @@
               {
                 "tag": "div",
                 "data": {
-                  "sp": "section"
+                  "sp": "sense"
                 },
                 "content": [
                   {
                     "tag": "div",
                     "data": {
-                      "sp": "section-head"
-                    },
-                    "content": {
-                      "tag": "span",
-                      "data": {
-                        "sp": "numeral"
-                      },
-                      "content": "II"
-                    }
-                  },
-                  {
-                    "tag": "ol",
-                    "data": {
-                      "sp": "meanings"
+                      "sp": "sense-head"
                     },
                     "content": [
                       {
-                        "tag": "li",
+                        "tag": "span",
+                        "data": {
+                          "sp": "numeral"
+                        },
+                        "content": "II"
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "div",
+                    "data": {
+                      "sp": "sense-body"
+                    },
+                    "content": [
+                      {
+                        "tag": "div",
                         "data": {
                           "sp": "meaning"
                         },
                         "content": [
                           {
-                            "tag": "span",
-                            "data": {
-                              "sp": "index"
-                            },
-                            "content": "1"
-                          },
-                          {
                             "tag": "div",
                             "data": {
-                              "sp": "definition"
+                              "sp": "meaning-head"
                             },
                             "content": [
-                              "〔包み隠す〕cover up, hide, conceal⇒",
                               {
-                                "tag": "a",
-                                "href": "?query=%E8%A6%86%E3%81%84%E9%9A%A0%E3%81%99&wildcards=off",
-                                "content": "おおいかくす(覆い隠す)"
+                                "tag": "span",
+                                "data": {
+                                  "sp": "index"
+                                },
+                                "content": "1"
+                              },
+                              {
+                                "tag": "div",
+                                "data": {
+                                  "sp": "definition"
+                                },
+                                "content": [
+                                  "〔包み隠す〕cover up, hide, conceal⇒",
+                                  {
+                                    "tag": "a",
+                                    "href": "?query=%E8%A6%86%E3%81%84%E9%9A%A0%E3%81%99&wildcards=off",
+                                    "content": "おおいかくす(覆い隠す)"
+                                  }
+                                ]
                               }
                             ]
                           }
                         ]
                       },
                       {
-                        "tag": "li",
+                        "tag": "div",
                         "data": {
                           "sp": "meaning"
                         },
                         "content": [
                           {
-                            "tag": "span",
+                            "tag": "div",
                             "data": {
-                              "sp": "index"
+                              "sp": "meaning-head"
                             },
-                            "content": "2"
+                            "content": [
+                              {
+                                "tag": "span",
+                                "data": {
+                                  "sp": "index"
+                                },
+                                "content": "2"
+                              },
+                              {
+                                "tag": "div",
+                                "data": {
+                                  "sp": "definition"
+                                },
+                                "content": [
+                                  "〔広くゆきわたる〕"
+                                ]
+                              }
+                            ]
                           },
                           {
                             "tag": "div",
                             "data": {
-                              "sp": "definition"
-                            },
-                            "content": [
-                              "〔広くゆきわたる〕"
-                            ]
-                          },
-                          {
-                            "tag": "ul",
-                            "data": {
-                              "sp": "examples"
+                              "sp": "meaning-body"
                             },
                             "content": [
                               {
-                                "tag": "li",
+                                "tag": "ol",
                                 "data": {
-                                  "sp": "example"
+                                  "sp": "examples"
                                 },
                                 "content": [
                                   {
-                                    "tag": "div",
+                                    "tag": "li",
                                     "data": {
-                                      "sp": "ex-jp"
+                                      "sp": "example"
                                     },
                                     "content": [
-                                      "反戦気運が全国を覆った"
-                                    ]
-                                  },
-                                  {
-                                    "tag": "div",
-                                    "data": {
-                                      "sp": "ex-en"
-                                    },
-                                    "content": [
-                                      "An antiwar mood ",
                                       {
-                                        "tag": "span",
+                                        "tag": "div",
                                         "data": {
-                                          "sp": "emph"
+                                          "sp": "ex-jp"
                                         },
-                                        "content": "permeated"
+                                        "content": [
+                                          "反戦気運が全国を覆った"
+                                        ]
                                       },
-                                      " the country."
+                                      {
+                                        "tag": "div",
+                                        "data": {
+                                          "sp": "ex-en"
+                                        },
+                                        "content": [
+                                          "An antiwar mood ",
+                                          {
+                                            "tag": "span",
+                                            "data": {
+                                              "sp": "emph"
+                                            },
+                                            "content": "permeated"
+                                          },
+                                          " the country."
+                                        ]
+                                      }
                                     ]
                                   }
                                 ]
@@ -396,159 +456,177 @@
           "content": {
             "tag": "div",
             "data": {
-              "sp": "sections"
+              "sp": "blocks"
             },
             "content": [
               {
                 "tag": "div",
                 "data": {
-                  "sp": "section"
+                  "sp": "sense"
                 },
                 "content": [
                   {
                     "tag": "div",
                     "data": {
-                      "sp": "section-head"
-                    },
-                    "content": {
-                      "tag": "span",
-                      "data": {
-                        "sp": "numeral"
-                      },
-                      "content": "I"
-                    }
-                  },
-                  {
-                    "tag": "ol",
-                    "data": {
-                      "sp": "meanings"
+                      "sp": "sense-head"
                     },
                     "content": [
                       {
-                        "tag": "li",
+                        "tag": "span",
+                        "data": {
+                          "sp": "numeral"
+                        },
+                        "content": "I"
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "div",
+                    "data": {
+                      "sp": "sense-body"
+                    },
+                    "content": [
+                      {
+                        "tag": "div",
                         "data": {
                           "sp": "meaning"
                         },
                         "content": [
                           {
-                            "tag": "span",
+                            "tag": "div",
                             "data": {
-                              "sp": "index"
+                              "sp": "meaning-head"
                             },
-                            "content": "1"
+                            "content": [
+                              {
+                                "tag": "span",
+                                "data": {
+                                  "sp": "index"
+                                },
+                                "content": "1"
+                              },
+                              {
+                                "tag": "div",
+                                "data": {
+                                  "sp": "definition"
+                                },
+                                "content": [
+                                  "〔上にかぶせる〕cover"
+                                ]
+                              }
+                            ]
                           },
                           {
                             "tag": "div",
                             "data": {
-                              "sp": "definition"
-                            },
-                            "content": [
-                              "〔上にかぶせる〕cover"
-                            ]
-                          },
-                          {
-                            "tag": "ul",
-                            "data": {
-                              "sp": "examples"
+                              "sp": "meaning-body"
                             },
                             "content": [
                               {
-                                "tag": "li",
+                                "tag": "ol",
                                 "data": {
-                                  "sp": "example"
+                                  "sp": "examples"
                                 },
                                 "content": [
                                   {
-                                    "tag": "div",
+                                    "tag": "li",
                                     "data": {
-                                      "sp": "ex-jp"
-                                    },
-                                    "content": [
-                                      "雪が地面を覆った"
-                                    ]
-                                  },
-                                  {
-                                    "tag": "div",
-                                    "data": {
-                                      "sp": "ex-en"
-                                    },
-                                    "content": [
-                                      "Snow ",
-                                      {
-                                        "tag": "span",
-                                        "data": {
-                                          "sp": "emph"
-                                        },
-                                        "content": "covered"
-                                      },
-                                      " the ground."
-                                    ]
-                                  }
-                                ]
-                              },
-                              {
-                                "tag": "li",
-                                "data": {
-                                  "sp": "example"
-                                },
-                                "content": [
-                                  {
-                                    "tag": "div",
-                                    "data": {
-                                      "sp": "ex-jp"
-                                    },
-                                    "content": [
-                                      "ベールで顔を被う"
-                                    ]
-                                  },
-                                  {
-                                    "tag": "div",
-                                    "data": {
-                                      "sp": "ex-en"
+                                      "sp": "example"
                                     },
                                     "content": [
                                       {
-                                        "tag": "span",
+                                        "tag": "div",
                                         "data": {
-                                          "sp": "emph"
+                                          "sp": "ex-jp"
                                         },
-                                        "content": "veil one's"
+                                        "content": [
+                                          "雪が地面を覆った"
+                                        ]
                                       },
-                                      " face ／",
                                       {
-                                        "tag": "span",
+                                        "tag": "div",
                                         "data": {
-                                          "sp": "emph"
+                                          "sp": "ex-en"
                                         },
-                                        "content": "cover one's"
-                                      },
-                                      " face with a veil"
-                                    ]
-                                  }
-                                ]
-                              },
-                              {
-                                "tag": "li",
-                                "data": {
-                                  "sp": "example"
-                                },
-                                "content": [
-                                  {
-                                    "tag": "div",
-                                    "data": {
-                                      "sp": "ex-jp"
-                                    },
-                                    "content": [
-                                      "目を覆う惨状であった"
+                                        "content": [
+                                          "Snow ",
+                                          {
+                                            "tag": "span",
+                                            "data": {
+                                              "sp": "emph"
+                                            },
+                                            "content": "covered"
+                                          },
+                                          " the ground."
+                                        ]
+                                      }
                                     ]
                                   },
                                   {
-                                    "tag": "div",
+                                    "tag": "li",
                                     "data": {
-                                      "sp": "ex-en"
+                                      "sp": "example"
                                     },
                                     "content": [
-                                      "I could hardly bear to look at the scene of the disaster."
+                                      {
+                                        "tag": "div",
+                                        "data": {
+                                          "sp": "ex-jp"
+                                        },
+                                        "content": [
+                                          "ベールで顔を被う"
+                                        ]
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "data": {
+                                          "sp": "ex-en"
+                                        },
+                                        "content": [
+                                          {
+                                            "tag": "span",
+                                            "data": {
+                                              "sp": "emph"
+                                            },
+                                            "content": "veil one's"
+                                          },
+                                          " face ／",
+                                          {
+                                            "tag": "span",
+                                            "data": {
+                                              "sp": "emph"
+                                            },
+                                            "content": "cover one's"
+                                          },
+                                          " face with a veil"
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "li",
+                                    "data": {
+                                      "sp": "example"
+                                    },
+                                    "content": [
+                                      {
+                                        "tag": "div",
+                                        "data": {
+                                          "sp": "ex-jp"
+                                        },
+                                        "content": [
+                                          "目を覆う惨状であった"
+                                        ]
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "data": {
+                                          "sp": "ex-en"
+                                        },
+                                        "content": [
+                                          "I could hardly bear to look at the scene of the disaster."
+                                        ]
+                                      }
                                     ]
                                   }
                                 ]
@@ -558,63 +636,79 @@
                         ]
                       },
                       {
-                        "tag": "li",
+                        "tag": "div",
                         "data": {
                           "sp": "meaning"
                         },
                         "content": [
                           {
-                            "tag": "span",
+                            "tag": "div",
                             "data": {
-                              "sp": "index"
+                              "sp": "meaning-head"
                             },
-                            "content": "2"
+                            "content": [
+                              {
+                                "tag": "span",
+                                "data": {
+                                  "sp": "index"
+                                },
+                                "content": "2"
+                              },
+                              {
+                                "tag": "div",
+                                "data": {
+                                  "sp": "definition"
+                                },
+                                "content": [
+                                  "〔一面に広がる〕"
+                                ]
+                              }
+                            ]
                           },
                           {
                             "tag": "div",
                             "data": {
-                              "sp": "definition"
-                            },
-                            "content": [
-                              "〔一面に広がる〕"
-                            ]
-                          },
-                          {
-                            "tag": "ul",
-                            "data": {
-                              "sp": "examples"
+                              "sp": "meaning-body"
                             },
                             "content": [
                               {
-                                "tag": "li",
+                                "tag": "ol",
                                 "data": {
-                                  "sp": "example"
+                                  "sp": "examples"
                                 },
                                 "content": [
                                   {
-                                    "tag": "div",
+                                    "tag": "li",
                                     "data": {
-                                      "sp": "ex-jp"
+                                      "sp": "example"
                                     },
                                     "content": [
-                                      "雲が空を覆った"
-                                    ]
-                                  },
-                                  {
-                                    "tag": "div",
-                                    "data": {
-                                      "sp": "ex-en"
-                                    },
-                                    "content": [
-                                      "The sky ",
                                       {
-                                        "tag": "span",
+                                        "tag": "div",
                                         "data": {
-                                          "sp": "emph"
+                                          "sp": "ex-jp"
                                         },
-                                        "content": "was overcast"
+                                        "content": [
+                                          "雲が空を覆った"
+                                        ]
                                       },
-                                      "."
+                                      {
+                                        "tag": "div",
+                                        "data": {
+                                          "sp": "ex-en"
+                                        },
+                                        "content": [
+                                          "The sky ",
+                                          {
+                                            "tag": "span",
+                                            "data": {
+                                              "sp": "emph"
+                                            },
+                                            "content": "was overcast"
+                                          },
+                                          "."
+                                        ]
+                                      }
                                     ]
                                   }
                                 ]
@@ -630,115 +724,141 @@
               {
                 "tag": "div",
                 "data": {
-                  "sp": "section"
+                  "sp": "sense"
                 },
                 "content": [
                   {
                     "tag": "div",
                     "data": {
-                      "sp": "section-head"
-                    },
-                    "content": {
-                      "tag": "span",
-                      "data": {
-                        "sp": "numeral"
-                      },
-                      "content": "II"
-                    }
-                  },
-                  {
-                    "tag": "ol",
-                    "data": {
-                      "sp": "meanings"
+                      "sp": "sense-head"
                     },
                     "content": [
                       {
-                        "tag": "li",
+                        "tag": "span",
+                        "data": {
+                          "sp": "numeral"
+                        },
+                        "content": "II"
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "div",
+                    "data": {
+                      "sp": "sense-body"
+                    },
+                    "content": [
+                      {
+                        "tag": "div",
                         "data": {
                           "sp": "meaning"
                         },
                         "content": [
                           {
-                            "tag": "span",
-                            "data": {
-                              "sp": "index"
-                            },
-                            "content": "1"
-                          },
-                          {
                             "tag": "div",
                             "data": {
-                              "sp": "definition"
+                              "sp": "meaning-head"
                             },
                             "content": [
-                              "〔包み隠す〕cover up, hide, conceal⇒",
                               {
-                                "tag": "a",
-                                "href": "?query=%E8%A6%86%E3%81%84%E9%9A%A0%E3%81%99&wildcards=off",
-                                "content": "おおいかくす(覆い隠す)"
+                                "tag": "span",
+                                "data": {
+                                  "sp": "index"
+                                },
+                                "content": "1"
+                              },
+                              {
+                                "tag": "div",
+                                "data": {
+                                  "sp": "definition"
+                                },
+                                "content": [
+                                  "〔包み隠す〕cover up, hide, conceal⇒",
+                                  {
+                                    "tag": "a",
+                                    "href": "?query=%E8%A6%86%E3%81%84%E9%9A%A0%E3%81%99&wildcards=off",
+                                    "content": "おおいかくす(覆い隠す)"
+                                  }
+                                ]
                               }
                             ]
                           }
                         ]
                       },
                       {
-                        "tag": "li",
+                        "tag": "div",
                         "data": {
                           "sp": "meaning"
                         },
                         "content": [
                           {
-                            "tag": "span",
+                            "tag": "div",
                             "data": {
-                              "sp": "index"
+                              "sp": "meaning-head"
                             },
-                            "content": "2"
+                            "content": [
+                              {
+                                "tag": "span",
+                                "data": {
+                                  "sp": "index"
+                                },
+                                "content": "2"
+                              },
+                              {
+                                "tag": "div",
+                                "data": {
+                                  "sp": "definition"
+                                },
+                                "content": [
+                                  "〔広くゆきわたる〕"
+                                ]
+                              }
+                            ]
                           },
                           {
                             "tag": "div",
                             "data": {
-                              "sp": "definition"
-                            },
-                            "content": [
-                              "〔広くゆきわたる〕"
-                            ]
-                          },
-                          {
-                            "tag": "ul",
-                            "data": {
-                              "sp": "examples"
+                              "sp": "meaning-body"
                             },
                             "content": [
                               {
-                                "tag": "li",
+                                "tag": "ol",
                                 "data": {
-                                  "sp": "example"
+                                  "sp": "examples"
                                 },
                                 "content": [
                                   {
-                                    "tag": "div",
+                                    "tag": "li",
                                     "data": {
-                                      "sp": "ex-jp"
+                                      "sp": "example"
                                     },
                                     "content": [
-                                      "反戦気運が全国を覆った"
-                                    ]
-                                  },
-                                  {
-                                    "tag": "div",
-                                    "data": {
-                                      "sp": "ex-en"
-                                    },
-                                    "content": [
-                                      "An antiwar mood ",
                                       {
-                                        "tag": "span",
+                                        "tag": "div",
                                         "data": {
-                                          "sp": "emph"
+                                          "sp": "ex-jp"
                                         },
-                                        "content": "permeated"
+                                        "content": [
+                                          "反戦気運が全国を覆った"
+                                        ]
                                       },
-                                      " the country."
+                                      {
+                                        "tag": "div",
+                                        "data": {
+                                          "sp": "ex-en"
+                                        },
+                                        "content": [
+                                          "An antiwar mood ",
+                                          {
+                                            "tag": "span",
+                                            "data": {
+                                              "sp": "emph"
+                                            },
+                                            "content": "permeated"
+                                          },
+                                          " the country."
+                                        ]
+                                      }
                                     ]
                                   }
                                 ]
@@ -776,159 +896,177 @@
           "content": {
             "tag": "div",
             "data": {
-              "sp": "sections"
+              "sp": "blocks"
             },
             "content": [
               {
                 "tag": "div",
                 "data": {
-                  "sp": "section"
+                  "sp": "sense"
                 },
                 "content": [
                   {
                     "tag": "div",
                     "data": {
-                      "sp": "section-head"
-                    },
-                    "content": {
-                      "tag": "span",
-                      "data": {
-                        "sp": "numeral"
-                      },
-                      "content": "I"
-                    }
-                  },
-                  {
-                    "tag": "ol",
-                    "data": {
-                      "sp": "meanings"
+                      "sp": "sense-head"
                     },
                     "content": [
                       {
-                        "tag": "li",
+                        "tag": "span",
+                        "data": {
+                          "sp": "numeral"
+                        },
+                        "content": "I"
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "div",
+                    "data": {
+                      "sp": "sense-body"
+                    },
+                    "content": [
+                      {
+                        "tag": "div",
                         "data": {
                           "sp": "meaning"
                         },
                         "content": [
                           {
-                            "tag": "span",
+                            "tag": "div",
                             "data": {
-                              "sp": "index"
+                              "sp": "meaning-head"
                             },
-                            "content": "1"
+                            "content": [
+                              {
+                                "tag": "span",
+                                "data": {
+                                  "sp": "index"
+                                },
+                                "content": "1"
+                              },
+                              {
+                                "tag": "div",
+                                "data": {
+                                  "sp": "definition"
+                                },
+                                "content": [
+                                  "〔上にかぶせる〕cover"
+                                ]
+                              }
+                            ]
                           },
                           {
                             "tag": "div",
                             "data": {
-                              "sp": "definition"
-                            },
-                            "content": [
-                              "〔上にかぶせる〕cover"
-                            ]
-                          },
-                          {
-                            "tag": "ul",
-                            "data": {
-                              "sp": "examples"
+                              "sp": "meaning-body"
                             },
                             "content": [
                               {
-                                "tag": "li",
+                                "tag": "ol",
                                 "data": {
-                                  "sp": "example"
+                                  "sp": "examples"
                                 },
                                 "content": [
                                   {
-                                    "tag": "div",
+                                    "tag": "li",
                                     "data": {
-                                      "sp": "ex-jp"
-                                    },
-                                    "content": [
-                                      "雪が地面を覆った"
-                                    ]
-                                  },
-                                  {
-                                    "tag": "div",
-                                    "data": {
-                                      "sp": "ex-en"
-                                    },
-                                    "content": [
-                                      "Snow ",
-                                      {
-                                        "tag": "span",
-                                        "data": {
-                                          "sp": "emph"
-                                        },
-                                        "content": "covered"
-                                      },
-                                      " the ground."
-                                    ]
-                                  }
-                                ]
-                              },
-                              {
-                                "tag": "li",
-                                "data": {
-                                  "sp": "example"
-                                },
-                                "content": [
-                                  {
-                                    "tag": "div",
-                                    "data": {
-                                      "sp": "ex-jp"
-                                    },
-                                    "content": [
-                                      "ベールで顔を被う"
-                                    ]
-                                  },
-                                  {
-                                    "tag": "div",
-                                    "data": {
-                                      "sp": "ex-en"
+                                      "sp": "example"
                                     },
                                     "content": [
                                       {
-                                        "tag": "span",
+                                        "tag": "div",
                                         "data": {
-                                          "sp": "emph"
+                                          "sp": "ex-jp"
                                         },
-                                        "content": "veil one's"
+                                        "content": [
+                                          "雪が地面を覆った"
+                                        ]
                                       },
-                                      " face ／",
                                       {
-                                        "tag": "span",
+                                        "tag": "div",
                                         "data": {
-                                          "sp": "emph"
+                                          "sp": "ex-en"
                                         },
-                                        "content": "cover one's"
-                                      },
-                                      " face with a veil"
-                                    ]
-                                  }
-                                ]
-                              },
-                              {
-                                "tag": "li",
-                                "data": {
-                                  "sp": "example"
-                                },
-                                "content": [
-                                  {
-                                    "tag": "div",
-                                    "data": {
-                                      "sp": "ex-jp"
-                                    },
-                                    "content": [
-                                      "目を覆う惨状であった"
+                                        "content": [
+                                          "Snow ",
+                                          {
+                                            "tag": "span",
+                                            "data": {
+                                              "sp": "emph"
+                                            },
+                                            "content": "covered"
+                                          },
+                                          " the ground."
+                                        ]
+                                      }
                                     ]
                                   },
                                   {
-                                    "tag": "div",
+                                    "tag": "li",
                                     "data": {
-                                      "sp": "ex-en"
+                                      "sp": "example"
                                     },
                                     "content": [
-                                      "I could hardly bear to look at the scene of the disaster."
+                                      {
+                                        "tag": "div",
+                                        "data": {
+                                          "sp": "ex-jp"
+                                        },
+                                        "content": [
+                                          "ベールで顔を被う"
+                                        ]
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "data": {
+                                          "sp": "ex-en"
+                                        },
+                                        "content": [
+                                          {
+                                            "tag": "span",
+                                            "data": {
+                                              "sp": "emph"
+                                            },
+                                            "content": "veil one's"
+                                          },
+                                          " face ／",
+                                          {
+                                            "tag": "span",
+                                            "data": {
+                                              "sp": "emph"
+                                            },
+                                            "content": "cover one's"
+                                          },
+                                          " face with a veil"
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "li",
+                                    "data": {
+                                      "sp": "example"
+                                    },
+                                    "content": [
+                                      {
+                                        "tag": "div",
+                                        "data": {
+                                          "sp": "ex-jp"
+                                        },
+                                        "content": [
+                                          "目を覆う惨状であった"
+                                        ]
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "data": {
+                                          "sp": "ex-en"
+                                        },
+                                        "content": [
+                                          "I could hardly bear to look at the scene of the disaster."
+                                        ]
+                                      }
                                     ]
                                   }
                                 ]
@@ -938,63 +1076,79 @@
                         ]
                       },
                       {
-                        "tag": "li",
+                        "tag": "div",
                         "data": {
                           "sp": "meaning"
                         },
                         "content": [
                           {
-                            "tag": "span",
+                            "tag": "div",
                             "data": {
-                              "sp": "index"
+                              "sp": "meaning-head"
                             },
-                            "content": "2"
+                            "content": [
+                              {
+                                "tag": "span",
+                                "data": {
+                                  "sp": "index"
+                                },
+                                "content": "2"
+                              },
+                              {
+                                "tag": "div",
+                                "data": {
+                                  "sp": "definition"
+                                },
+                                "content": [
+                                  "〔一面に広がる〕"
+                                ]
+                              }
+                            ]
                           },
                           {
                             "tag": "div",
                             "data": {
-                              "sp": "definition"
-                            },
-                            "content": [
-                              "〔一面に広がる〕"
-                            ]
-                          },
-                          {
-                            "tag": "ul",
-                            "data": {
-                              "sp": "examples"
+                              "sp": "meaning-body"
                             },
                             "content": [
                               {
-                                "tag": "li",
+                                "tag": "ol",
                                 "data": {
-                                  "sp": "example"
+                                  "sp": "examples"
                                 },
                                 "content": [
                                   {
-                                    "tag": "div",
+                                    "tag": "li",
                                     "data": {
-                                      "sp": "ex-jp"
+                                      "sp": "example"
                                     },
                                     "content": [
-                                      "雲が空を覆った"
-                                    ]
-                                  },
-                                  {
-                                    "tag": "div",
-                                    "data": {
-                                      "sp": "ex-en"
-                                    },
-                                    "content": [
-                                      "The sky ",
                                       {
-                                        "tag": "span",
+                                        "tag": "div",
                                         "data": {
-                                          "sp": "emph"
+                                          "sp": "ex-jp"
                                         },
-                                        "content": "was overcast"
+                                        "content": [
+                                          "雲が空を覆った"
+                                        ]
                                       },
-                                      "."
+                                      {
+                                        "tag": "div",
+                                        "data": {
+                                          "sp": "ex-en"
+                                        },
+                                        "content": [
+                                          "The sky ",
+                                          {
+                                            "tag": "span",
+                                            "data": {
+                                              "sp": "emph"
+                                            },
+                                            "content": "was overcast"
+                                          },
+                                          "."
+                                        ]
+                                      }
                                     ]
                                   }
                                 ]
@@ -1010,115 +1164,141 @@
               {
                 "tag": "div",
                 "data": {
-                  "sp": "section"
+                  "sp": "sense"
                 },
                 "content": [
                   {
                     "tag": "div",
                     "data": {
-                      "sp": "section-head"
-                    },
-                    "content": {
-                      "tag": "span",
-                      "data": {
-                        "sp": "numeral"
-                      },
-                      "content": "II"
-                    }
-                  },
-                  {
-                    "tag": "ol",
-                    "data": {
-                      "sp": "meanings"
+                      "sp": "sense-head"
                     },
                     "content": [
                       {
-                        "tag": "li",
+                        "tag": "span",
+                        "data": {
+                          "sp": "numeral"
+                        },
+                        "content": "II"
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "div",
+                    "data": {
+                      "sp": "sense-body"
+                    },
+                    "content": [
+                      {
+                        "tag": "div",
                         "data": {
                           "sp": "meaning"
                         },
                         "content": [
                           {
-                            "tag": "span",
-                            "data": {
-                              "sp": "index"
-                            },
-                            "content": "1"
-                          },
-                          {
                             "tag": "div",
                             "data": {
-                              "sp": "definition"
+                              "sp": "meaning-head"
                             },
                             "content": [
-                              "〔包み隠す〕cover up, hide, conceal⇒",
                               {
-                                "tag": "a",
-                                "href": "?query=%E8%A6%86%E3%81%84%E9%9A%A0%E3%81%99&wildcards=off",
-                                "content": "おおいかくす(覆い隠す)"
+                                "tag": "span",
+                                "data": {
+                                  "sp": "index"
+                                },
+                                "content": "1"
+                              },
+                              {
+                                "tag": "div",
+                                "data": {
+                                  "sp": "definition"
+                                },
+                                "content": [
+                                  "〔包み隠す〕cover up, hide, conceal⇒",
+                                  {
+                                    "tag": "a",
+                                    "href": "?query=%E8%A6%86%E3%81%84%E9%9A%A0%E3%81%99&wildcards=off",
+                                    "content": "おおいかくす(覆い隠す)"
+                                  }
+                                ]
                               }
                             ]
                           }
                         ]
                       },
                       {
-                        "tag": "li",
+                        "tag": "div",
                         "data": {
                           "sp": "meaning"
                         },
                         "content": [
                           {
-                            "tag": "span",
+                            "tag": "div",
                             "data": {
-                              "sp": "index"
+                              "sp": "meaning-head"
                             },
-                            "content": "2"
+                            "content": [
+                              {
+                                "tag": "span",
+                                "data": {
+                                  "sp": "index"
+                                },
+                                "content": "2"
+                              },
+                              {
+                                "tag": "div",
+                                "data": {
+                                  "sp": "definition"
+                                },
+                                "content": [
+                                  "〔広くゆきわたる〕"
+                                ]
+                              }
+                            ]
                           },
                           {
                             "tag": "div",
                             "data": {
-                              "sp": "definition"
-                            },
-                            "content": [
-                              "〔広くゆきわたる〕"
-                            ]
-                          },
-                          {
-                            "tag": "ul",
-                            "data": {
-                              "sp": "examples"
+                              "sp": "meaning-body"
                             },
                             "content": [
                               {
-                                "tag": "li",
+                                "tag": "ol",
                                 "data": {
-                                  "sp": "example"
+                                  "sp": "examples"
                                 },
                                 "content": [
                                   {
-                                    "tag": "div",
+                                    "tag": "li",
                                     "data": {
-                                      "sp": "ex-jp"
+                                      "sp": "example"
                                     },
                                     "content": [
-                                      "反戦気運が全国を覆った"
-                                    ]
-                                  },
-                                  {
-                                    "tag": "div",
-                                    "data": {
-                                      "sp": "ex-en"
-                                    },
-                                    "content": [
-                                      "An antiwar mood ",
                                       {
-                                        "tag": "span",
+                                        "tag": "div",
                                         "data": {
-                                          "sp": "emph"
+                                          "sp": "ex-jp"
                                         },
-                                        "content": "permeated"
+                                        "content": [
+                                          "反戦気運が全国を覆った"
+                                        ]
                                       },
-                                      " the country."
+                                      {
+                                        "tag": "div",
+                                        "data": {
+                                          "sp": "ex-en"
+                                        },
+                                        "content": [
+                                          "An antiwar mood ",
+                                          {
+                                            "tag": "span",
+                                            "data": {
+                                              "sp": "emph"
+                                            },
+                                            "content": "permeated"
+                                          },
+                                          " the country."
+                                        ]
+                                      }
                                     ]
                                   }
                                 ]
@@ -1156,159 +1336,177 @@
           "content": {
             "tag": "div",
             "data": {
-              "sp": "sections"
+              "sp": "blocks"
             },
             "content": [
               {
                 "tag": "div",
                 "data": {
-                  "sp": "section"
+                  "sp": "sense"
                 },
                 "content": [
                   {
                     "tag": "div",
                     "data": {
-                      "sp": "section-head"
-                    },
-                    "content": {
-                      "tag": "span",
-                      "data": {
-                        "sp": "numeral"
-                      },
-                      "content": "I"
-                    }
-                  },
-                  {
-                    "tag": "ol",
-                    "data": {
-                      "sp": "meanings"
+                      "sp": "sense-head"
                     },
                     "content": [
                       {
-                        "tag": "li",
+                        "tag": "span",
+                        "data": {
+                          "sp": "numeral"
+                        },
+                        "content": "I"
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "div",
+                    "data": {
+                      "sp": "sense-body"
+                    },
+                    "content": [
+                      {
+                        "tag": "div",
                         "data": {
                           "sp": "meaning"
                         },
                         "content": [
                           {
-                            "tag": "span",
+                            "tag": "div",
                             "data": {
-                              "sp": "index"
+                              "sp": "meaning-head"
                             },
-                            "content": "1"
+                            "content": [
+                              {
+                                "tag": "span",
+                                "data": {
+                                  "sp": "index"
+                                },
+                                "content": "1"
+                              },
+                              {
+                                "tag": "div",
+                                "data": {
+                                  "sp": "definition"
+                                },
+                                "content": [
+                                  "〔上にかぶせる〕cover"
+                                ]
+                              }
+                            ]
                           },
                           {
                             "tag": "div",
                             "data": {
-                              "sp": "definition"
-                            },
-                            "content": [
-                              "〔上にかぶせる〕cover"
-                            ]
-                          },
-                          {
-                            "tag": "ul",
-                            "data": {
-                              "sp": "examples"
+                              "sp": "meaning-body"
                             },
                             "content": [
                               {
-                                "tag": "li",
+                                "tag": "ol",
                                 "data": {
-                                  "sp": "example"
+                                  "sp": "examples"
                                 },
                                 "content": [
                                   {
-                                    "tag": "div",
+                                    "tag": "li",
                                     "data": {
-                                      "sp": "ex-jp"
-                                    },
-                                    "content": [
-                                      "雪が地面を覆った"
-                                    ]
-                                  },
-                                  {
-                                    "tag": "div",
-                                    "data": {
-                                      "sp": "ex-en"
-                                    },
-                                    "content": [
-                                      "Snow ",
-                                      {
-                                        "tag": "span",
-                                        "data": {
-                                          "sp": "emph"
-                                        },
-                                        "content": "covered"
-                                      },
-                                      " the ground."
-                                    ]
-                                  }
-                                ]
-                              },
-                              {
-                                "tag": "li",
-                                "data": {
-                                  "sp": "example"
-                                },
-                                "content": [
-                                  {
-                                    "tag": "div",
-                                    "data": {
-                                      "sp": "ex-jp"
-                                    },
-                                    "content": [
-                                      "ベールで顔を被う"
-                                    ]
-                                  },
-                                  {
-                                    "tag": "div",
-                                    "data": {
-                                      "sp": "ex-en"
+                                      "sp": "example"
                                     },
                                     "content": [
                                       {
-                                        "tag": "span",
+                                        "tag": "div",
                                         "data": {
-                                          "sp": "emph"
+                                          "sp": "ex-jp"
                                         },
-                                        "content": "veil one's"
+                                        "content": [
+                                          "雪が地面を覆った"
+                                        ]
                                       },
-                                      " face ／",
                                       {
-                                        "tag": "span",
+                                        "tag": "div",
                                         "data": {
-                                          "sp": "emph"
+                                          "sp": "ex-en"
                                         },
-                                        "content": "cover one's"
-                                      },
-                                      " face with a veil"
-                                    ]
-                                  }
-                                ]
-                              },
-                              {
-                                "tag": "li",
-                                "data": {
-                                  "sp": "example"
-                                },
-                                "content": [
-                                  {
-                                    "tag": "div",
-                                    "data": {
-                                      "sp": "ex-jp"
-                                    },
-                                    "content": [
-                                      "目を覆う惨状であった"
+                                        "content": [
+                                          "Snow ",
+                                          {
+                                            "tag": "span",
+                                            "data": {
+                                              "sp": "emph"
+                                            },
+                                            "content": "covered"
+                                          },
+                                          " the ground."
+                                        ]
+                                      }
                                     ]
                                   },
                                   {
-                                    "tag": "div",
+                                    "tag": "li",
                                     "data": {
-                                      "sp": "ex-en"
+                                      "sp": "example"
                                     },
                                     "content": [
-                                      "I could hardly bear to look at the scene of the disaster."
+                                      {
+                                        "tag": "div",
+                                        "data": {
+                                          "sp": "ex-jp"
+                                        },
+                                        "content": [
+                                          "ベールで顔を被う"
+                                        ]
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "data": {
+                                          "sp": "ex-en"
+                                        },
+                                        "content": [
+                                          {
+                                            "tag": "span",
+                                            "data": {
+                                              "sp": "emph"
+                                            },
+                                            "content": "veil one's"
+                                          },
+                                          " face ／",
+                                          {
+                                            "tag": "span",
+                                            "data": {
+                                              "sp": "emph"
+                                            },
+                                            "content": "cover one's"
+                                          },
+                                          " face with a veil"
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "li",
+                                    "data": {
+                                      "sp": "example"
+                                    },
+                                    "content": [
+                                      {
+                                        "tag": "div",
+                                        "data": {
+                                          "sp": "ex-jp"
+                                        },
+                                        "content": [
+                                          "目を覆う惨状であった"
+                                        ]
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "data": {
+                                          "sp": "ex-en"
+                                        },
+                                        "content": [
+                                          "I could hardly bear to look at the scene of the disaster."
+                                        ]
+                                      }
                                     ]
                                   }
                                 ]
@@ -1318,63 +1516,79 @@
                         ]
                       },
                       {
-                        "tag": "li",
+                        "tag": "div",
                         "data": {
                           "sp": "meaning"
                         },
                         "content": [
                           {
-                            "tag": "span",
+                            "tag": "div",
                             "data": {
-                              "sp": "index"
+                              "sp": "meaning-head"
                             },
-                            "content": "2"
+                            "content": [
+                              {
+                                "tag": "span",
+                                "data": {
+                                  "sp": "index"
+                                },
+                                "content": "2"
+                              },
+                              {
+                                "tag": "div",
+                                "data": {
+                                  "sp": "definition"
+                                },
+                                "content": [
+                                  "〔一面に広がる〕"
+                                ]
+                              }
+                            ]
                           },
                           {
                             "tag": "div",
                             "data": {
-                              "sp": "definition"
-                            },
-                            "content": [
-                              "〔一面に広がる〕"
-                            ]
-                          },
-                          {
-                            "tag": "ul",
-                            "data": {
-                              "sp": "examples"
+                              "sp": "meaning-body"
                             },
                             "content": [
                               {
-                                "tag": "li",
+                                "tag": "ol",
                                 "data": {
-                                  "sp": "example"
+                                  "sp": "examples"
                                 },
                                 "content": [
                                   {
-                                    "tag": "div",
+                                    "tag": "li",
                                     "data": {
-                                      "sp": "ex-jp"
+                                      "sp": "example"
                                     },
                                     "content": [
-                                      "雲が空を覆った"
-                                    ]
-                                  },
-                                  {
-                                    "tag": "div",
-                                    "data": {
-                                      "sp": "ex-en"
-                                    },
-                                    "content": [
-                                      "The sky ",
                                       {
-                                        "tag": "span",
+                                        "tag": "div",
                                         "data": {
-                                          "sp": "emph"
+                                          "sp": "ex-jp"
                                         },
-                                        "content": "was overcast"
+                                        "content": [
+                                          "雲が空を覆った"
+                                        ]
                                       },
-                                      "."
+                                      {
+                                        "tag": "div",
+                                        "data": {
+                                          "sp": "ex-en"
+                                        },
+                                        "content": [
+                                          "The sky ",
+                                          {
+                                            "tag": "span",
+                                            "data": {
+                                              "sp": "emph"
+                                            },
+                                            "content": "was overcast"
+                                          },
+                                          "."
+                                        ]
+                                      }
                                     ]
                                   }
                                 ]
@@ -1390,115 +1604,141 @@
               {
                 "tag": "div",
                 "data": {
-                  "sp": "section"
+                  "sp": "sense"
                 },
                 "content": [
                   {
                     "tag": "div",
                     "data": {
-                      "sp": "section-head"
-                    },
-                    "content": {
-                      "tag": "span",
-                      "data": {
-                        "sp": "numeral"
-                      },
-                      "content": "II"
-                    }
-                  },
-                  {
-                    "tag": "ol",
-                    "data": {
-                      "sp": "meanings"
+                      "sp": "sense-head"
                     },
                     "content": [
                       {
-                        "tag": "li",
+                        "tag": "span",
+                        "data": {
+                          "sp": "numeral"
+                        },
+                        "content": "II"
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "div",
+                    "data": {
+                      "sp": "sense-body"
+                    },
+                    "content": [
+                      {
+                        "tag": "div",
                         "data": {
                           "sp": "meaning"
                         },
                         "content": [
                           {
-                            "tag": "span",
-                            "data": {
-                              "sp": "index"
-                            },
-                            "content": "1"
-                          },
-                          {
                             "tag": "div",
                             "data": {
-                              "sp": "definition"
+                              "sp": "meaning-head"
                             },
                             "content": [
-                              "〔包み隠す〕cover up, hide, conceal⇒",
                               {
-                                "tag": "a",
-                                "href": "?query=%E8%A6%86%E3%81%84%E9%9A%A0%E3%81%99&wildcards=off",
-                                "content": "おおいかくす(覆い隠す)"
+                                "tag": "span",
+                                "data": {
+                                  "sp": "index"
+                                },
+                                "content": "1"
+                              },
+                              {
+                                "tag": "div",
+                                "data": {
+                                  "sp": "definition"
+                                },
+                                "content": [
+                                  "〔包み隠す〕cover up, hide, conceal⇒",
+                                  {
+                                    "tag": "a",
+                                    "href": "?query=%E8%A6%86%E3%81%84%E9%9A%A0%E3%81%99&wildcards=off",
+                                    "content": "おおいかくす(覆い隠す)"
+                                  }
+                                ]
                               }
                             ]
                           }
                         ]
                       },
                       {
-                        "tag": "li",
+                        "tag": "div",
                         "data": {
                           "sp": "meaning"
                         },
                         "content": [
                           {
-                            "tag": "span",
+                            "tag": "div",
                             "data": {
-                              "sp": "index"
+                              "sp": "meaning-head"
                             },
-                            "content": "2"
+                            "content": [
+                              {
+                                "tag": "span",
+                                "data": {
+                                  "sp": "index"
+                                },
+                                "content": "2"
+                              },
+                              {
+                                "tag": "div",
+                                "data": {
+                                  "sp": "definition"
+                                },
+                                "content": [
+                                  "〔広くゆきわたる〕"
+                                ]
+                              }
+                            ]
                           },
                           {
                             "tag": "div",
                             "data": {
-                              "sp": "definition"
-                            },
-                            "content": [
-                              "〔広くゆきわたる〕"
-                            ]
-                          },
-                          {
-                            "tag": "ul",
-                            "data": {
-                              "sp": "examples"
+                              "sp": "meaning-body"
                             },
                             "content": [
                               {
-                                "tag": "li",
+                                "tag": "ol",
                                 "data": {
-                                  "sp": "example"
+                                  "sp": "examples"
                                 },
                                 "content": [
                                   {
-                                    "tag": "div",
+                                    "tag": "li",
                                     "data": {
-                                      "sp": "ex-jp"
+                                      "sp": "example"
                                     },
                                     "content": [
-                                      "反戦気運が全国を覆った"
-                                    ]
-                                  },
-                                  {
-                                    "tag": "div",
-                                    "data": {
-                                      "sp": "ex-en"
-                                    },
-                                    "content": [
-                                      "An antiwar mood ",
                                       {
-                                        "tag": "span",
+                                        "tag": "div",
                                         "data": {
-                                          "sp": "emph"
+                                          "sp": "ex-jp"
                                         },
-                                        "content": "permeated"
+                                        "content": [
+                                          "反戦気運が全国を覆った"
+                                        ]
                                       },
-                                      " the country."
+                                      {
+                                        "tag": "div",
+                                        "data": {
+                                          "sp": "ex-en"
+                                        },
+                                        "content": [
+                                          "An antiwar mood ",
+                                          {
+                                            "tag": "span",
+                                            "data": {
+                                              "sp": "emph"
+                                            },
+                                            "content": "permeated"
+                                          },
+                                          " the country."
+                                        ]
+                                      }
                                     ]
                                   }
                                 ]

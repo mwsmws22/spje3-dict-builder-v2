@@ -16,26 +16,34 @@
           "content": {
             "tag": "div",
             "data": {
-              "sp": "sections"
+              "sp": "blocks"
             },
             "content": [
               {
                 "tag": "div",
                 "data": {
-                  "sp": "section"
+                  "sp": "meaning"
                 },
                 "content": [
                   {
                     "tag": "div",
                     "data": {
-                      "sp": "definition"
+                      "sp": "meaning-head"
                     },
                     "content": [
-                      "⇒",
                       {
-                        "tag": "a",
-                        "href": "?query=%E5%87%9D%E3%82%8B&wildcards=off",
-                        "content": "こる(凝る)"
+                        "tag": "div",
+                        "data": {
+                          "sp": "definition"
+                        },
+                        "content": [
+                          "⇒",
+                          {
+                            "tag": "a",
+                            "href": "?query=%E5%87%9D%E3%82%8B&wildcards=off",
+                            "content": "こる(凝る)"
+                          }
+                        ]
                       }
                     ]
                   }
@@ -44,29 +52,31 @@
               {
                 "tag": "div",
                 "data": {
-                  "sp": "section"
+                  "sp": "sense"
                 },
                 "content": [
                   {
                     "tag": "div",
                     "data": {
-                      "sp": "section-head"
-                    },
-                    "content": {
-                      "tag": "span",
-                      "data": {
-                        "sp": "numeral"
-                      },
-                      "content": "I"
-                    }
-                  },
-                  {
-                    "tag": "div",
-                    "data": {
-                      "sp": "definition"
+                      "sp": "sense-head"
                     },
                     "content": [
-                      "〔凝固する〕congeal"
+                      {
+                        "tag": "span",
+                        "data": {
+                          "sp": "numeral"
+                        },
+                        "content": "I"
+                      },
+                      {
+                        "tag": "div",
+                        "data": {
+                          "sp": "definition"
+                        },
+                        "content": [
+                          "〔凝固する〕congeal"
+                        ]
+                      }
                     ]
                   }
                 ]
@@ -74,67 +84,77 @@
               {
                 "tag": "div",
                 "data": {
-                  "sp": "section"
+                  "sp": "sense"
                 },
                 "content": [
                   {
                     "tag": "div",
                     "data": {
-                      "sp": "section-head"
+                      "sp": "sense-head"
                     },
-                    "content": {
-                      "tag": "span",
-                      "data": {
-                        "sp": "numeral"
+                    "content": [
+                      {
+                        "tag": "span",
+                        "data": {
+                          "sp": "numeral"
+                        },
+                        "content": "II"
                       },
-                      "content": "II"
-                    }
+                      {
+                        "tag": "div",
+                        "data": {
+                          "sp": "definition"
+                        },
+                        "content": [
+                          "〔夢中になる〕"
+                        ]
+                      }
+                    ]
                   },
                   {
                     "tag": "div",
                     "data": {
-                      "sp": "definition"
-                    },
-                    "content": [
-                      "〔夢中になる〕"
-                    ]
-                  },
-                  {
-                    "tag": "ul",
-                    "data": {
-                      "sp": "examples"
+                      "sp": "sense-body"
                     },
                     "content": [
                       {
-                        "tag": "li",
+                        "tag": "ol",
                         "data": {
-                          "sp": "example"
+                          "sp": "examples"
                         },
                         "content": [
                           {
-                            "tag": "div",
+                            "tag": "li",
                             "data": {
-                              "sp": "ex-jp"
+                              "sp": "example"
                             },
                             "content": [
-                              "その運動に凝り固まっている"
-                            ]
-                          },
-                          {
-                            "tag": "div",
-                            "data": {
-                              "sp": "ex-en"
-                            },
-                            "content": [
-                              "She ",
                               {
-                                "tag": "span",
+                                "tag": "div",
                                 "data": {
-                                  "sp": "emph"
+                                  "sp": "ex-jp"
                                 },
-                                "content": "is deeply involved"
+                                "content": [
+                                  "その運動に凝り固まっている"
+                                ]
                               },
-                              " in the movement."
+                              {
+                                "tag": "div",
+                                "data": {
+                                  "sp": "ex-en"
+                                },
+                                "content": [
+                                  "She ",
+                                  {
+                                    "tag": "span",
+                                    "data": {
+                                      "sp": "emph"
+                                    },
+                                    "content": "is deeply involved"
+                                  },
+                                  " in the movement."
+                                ]
+                              }
                             ]
                           }
                         ]

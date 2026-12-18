@@ -16,26 +16,34 @@
           "content": {
             "tag": "div",
             "data": {
-              "sp": "sections"
+              "sp": "blocks"
             },
             "content": [
               {
                 "tag": "div",
                 "data": {
-                  "sp": "section"
+                  "sp": "meaning"
                 },
                 "content": [
                   {
                     "tag": "div",
                     "data": {
-                      "sp": "definition"
+                      "sp": "meaning-head"
                     },
                     "content": [
-                      "a computer"
+                      {
+                        "tag": "div",
+                        "data": {
+                          "sp": "definition"
+                        },
+                        "content": [
+                          "a computer"
+                        ]
+                      }
                     ]
                   },
                   {
-                    "tag": "ul",
+                    "tag": "ol",
                     "data": {
                       "sp": "examples"
                     },

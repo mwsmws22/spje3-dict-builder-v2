@@ -16,6 +16,22 @@ void describe('yomitan snapshot', () => {
     assert.ok(entry !== undefined);
     const rendered = await renderStructuredContent(entryToStructuredContent(entry));
     assert.match(rendered, /data-sc-sp="entry"/);
+    assert.match(rendered, /data-sc-sp="blocks"/);
+    assert.match(rendered, /data-sc-sp="meaning"/);
     assert.match(rendered, /<ruby[^>]*>囃子方<rt[^>]*>はやしかた<\/rt><\/ruby>/);
+  });
+
+  void it('renders I/II sense header strips with nested body', async () => {
+    const html = fs.readFileSync(
+      path.resolve(import.meta.dirname, '../corpus/legacy/ai-no-ko/input.html'),
+      'utf8',
+    );
+    const entry = parseCorpusHtml(html).entries[0];
+    assert.ok(entry !== undefined);
+    const rendered = await renderStructuredContent(entryToStructuredContent(entry));
+    assert.match(rendered, /data-sc-sp="sense"/);
+    assert.match(rendered, /data-sc-sp="sense-head"/);
+    assert.match(rendered, /data-sc-sp="sense-body"/);
+    assert.match(rendered, /data-sc-sp="numeral"/);
   });
 });
