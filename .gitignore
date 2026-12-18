@@ -1,0 +1,9 @@
+node_modules/
+# Dictionary data is NEVER backed up to git.
+input/*
+!input/SOURCES.json
+out/
+.cache/
+dist/
+.worktrees/
+*.zip

@@ -1,0 +1,32 @@
+[
+  [
+    "尾骶骨",
+    "びていこつ",
+    "",
+    "",
+    0,
+    [
+      {
+        "type": "structured-content",
+        "content": {
+          "tag": "div",
+          "content": [
+            {
+              "tag": "div",
+              "style": {
+                "marginBottom": "1rem",
+                "marginTop": "0.5rem"
+              },
+              "content": {
+                "tag": "span",
+                "content": "the coccyx [kɑ́ksiks | kɔ́k-]((複 ～es, -cyges [-saidʒiːz]))"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    0,
+    ""
+  ]
+]

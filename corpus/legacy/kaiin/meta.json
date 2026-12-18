@@ -1,0 +1,16 @@
+{
+  "orth": "かいいん",
+  "covers": [
+    "Heading.readingAndTerm",
+    "Meaning.index",
+    "Meaning.definition",
+    "Meaning.childExample",
+    "Meaning.nestedNoIndex",
+    "Example.pipeSeparator",
+    "Example.underMeaning",
+    "Example.enStyled",
+    "Text.plain",
+    "Text.style.italic",
+    "Text.style.bold"
+  ]
+}

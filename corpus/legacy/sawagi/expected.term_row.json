@@ -1,0 +1,793 @@
+[
+  [
+    "騒ぎ",
+    "さわぎ",
+    "",
+    "",
+    0,
+    [
+      {
+        "type": "structured-content",
+        "content": {
+          "tag": "div",
+          "content": [
+            {
+              "tag": "div",
+              "style": {
+                "marginBottom": "0.5rem",
+                "marginTop": "0.5rem"
+              },
+              "content": {
+                "tag": "div",
+                "content": [
+                  {
+                    "tag": "span",
+                    "style": {
+                      "fontWeight": "bold"
+                    },
+                    "content": {
+                      "tag": "span",
+                      "content": "1"
+                    }
+                  },
+                  {
+                    "tag": "span",
+                    "content": " 〔"
+                  },
+                  {
+                    "tag": "ruby",
+                    "content": [
+                      "喧騒",
+                      {
+                        "tag": "rt",
+                        "content": "けんそう"
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "span",
+                    "content": "〕noise; an uproar"
+                  }
+                ]
+              }
+            },
+            {
+              "tag": "div",
+              "style": {
+                "borderStyle": "none none none solid",
+                "padding": "0.5rem",
+                "borderRadius": "0.4rem",
+                "borderWidth": "calc(3em / var(--font-size-no-units, 14))",
+                "marginTop": "0.5rem",
+                "marginBottom": "0.5rem",
+                "borderColor": "var(--text-color, var(--fg, #333))",
+                "backgroundColor": "color-mix(in srgb, var(--text-color, var(--fg, #333)) 5%, transparent)"
+              },
+              "content": [
+                {
+                  "tag": "div",
+                  "content": {
+                    "tag": "span",
+                    "content": "どんちゃん騒ぎをする"
+                  }
+                },
+                {
+                  "tag": "div",
+                  "style": {
+                    "marginBottom": "0.7rem"
+                  },
+                  "content": {
+                    "tag": "span",
+                    "content": "drink and make merry"
+                  }
+                },
+                {
+                  "tag": "div",
+                  "content": {
+                    "tag": "span",
+                    "content": "空騒ぎ (をする)"
+                  }
+                },
+                {
+                  "tag": "div",
+                  "style": {
+                    "marginBottom": "0rem"
+                  },
+                  "content": {
+                    "tag": "div",
+                    "content": [
+                      {
+                        "tag": "span",
+                        "content": "(raise) "
+                      },
+                      {
+                        "tag": "span",
+                        "style": {
+                          "color": "color-mix(in srgb, lime, var(--text-color, var(--fg, #333)))"
+                        },
+                        "content": {
+                          "tag": "span",
+                          "content": "a"
+                        }
+                      },
+                      {
+                        "tag": "span",
+                        "content": " great "
+                      },
+                      {
+                        "tag": "span",
+                        "style": {
+                          "color": "color-mix(in srgb, lime, var(--text-color, var(--fg, #333)))"
+                        },
+                        "content": {
+                          "tag": "span",
+                          "content": "fuss"
+                        }
+                      },
+                      {
+                        "tag": "span",
+                        "content": " about nothing"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "style": {
+                "marginBottom": "0.5rem"
+              },
+              "content": {
+                "tag": "div",
+                "content": [
+                  {
+                    "tag": "span",
+                    "style": {
+                      "fontWeight": "bold"
+                    },
+                    "content": {
+                      "tag": "span",
+                      "content": "2"
+                    }
+                  },
+                  {
+                    "tag": "span",
+                    "content": " 〔ごたごた〕"
+                  }
+                ]
+              }
+            },
+            {
+              "tag": "div",
+              "style": {
+                "borderStyle": "none none none solid",
+                "padding": "0.5rem",
+                "borderRadius": "0.4rem",
+                "borderWidth": "calc(3em / var(--font-size-no-units, 14))",
+                "marginTop": "0.5rem",
+                "marginBottom": "0.5rem",
+                "borderColor": "var(--text-color, var(--fg, #333))",
+                "backgroundColor": "color-mix(in srgb, var(--text-color, var(--fg, #333)) 5%, transparent)"
+              },
+              "content": [
+                {
+                  "tag": "div",
+                  "content": {
+                    "tag": "span",
+                    "content": "引っ越し騒ぎ"
+                  }
+                },
+                {
+                  "tag": "div",
+                  "style": {
+                    "marginBottom": "0.7rem"
+                  },
+                  "content": {
+                    "tag": "div",
+                    "content": [
+                      {
+                        "tag": "span",
+                        "content": "the "
+                      },
+                      {
+                        "tag": "span",
+                        "style": {
+                          "color": "color-mix(in srgb, lime, var(--text-color, var(--fg, #333)))"
+                        },
+                        "content": {
+                          "tag": "span",
+                          "content": "tumult"
+                        }
+                      },
+                      {
+                        "tag": "span",
+                        "content": " of moving"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "tag": "div",
+                  "content": {
+                    "tag": "span",
+                    "content": "離婚騒ぎ"
+                  }
+                },
+                {
+                  "tag": "div",
+                  "style": {
+                    "marginBottom": "0.7rem"
+                  },
+                  "content": {
+                    "tag": "div",
+                    "content": [
+                      {
+                        "tag": "span",
+                        "content": "the "
+                      },
+                      {
+                        "tag": "span",
+                        "style": {
+                          "color": "color-mix(in srgb, lime, var(--text-color, var(--fg, #333)))"
+                        },
+                        "content": {
+                          "tag": "span",
+                          "content": "fuss"
+                        }
+                      },
+                      {
+                        "tag": "span",
+                        "content": " surrounding a divorce"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "tag": "div",
+                  "content": {
+                    "tag": "span",
+                    "content": "新聞のスクープがこの騒ぎの発端となった"
+                  }
+                },
+                {
+                  "tag": "div",
+                  "style": {
+                    "marginBottom": "0rem"
+                  },
+                  "content": {
+                    "tag": "div",
+                    "content": [
+                      {
+                        "tag": "span",
+                        "content": "The newspaper scoop touched off this "
+                      },
+                      {
+                        "tag": "span",
+                        "style": {
+                          "color": "color-mix(in srgb, lime, var(--text-color, var(--fg, #333)))"
+                        },
+                        "content": {
+                          "tag": "span",
+                          "content": "commotion"
+                        }
+                      },
+                      {
+                        "tag": "span",
+                        "content": "."
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "style": {
+                "marginBottom": "0.5rem"
+              },
+              "content": {
+                "tag": "div",
+                "content": [
+                  {
+                    "tag": "span",
+                    "style": {
+                      "fontWeight": "bold"
+                    },
+                    "content": {
+                      "tag": "span",
+                      "content": "3"
+                    }
+                  },
+                  {
+                    "tag": "span",
+                    "content": " 〔騒動〕a tumult; an uproar"
+                  }
+                ]
+              }
+            },
+            {
+              "tag": "div",
+              "style": {
+                "borderStyle": "none none none solid",
+                "padding": "0.5rem",
+                "borderRadius": "0.4rem",
+                "borderWidth": "calc(3em / var(--font-size-no-units, 14))",
+                "marginTop": "0.5rem",
+                "marginBottom": "0.5rem",
+                "borderColor": "var(--text-color, var(--fg, #333))",
+                "backgroundColor": "color-mix(in srgb, var(--text-color, var(--fg, #333)) 5%, transparent)"
+              },
+              "content": [
+                {
+                  "tag": "div",
+                  "content": {
+                    "tag": "span",
+                    "content": "大騒ぎをする"
+                  }
+                },
+                {
+                  "tag": "div",
+                  "style": {
+                    "marginBottom": "0.7rem"
+                  },
+                  "content": {
+                    "tag": "div",
+                    "content": [
+                      {
+                        "tag": "span",
+                        "content": "make "
+                      },
+                      {
+                        "tag": "span",
+                        "style": {
+                          "color": "color-mix(in srgb, lime, var(--text-color, var(--fg, #333)))"
+                        },
+                        "content": {
+                          "tag": "span",
+                          "content": "a fuss"
+                        }
+                      },
+                      {
+                        "tag": "span",
+                        "content": " ((over))"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "tag": "div",
+                  "content": {
+                    "tag": "span",
+                    "content": "そのニュースで家中大騒ぎになった"
+                  }
+                },
+                {
+                  "tag": "div",
+                  "style": {
+                    "marginBottom": "0.7rem"
+                  },
+                  "content": {
+                    "tag": "div",
+                    "content": [
+                      {
+                        "tag": "span",
+                        "content": "The news caused great "
+                      },
+                      {
+                        "tag": "span",
+                        "style": {
+                          "color": "color-mix(in srgb, lime, var(--text-color, var(--fg, #333)))"
+                        },
+                        "content": {
+                          "tag": "span",
+                          "content": "excitement"
+                        }
+                      },
+                      {
+                        "tag": "span",
+                        "content": " in the family."
+                      }
+                    ]
+                  }
+                },
+                {
+                  "tag": "div",
+                  "content": {
+                    "tag": "span",
+                    "content": "町中上を下への大騒ぎだった"
+                  }
+                },
+                {
+                  "tag": "div",
+                  "style": {
+                    "marginBottom": "0.7rem"
+                  },
+                  "content": {
+                    "tag": "div",
+                    "content": [
+                      {
+                        "tag": "span",
+                        "content": "The whole town was in great "
+                      },
+                      {
+                        "tag": "span",
+                        "style": {
+                          "color": "color-mix(in srgb, lime, var(--text-color, var(--fg, #333)))"
+                        },
+                        "content": {
+                          "tag": "span",
+                          "content": "confusion"
+                        }
+                      },
+                      {
+                        "tag": "span",
+                        "content": "."
+                      }
+                    ]
+                  }
+                },
+                {
+                  "tag": "div",
+                  "content": {
+                    "tag": "span",
+                    "content": "集会は大騒ぎであった"
+                  }
+                },
+                {
+                  "tag": "div",
+                  "style": {
+                    "marginBottom": "0.7rem"
+                  },
+                  "content": {
+                    "tag": "div",
+                    "content": [
+                      {
+                        "tag": "span",
+                        "content": "The assembly was in "
+                      },
+                      {
+                        "tag": "span",
+                        "style": {
+                          "color": "color-mix(in srgb, lime, var(--text-color, var(--fg, #333)))"
+                        },
+                        "content": {
+                          "tag": "span",
+                          "content": "an uproar"
+                        }
+                      },
+                      {
+                        "tag": "span",
+                        "content": "."
+                      }
+                    ]
+                  }
+                },
+                {
+                  "tag": "div",
+                  "content": {
+                    "tag": "span",
+                    "content": "この騒ぎで演奏会は途中で中止された"
+                  }
+                },
+                {
+                  "tag": "div",
+                  "style": {
+                    "marginBottom": "0.7rem"
+                  },
+                  "content": {
+                    "tag": "div",
+                    "content": [
+                      {
+                        "tag": "span",
+                        "content": "The concert was canceled in the middle because of the "
+                      },
+                      {
+                        "tag": "span",
+                        "style": {
+                          "color": "color-mix(in srgb, lime, var(--text-color, var(--fg, #333)))"
+                        },
+                        "content": {
+                          "tag": "span",
+                          "content": "disturbance"
+                        }
+                      },
+                      {
+                        "tag": "span",
+                        "content": "."
+                      }
+                    ]
+                  }
+                },
+                {
+                  "tag": "div",
+                  "content": {
+                    "tag": "span",
+                    "content": "警官が来て聴衆の騒ぎはようやくおさまった"
+                  }
+                },
+                {
+                  "tag": "div",
+                  "style": {
+                    "marginBottom": "0.7rem"
+                  },
+                  "content": {
+                    "tag": "span",
+                    "content": "With the arrival of the police, order was restored in the audience."
+                  }
+                },
+                {
+                  "tag": "div",
+                  "content": {
+                    "tag": "span",
+                    "content": "騒ぎに巻き込まれて1人の少女が死亡した"
+                  }
+                },
+                {
+                  "tag": "div",
+                  "style": {
+                    "marginBottom": "0.7rem"
+                  },
+                  "content": {
+                    "tag": "div",
+                    "content": [
+                      {
+                        "tag": "span",
+                        "content": "A girl was killed in the midst of "
+                      },
+                      {
+                        "tag": "span",
+                        "style": {
+                          "color": "color-mix(in srgb, lime, var(--text-color, var(--fg, #333)))"
+                        },
+                        "content": {
+                          "tag": "span",
+                          "content": "the tumult"
+                        }
+                      },
+                      {
+                        "tag": "span",
+                        "content": "."
+                      }
+                    ]
+                  }
+                },
+                {
+                  "tag": "div",
+                  "content": {
+                    "tag": "span",
+                    "content": "裏通りで発砲騒ぎがあった"
+                  }
+                },
+                {
+                  "tag": "div",
+                  "style": {
+                    "marginBottom": "0rem"
+                  },
+                  "content": {
+                    "tag": "div",
+                    "content": [
+                      {
+                        "tag": "span",
+                        "content": "There was "
+                      },
+                      {
+                        "tag": "span",
+                        "style": {
+                          "color": "color-mix(in srgb, lime, var(--text-color, var(--fg, #333)))"
+                        },
+                        "content": {
+                          "tag": "span",
+                          "content": "a"
+                        }
+                      },
+                      {
+                        "tag": "span",
+                        "content": " big "
+                      },
+                      {
+                        "tag": "span",
+                        "style": {
+                          "color": "color-mix(in srgb, lime, var(--text-color, var(--fg, #333)))"
+                        },
+                        "content": {
+                          "tag": "span",
+                          "content": "uproar"
+                        }
+                      },
+                      {
+                        "tag": "span",
+                        "content": " about a shooting incident in the alley."
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "style": {
+                "marginBottom": "0.5rem"
+              },
+              "content": {
+                "tag": "div",
+                "content": [
+                  {
+                    "tag": "span",
+                    "style": {
+                      "fontWeight": "bold"
+                    },
+                    "content": {
+                      "tag": "span",
+                      "content": "4"
+                    }
+                  },
+                  {
+                    "tag": "span",
+                    "content": " 〔騒乱〕a disturbance; 〔動乱〕a commotion"
+                  }
+                ]
+              }
+            },
+            {
+              "tag": "div",
+              "style": {
+                "borderStyle": "none none none solid",
+                "padding": "0.5rem",
+                "borderRadius": "0.4rem",
+                "borderWidth": "calc(3em / var(--font-size-no-units, 14))",
+                "marginTop": "0.5rem",
+                "marginBottom": "1rem",
+                "borderColor": "var(--text-color, var(--fg, #333))",
+                "backgroundColor": "color-mix(in srgb, var(--text-color, var(--fg, #333)) 5%, transparent)"
+              },
+              "content": [
+                {
+                  "tag": "div",
+                  "content": {
+                    "tag": "span",
+                    "content": "騒ぎを起こす"
+                  }
+                },
+                {
+                  "tag": "div",
+                  "style": {
+                    "marginBottom": "0.7rem"
+                  },
+                  "content": {
+                    "tag": "div",
+                    "content": [
+                      {
+                        "tag": "span",
+                        "content": "cause "
+                      },
+                      {
+                        "tag": "span",
+                        "style": {
+                          "color": "color-mix(in srgb, lime, var(--text-color, var(--fg, #333)))"
+                        },
+                        "content": {
+                          "tag": "span",
+                          "content": "a disturbance"
+                        }
+                      },
+                      {
+                        "tag": "span",
+                        "content": " ["
+                      },
+                      {
+                        "tag": "span",
+                        "style": {
+                          "color": "color-mix(in srgb, lime, var(--text-color, var(--fg, #333)))"
+                        },
+                        "content": {
+                          "tag": "span",
+                          "content": "commotion"
+                        }
+                      },
+                      {
+                        "tag": "span",
+                        "content": "]"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "tag": "div",
+                  "content": {
+                    "tag": "span",
+                    "content": "騒ぎを鎮める"
+                  }
+                },
+                {
+                  "tag": "div",
+                  "style": {
+                    "marginBottom": "0.7rem"
+                  },
+                  "content": {
+                    "tag": "div",
+                    "content": [
+                      {
+                        "tag": "span",
+                        "content": "suppress [put down] "
+                      },
+                      {
+                        "tag": "span",
+                        "style": {
+                          "color": "color-mix(in srgb, lime, var(--text-color, var(--fg, #333)))"
+                        },
+                        "content": {
+                          "tag": "span",
+                          "content": "a disturbance"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "tag": "div",
+                  "content": {
+                    "tag": "span",
+                    "style": {
+                      "color": "color-mix(in srgb, cyan, var(--text-color, var(--fg, #333)))"
+                    },
+                    "content": {
+                      "tag": "span",
+                      "content": "…どころの騒ぎではない"
+                    }
+                  }
+                },
+                {
+                  "tag": "div",
+                  "style": {
+                    "marginBottom": "0.7rem"
+                  },
+                  "content": {
+                    "tag": "span",
+                    "content": ""
+                  }
+                },
+                {
+                  "tag": "div",
+                  "content": {
+                    "tag": "span",
+                    "content": "ところが彼らにとっては笑うどころの騒ぎではなかった"
+                  }
+                },
+                {
+                  "tag": "div",
+                  "style": {
+                    "marginBottom": "0.7rem"
+                  },
+                  "content": {
+                    "tag": "span",
+                    "content": "But it was no laughing matter for them."
+                  }
+                },
+                {
+                  "tag": "div",
+                  "content": {
+                    "tag": "span",
+                    "content": "その事故のため宴会どころの騒ぎではなくなった"
+                  }
+                },
+                {
+                  "tag": "div",
+                  "style": {
+                    "marginBottom": "0rem"
+                  },
+                  "content": {
+                    "tag": "span",
+                    "content": "The accident wiped all thought of the party from our minds."
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    0,
+    ""
+  ]
+]

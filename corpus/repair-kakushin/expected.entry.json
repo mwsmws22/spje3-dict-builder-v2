@@ -1,0 +1,69 @@
+[
+  {
+    "term": "核心",
+    "reading": "かくしん",
+    "contents": [
+      {
+        "definition": [
+          {
+            "text": "the core; the heart; the point"
+          }
+        ],
+        "contents": [
+          {
+            "jp": {
+              "text": "核心を突く"
+            },
+            "en": [
+              {
+                "text": "get to "
+              },
+              {
+                "text": "the point",
+                "style": "italic"
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "ようやく問題の核心に触れてきた"
+            },
+            "en": [
+              {
+                "text": "The discussion finally came to "
+              },
+              {
+                "text": "the core",
+                "style": "italic"
+              },
+              {
+                "text": " ["
+              },
+              {
+                "text": "main point",
+                "style": "italic"
+              },
+              {
+                "text": "] of the issue. ／ The discussion finally reached "
+              },
+              {
+                "text": "the heart",
+                "style": "italic"
+              },
+              {
+                "text": " ["
+              },
+              {
+                "text": "crux",
+                "style": "italic"
+              },
+              {
+                "text": "] of the matter."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "term": "下げ",
+    "reading": "さげ",
+    "contents": [
+      {
+        "definition": [
+          {
+            "text": "〔相場の〕⇒"
+          },
+          {
+            "text": "げらく(下落)",
+            "link": {
+              "term": "下落",
+              "reading": "げらく"
+            }
+          }
+        ],
+        "index": 1,
+        "contents": []
+      },
+      {
+        "definition": [
+          {
+            "text": "〔落語の〕⇒"
+          },
+          {
+            "text": "おち(落ち)II 2",
+            "link": {
+              "term": "落ち",
+              "reading": "おち"
+            }
+          }
+        ],
+        "index": 2,
+        "contents": [
+          {
+            "jp": {
+              "text": "下げ幅",
+              "style": "bold"
+            },
+            "en": []
+          },
+          {
+            "jp": {
+              "text": "公定歩合の下げ幅は0.3％になろう"
+            },
+            "en": [
+              {
+                "text": "The range of the cut",
+                "style": "italic"
+              },
+              {
+                "text": " in the official rate is expected to be 0.3 percent."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "term": "相伴う",
+    "reading": "あいともなう",
+    "contents": [
+      {
+        "definition": [
+          {
+            "text": "〔連れ立つ〕go with (("
+          },
+          {
+            "text": "a person",
+            "style": "italic"
+          },
+          {
+            "text": ")); 〔人を連れて行く〕take (("
+          },
+          {
+            "text": "a person",
+            "style": "italic"
+          },
+          {
+            "text": " to))⇒"
+          },
+          {
+            "text": "ともなう(伴う)",
+            "link": {
+              "term": "伴う",
+              "reading": "ともなう"
+            }
+          }
+        ],
+        "index": 1,
+        "contents": []
+      },
+      {
+        "definition": [
+          {
+            "text": "〔一緒に現れる〕"
+          }
+        ],
+        "index": 2,
+        "contents": [
+          {
+            "jp": {
+              "text": "このチームは名実相伴った日本一だ"
+            },
+            "en": [
+              {
+                "text": "This team is Japan's best, "
+              },
+              {
+                "text": "both",
+                "style": "italic"
+              },
+              {
+                "text": " in name "
+              },
+              {
+                "text": "and",
+                "style": "italic"
+              },
+              {
+                "text": " reality."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

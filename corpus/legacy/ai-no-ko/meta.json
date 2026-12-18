@@ -1,0 +1,19 @@
+{
+  "orth": "あいのこ",
+  "covers": [
+    "Heading.readingAndTerm",
+    "Sense.numeral.I",
+    "Sense.numeral.II",
+    "Sense.definitionEmpty",
+    "Sense.definitionPresent",
+    "Sense.childMeaning",
+    "Sense.childExample",
+    "Meaning.index",
+    "Meaning.definition",
+    "Example.pipeSeparator",
+    "Example.underSense",
+    "Text.plain",
+    "Text.style.bold",
+    "Text.link"
+  ]
+}

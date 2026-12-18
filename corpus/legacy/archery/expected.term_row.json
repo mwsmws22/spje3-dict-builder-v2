@@ -1,0 +1,74 @@
+[
+  [
+    "アーチェリー",
+    "アーチェリー",
+    "",
+    "",
+    0,
+    [
+      {
+        "type": "structured-content",
+        "content": {
+          "tag": "div",
+          "content": [
+            {
+              "tag": "div",
+              "style": {
+                "marginBottom": "1rem",
+                "marginTop": "0.5rem"
+              },
+              "content": {
+                "tag": "div",
+                "content": [
+                  {
+                    "tag": "span",
+                    "content": "archery⇒"
+                  },
+                  {
+                    "tag": "a",
+                    "href": "?query=%E6%B4%8B%E5%BC%93&wildcards=off",
+                    "content": {
+                      "tag": "span",
+                      "content": [
+                        {
+                          "tag": "span",
+                          "style": {
+                            "fontWeight": "bold"
+                          },
+                          "content": {
+                            "tag": "span",
+                            "content": "ようきゅう"
+                          }
+                        },
+                        {
+                          "tag": "span",
+                          "content": "("
+                        },
+                        {
+                          "tag": "span",
+                          "style": {
+                            "fontWeight": "bold"
+                          },
+                          "content": {
+                            "tag": "span",
+                            "content": "洋弓"
+                          }
+                        },
+                        {
+                          "tag": "span",
+                          "content": ")"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ],
+    0,
+    ""
+  ]
+]

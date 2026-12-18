@@ -1,0 +1,302 @@
+[
+  [
+    "葦",
+    "あし",
+    "",
+    "",
+    0,
+    [
+      {
+        "type": "structured-content",
+        "content": {
+          "tag": "div",
+          "content": [
+            {
+              "tag": "div",
+              "style": {
+                "marginBottom": "0.5rem",
+                "marginTop": "0.5rem"
+              },
+              "content": {
+                "tag": "span",
+                "content": "a reed"
+              }
+            },
+            {
+              "tag": "div",
+              "style": {
+                "borderStyle": "none none none solid",
+                "padding": "0.5rem",
+                "borderRadius": "0.4rem",
+                "borderWidth": "calc(3em / var(--font-size-no-units, 14))",
+                "marginTop": "0.5rem",
+                "marginBottom": "1rem",
+                "borderColor": "var(--text-color, var(--fg, #333))",
+                "backgroundColor": "color-mix(in srgb, var(--text-color, var(--fg, #333)) 5%, transparent)"
+              },
+              "content": [
+                {
+                  "tag": "div",
+                  "content": {
+                    "tag": "span",
+                    "content": "葦の生い茂った沼地"
+                  }
+                },
+                {
+                  "tag": "div",
+                  "style": {
+                    "marginBottom": "0.7rem"
+                  },
+                  "content": {
+                    "tag": "div",
+                    "content": [
+                      {
+                        "tag": "span",
+                        "content": "a marsh overgrown with "
+                      },
+                      {
+                        "tag": "span",
+                        "style": {
+                          "color": "color-mix(in srgb, lime, var(--text-color, var(--fg, #333)))"
+                        },
+                        "content": {
+                          "tag": "span",
+                          "content": "reeds"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "tag": "div",
+                  "content": {
+                    "tag": "span",
+                    "style": {
+                      "color": "color-mix(in srgb, cyan, var(--text-color, var(--fg, #333)))"
+                    },
+                    "content": {
+                      "tag": "span",
+                      "content": "葦笛"
+                    }
+                  }
+                },
+                {
+                  "tag": "div",
+                  "style": {
+                    "marginBottom": "0rem"
+                  },
+                  "content": {
+                    "tag": "span",
+                    "content": "a reed pipe"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    0,
+    ""
+  ],
+  [
+    "芦",
+    "あし",
+    "",
+    "",
+    0,
+    [
+      {
+        "type": "structured-content",
+        "content": {
+          "tag": "div",
+          "content": [
+            {
+              "tag": "div",
+              "style": {
+                "marginBottom": "0.5rem",
+                "marginTop": "0.5rem"
+              },
+              "content": {
+                "tag": "span",
+                "content": "a reed"
+              }
+            },
+            {
+              "tag": "div",
+              "style": {
+                "borderStyle": "none none none solid",
+                "padding": "0.5rem",
+                "borderRadius": "0.4rem",
+                "borderWidth": "calc(3em / var(--font-size-no-units, 14))",
+                "marginTop": "0.5rem",
+                "marginBottom": "1rem",
+                "borderColor": "var(--text-color, var(--fg, #333))",
+                "backgroundColor": "color-mix(in srgb, var(--text-color, var(--fg, #333)) 5%, transparent)"
+              },
+              "content": [
+                {
+                  "tag": "div",
+                  "content": {
+                    "tag": "span",
+                    "content": "葦の生い茂った沼地"
+                  }
+                },
+                {
+                  "tag": "div",
+                  "style": {
+                    "marginBottom": "0.7rem"
+                  },
+                  "content": {
+                    "tag": "div",
+                    "content": [
+                      {
+                        "tag": "span",
+                        "content": "a marsh overgrown with "
+                      },
+                      {
+                        "tag": "span",
+                        "style": {
+                          "color": "color-mix(in srgb, lime, var(--text-color, var(--fg, #333)))"
+                        },
+                        "content": {
+                          "tag": "span",
+                          "content": "reeds"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "tag": "div",
+                  "content": {
+                    "tag": "span",
+                    "style": {
+                      "color": "color-mix(in srgb, cyan, var(--text-color, var(--fg, #333)))"
+                    },
+                    "content": {
+                      "tag": "span",
+                      "content": "葦笛"
+                    }
+                  }
+                },
+                {
+                  "tag": "div",
+                  "style": {
+                    "marginBottom": "0rem"
+                  },
+                  "content": {
+                    "tag": "span",
+                    "content": "a reed pipe"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    0,
+    ""
+  ],
+  [
+    "蘆",
+    "あし",
+    "",
+    "",
+    0,
+    [
+      {
+        "type": "structured-content",
+        "content": {
+          "tag": "div",
+          "content": [
+            {
+              "tag": "div",
+              "style": {
+                "marginBottom": "0.5rem",
+                "marginTop": "0.5rem"
+              },
+              "content": {
+                "tag": "span",
+                "content": "a reed"
+              }
+            },
+            {
+              "tag": "div",
+              "style": {
+                "borderStyle": "none none none solid",
+                "padding": "0.5rem",
+                "borderRadius": "0.4rem",
+                "borderWidth": "calc(3em / var(--font-size-no-units, 14))",
+                "marginTop": "0.5rem",
+                "marginBottom": "1rem",
+                "borderColor": "var(--text-color, var(--fg, #333))",
+                "backgroundColor": "color-mix(in srgb, var(--text-color, var(--fg, #333)) 5%, transparent)"
+              },
+              "content": [
+                {
+                  "tag": "div",
+                  "content": {
+                    "tag": "span",
+                    "content": "葦の生い茂った沼地"
+                  }
+                },
+                {
+                  "tag": "div",
+                  "style": {
+                    "marginBottom": "0.7rem"
+                  },
+                  "content": {
+                    "tag": "div",
+                    "content": [
+                      {
+                        "tag": "span",
+                        "content": "a marsh overgrown with "
+                      },
+                      {
+                        "tag": "span",
+                        "style": {
+                          "color": "color-mix(in srgb, lime, var(--text-color, var(--fg, #333)))"
+                        },
+                        "content": {
+                          "tag": "span",
+                          "content": "reeds"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "tag": "div",
+                  "content": {
+                    "tag": "span",
+                    "style": {
+                      "color": "color-mix(in srgb, cyan, var(--text-color, var(--fg, #333)))"
+                    },
+                    "content": {
+                      "tag": "span",
+                      "content": "葦笛"
+                    }
+                  }
+                },
+                {
+                  "tag": "div",
+                  "style": {
+                    "marginBottom": "0rem"
+                  },
+                  "content": {
+                    "tag": "span",
+                    "content": "a reed pipe"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    0,
+    ""
+  ]
+]

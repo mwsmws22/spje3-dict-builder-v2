@@ -1,0 +1,11 @@
+{
+  "orth": "いえ",
+  "covers": [
+    "R-COLUMN-SKIP"
+  ],
+  "issues": [],
+  "features": [
+    "FEAT-001"
+  ],
+  "expectsNoEntry": "SKIPPED_COLUMN"
+}

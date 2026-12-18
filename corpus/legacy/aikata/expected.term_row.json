@@ -1,0 +1,51 @@
+[
+  [
+    "合方",
+    "あいかた",
+    "",
+    "",
+    0,
+    [
+      {
+        "type": "structured-content",
+        "content": {
+          "tag": "div",
+          "content": [
+            {
+              "tag": "div",
+              "style": {
+                "marginBottom": "1rem",
+                "marginTop": "0.5rem"
+              },
+              "content": {
+                "tag": "div",
+                "content": [
+                  {
+                    "tag": "span",
+                    "content": "〔歌舞伎の〕a samisen accompaniment (to a Kabuki recitative); 〔謡曲の"
+                  },
+                  {
+                    "tag": "ruby",
+                    "content": [
+                      "囃子方",
+                      {
+                        "tag": "rt",
+                        "content": "はやしかた"
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "span",
+                    "content": "〕an accompaniment (to a Noh chant)"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ],
+    0,
+    ""
+  ]
+]

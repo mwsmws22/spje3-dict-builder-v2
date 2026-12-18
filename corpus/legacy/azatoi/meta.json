@@ -1,0 +1,17 @@
+{
+  "orth": "あざとい",
+  "covers": [
+    "Heading.readingOnly",
+    "Section.plainTopLevel",
+    "Meaning.noIndex",
+    "Meaning.definition",
+    "Meaning.childExample",
+    "Example.underMeaning",
+    "Example.pipeSeparator",
+    "Example.enStyled",
+    "Text.link.readingOnly",
+    "Text.link",
+    "Text.style.italic",
+    "Text.plain"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "orth": "さかて",
+  "covers": [
+    "Heading.readingAndTerm",
+    "Section.plainTopLevel",
+    "Meaning.noIndex",
+    "Meaning.definition",
+    "Text.plain",
+    "Text.link",
+    "Text.link.withSenseSuffix"
+  ]
+}

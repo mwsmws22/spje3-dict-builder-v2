@@ -1,0 +1,100 @@
+[
+  {
+    "term": "朝晩",
+    "reading": "あさばん",
+    "contents": [
+      {
+        "definition": [
+          {
+            "text": "〔朝と晩〕morning and evening"
+          }
+        ],
+        "index": 1,
+        "contents": [
+          {
+            "jp": {
+              "text": "ここ2, 3日，朝晩は特に冷え込むでしょう"
+            },
+            "en": [
+              {
+                "text": "For the next two or three days, it will probably be quite chilly "
+              },
+              {
+                "text": "in the mornings and evenings",
+                "style": "italic"
+              },
+              {
+                "text": "."
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "朝晩植木に水をやる"
+            },
+            "en": [
+              {
+                "text": "water a plant "
+              },
+              {
+                "text": "in the morning and evening",
+                "style": "italic"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "definition": [
+          {
+            "text": "〔いつも〕all the time"
+          }
+        ],
+        "index": 2,
+        "contents": [
+          {
+            "jp": {
+              "text": "朝晩飲んでいては体を壊してしまうぞ"
+            },
+            "en": [
+              {
+                "text": "You will ruin your health if you go on drinking "
+              },
+              {
+                "text": "day in",
+                "style": "italic"
+              },
+              {
+                "text": ", "
+              },
+              {
+                "text": "day out",
+                "style": "italic"
+              },
+              {
+                "text": "."
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "息子のことを朝晩気にかけている"
+            },
+            "en": [
+              {
+                "text": "She worries about her son "
+              },
+              {
+                "text": "every single moment",
+                "style": "italic"
+              },
+              {
+                "text": "."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

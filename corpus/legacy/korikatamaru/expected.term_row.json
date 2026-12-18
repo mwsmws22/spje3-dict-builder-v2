@@ -1,0 +1,94 @@
+[
+  [
+    "凝り固まる",
+    "こりかたまる",
+    "",
+    "v5",
+    0,
+    [
+      {
+        "type": "structured-content",
+        "content": {
+          "tag": "div",
+          "content": [
+            {
+              "tag": "div",
+              "style": {
+                "marginBottom": "0.5rem",
+                "marginTop": "0.5rem"
+              },
+              "content": {
+                "tag": "div",
+                "content": [
+                  {
+                    "tag": "span",
+                    "content": "⇒"
+                  },
+                  {
+                    "tag": "a",
+                    "href": "?query=%E5%87%9D%E3%82%8B&wildcards=off",
+                    "content": {
+                      "tag": "span",
+                      "content": [
+                        {
+                          "tag": "span",
+                          "style": {
+                            "fontWeight": "bold"
+                          },
+                          "content": {
+                            "tag": "span",
+                            "content": "こる"
+                          }
+                        },
+                        {
+                          "tag": "span",
+                          "content": "("
+                        },
+                        {
+                          "tag": "span",
+                          "style": {
+                            "fontWeight": "bold"
+                          },
+                          "content": {
+                            "tag": "span",
+                            "content": "凝る"
+                          }
+                        },
+                        {
+                          "tag": "span",
+                          "content": ")"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "tag": "div",
+              "style": {
+                "marginBottom": "0.5rem"
+              },
+              "content": {
+                "tag": "span",
+                "content": " 〔凝固する〕congeal"
+              }
+            },
+            {
+              "tag": "div",
+              "style": {
+                "marginBottom": "1rem"
+              },
+              "content": {
+                "tag": "span",
+                "content": " 〔夢中になる〕"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    0,
+    ""
+  ]
+]

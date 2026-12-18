@@ -1,0 +1,17 @@
+{
+  "orth": "さげ",
+  "covers": [
+    "Heading.readingAndTerm",
+    "Meaning.index",
+    "Meaning.definition",
+    "Meaning.childExample",
+    "Example.pipeSeparator",
+    "Example.underMeaning",
+    "Example.enStyled",
+    "Text.plain",
+    "Text.style.bold",
+    "Text.style.italic",
+    "Text.link",
+    "Text.link.withSenseSuffix"
+  ]
+}

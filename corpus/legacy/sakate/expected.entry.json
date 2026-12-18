@@ -1,0 +1,23 @@
+[
+  {
+    "term": "酒手",
+    "reading": "さかて",
+    "contents": [
+      {
+        "definition": [
+          {
+            "text": "⇒"
+          },
+          {
+            "text": "さかだい(酒代)II",
+            "link": {
+              "term": "酒代",
+              "reading": "さかだい"
+            }
+          }
+        ],
+        "contents": []
+      }
+    ]
+  }
+]

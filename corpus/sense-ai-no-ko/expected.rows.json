@@ -1,0 +1,181 @@
+[
+  [
+    "合いの子",
+    "あいのこ",
+    "",
+    "",
+    0,
+    [
+      {
+        "type": "structured-content",
+        "content": {
+          "tag": "div",
+          "data": {
+            "sp": "entry"
+          },
+          "content": {
+            "tag": "div",
+            "data": {
+              "sp": "sections"
+            },
+            "content": [
+              {
+                "tag": "div",
+                "data": {
+                  "sp": "section"
+                },
+                "content": [
+                  {
+                    "tag": "div",
+                    "data": {
+                      "sp": "section-head"
+                    },
+                    "content": {
+                      "tag": "span",
+                      "data": {
+                        "sp": "numeral"
+                      },
+                      "content": "I"
+                    }
+                  },
+                  {
+                    "tag": "ol",
+                    "data": {
+                      "sp": "meanings"
+                    },
+                    "content": [
+                      {
+                        "tag": "li",
+                        "data": {
+                          "sp": "meaning"
+                        },
+                        "content": [
+                          {
+                            "tag": "span",
+                            "data": {
+                              "sp": "index"
+                            },
+                            "content": "1"
+                          },
+                          {
+                            "tag": "div",
+                            "data": {
+                              "sp": "definition"
+                            },
+                            "content": [
+                              "⇒",
+                              {
+                                "tag": "a",
+                                "href": "?query=%E6%B7%B7%E8%A1%80%E5%85%90&wildcards=off",
+                                "content": "こんけつじ(混血児)"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "data": {
+                          "sp": "meaning"
+                        },
+                        "content": [
+                          {
+                            "tag": "span",
+                            "data": {
+                              "sp": "index"
+                            },
+                            "content": "2"
+                          },
+                          {
+                            "tag": "div",
+                            "data": {
+                              "sp": "definition"
+                            },
+                            "content": [
+                              "〔動物・植物の〕a cross; a hybrid⇒",
+                              {
+                                "tag": "a",
+                                "href": "?query=%E9%9B%91%E7%A8%AE&wildcards=off",
+                                "content": "ざっしゅ(雑種)"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "div",
+                "data": {
+                  "sp": "section"
+                },
+                "content": [
+                  {
+                    "tag": "div",
+                    "data": {
+                      "sp": "section-head"
+                    },
+                    "content": {
+                      "tag": "span",
+                      "data": {
+                        "sp": "numeral"
+                      },
+                      "content": "II"
+                    }
+                  },
+                  {
+                    "tag": "div",
+                    "data": {
+                      "sp": "definition"
+                    },
+                    "content": [
+                      "〔どっちともつかないもの〕a cross"
+                    ]
+                  },
+                  {
+                    "tag": "ul",
+                    "data": {
+                      "sp": "examples"
+                    },
+                    "content": [
+                      {
+                        "tag": "li",
+                        "data": {
+                          "sp": "example"
+                        },
+                        "content": [
+                          {
+                            "tag": "div",
+                            "data": {
+                              "sp": "ex-jp"
+                            },
+                            "content": [
+                              "これは小説とエッセイの合いの子のような作品だ"
+                            ]
+                          },
+                          {
+                            "tag": "div",
+                            "data": {
+                              "sp": "ex-en"
+                            },
+                            "content": [
+                              "This work is something in between a novel and an essay."
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    ],
+    0,
+    ""
+  ]
+]

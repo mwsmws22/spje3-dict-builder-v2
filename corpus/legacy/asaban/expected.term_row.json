@@ -1,0 +1,256 @@
+[
+  [
+    "朝晩",
+    "あさばん",
+    "",
+    "",
+    0,
+    [
+      {
+        "type": "structured-content",
+        "content": {
+          "tag": "div",
+          "content": [
+            {
+              "tag": "div",
+              "style": {
+                "marginBottom": "0.5rem",
+                "marginTop": "0.5rem"
+              },
+              "content": {
+                "tag": "div",
+                "content": [
+                  {
+                    "tag": "span",
+                    "style": {
+                      "fontWeight": "bold"
+                    },
+                    "content": {
+                      "tag": "span",
+                      "content": "1"
+                    }
+                  },
+                  {
+                    "tag": "span",
+                    "content": " 〔朝と晩〕morning and evening"
+                  }
+                ]
+              }
+            },
+            {
+              "tag": "div",
+              "style": {
+                "borderStyle": "none none none solid",
+                "padding": "0.5rem",
+                "borderRadius": "0.4rem",
+                "borderWidth": "calc(3em / var(--font-size-no-units, 14))",
+                "marginTop": "0.5rem",
+                "marginBottom": "0.5rem",
+                "borderColor": "var(--text-color, var(--fg, #333))",
+                "backgroundColor": "color-mix(in srgb, var(--text-color, var(--fg, #333)) 5%, transparent)"
+              },
+              "content": [
+                {
+                  "tag": "div",
+                  "content": {
+                    "tag": "span",
+                    "content": "ここ2, 3日，朝晩は特に冷え込むでしょう"
+                  }
+                },
+                {
+                  "tag": "div",
+                  "style": {
+                    "marginBottom": "0.7rem"
+                  },
+                  "content": {
+                    "tag": "div",
+                    "content": [
+                      {
+                        "tag": "span",
+                        "content": "For the next two or three days, it will probably be quite chilly "
+                      },
+                      {
+                        "tag": "span",
+                        "style": {
+                          "color": "color-mix(in srgb, lime, var(--text-color, var(--fg, #333)))"
+                        },
+                        "content": {
+                          "tag": "span",
+                          "content": "in the mornings and evenings"
+                        }
+                      },
+                      {
+                        "tag": "span",
+                        "content": "."
+                      }
+                    ]
+                  }
+                },
+                {
+                  "tag": "div",
+                  "content": {
+                    "tag": "span",
+                    "content": "朝晩植木に水をやる"
+                  }
+                },
+                {
+                  "tag": "div",
+                  "style": {
+                    "marginBottom": "0rem"
+                  },
+                  "content": {
+                    "tag": "div",
+                    "content": [
+                      {
+                        "tag": "span",
+                        "content": "water a plant "
+                      },
+                      {
+                        "tag": "span",
+                        "style": {
+                          "color": "color-mix(in srgb, lime, var(--text-color, var(--fg, #333)))"
+                        },
+                        "content": {
+                          "tag": "span",
+                          "content": "in the morning and evening"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "style": {
+                "marginBottom": "0.5rem"
+              },
+              "content": {
+                "tag": "div",
+                "content": [
+                  {
+                    "tag": "span",
+                    "style": {
+                      "fontWeight": "bold"
+                    },
+                    "content": {
+                      "tag": "span",
+                      "content": "2"
+                    }
+                  },
+                  {
+                    "tag": "span",
+                    "content": " 〔いつも〕all the time"
+                  }
+                ]
+              }
+            },
+            {
+              "tag": "div",
+              "style": {
+                "borderStyle": "none none none solid",
+                "padding": "0.5rem",
+                "borderRadius": "0.4rem",
+                "borderWidth": "calc(3em / var(--font-size-no-units, 14))",
+                "marginTop": "0.5rem",
+                "marginBottom": "1rem",
+                "borderColor": "var(--text-color, var(--fg, #333))",
+                "backgroundColor": "color-mix(in srgb, var(--text-color, var(--fg, #333)) 5%, transparent)"
+              },
+              "content": [
+                {
+                  "tag": "div",
+                  "content": {
+                    "tag": "span",
+                    "content": "朝晩飲んでいては体を壊してしまうぞ"
+                  }
+                },
+                {
+                  "tag": "div",
+                  "style": {
+                    "marginBottom": "0.7rem"
+                  },
+                  "content": {
+                    "tag": "div",
+                    "content": [
+                      {
+                        "tag": "span",
+                        "content": "You will ruin your health if you go on drinking "
+                      },
+                      {
+                        "tag": "span",
+                        "style": {
+                          "color": "color-mix(in srgb, lime, var(--text-color, var(--fg, #333)))"
+                        },
+                        "content": {
+                          "tag": "span",
+                          "content": "day in"
+                        }
+                      },
+                      {
+                        "tag": "span",
+                        "content": ", "
+                      },
+                      {
+                        "tag": "span",
+                        "style": {
+                          "color": "color-mix(in srgb, lime, var(--text-color, var(--fg, #333)))"
+                        },
+                        "content": {
+                          "tag": "span",
+                          "content": "day out"
+                        }
+                      },
+                      {
+                        "tag": "span",
+                        "content": "."
+                      }
+                    ]
+                  }
+                },
+                {
+                  "tag": "div",
+                  "content": {
+                    "tag": "span",
+                    "content": "息子のことを朝晩気にかけている"
+                  }
+                },
+                {
+                  "tag": "div",
+                  "style": {
+                    "marginBottom": "0rem"
+                  },
+                  "content": {
+                    "tag": "div",
+                    "content": [
+                      {
+                        "tag": "span",
+                        "content": "She worries about her son "
+                      },
+                      {
+                        "tag": "span",
+                        "style": {
+                          "color": "color-mix(in srgb, lime, var(--text-color, var(--fg, #333)))"
+                        },
+                        "content": {
+                          "tag": "span",
+                          "content": "every single moment"
+                        }
+                      },
+                      {
+                        "tag": "span",
+                        "content": "."
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    0,
+    ""
+  ]
+]

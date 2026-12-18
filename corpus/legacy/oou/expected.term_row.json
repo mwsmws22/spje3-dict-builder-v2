@@ -1,0 +1,758 @@
+[
+  [
+    "覆う",
+    "おおう",
+    "",
+    "v5",
+    0,
+    [
+      {
+        "type": "structured-content",
+        "content": {
+          "tag": "div",
+          "content": [
+            {
+              "tag": "div",
+              "style": {
+                "marginBottom": "0.5rem",
+                "marginTop": "0.5rem"
+              },
+              "content": {
+                "tag": "span",
+                "style": {
+                  "fontWeight": "bold"
+                },
+                "content": {
+                  "tag": "span",
+                  "content": "I"
+                }
+              }
+            },
+            {
+              "tag": "div",
+              "style": {
+                "marginBottom": "0.5rem"
+              },
+              "content": {
+                "tag": "div",
+                "content": [
+                  {
+                    "tag": "span",
+                    "style": {
+                      "fontWeight": "bold"
+                    },
+                    "content": {
+                      "tag": "span",
+                      "content": "1"
+                    }
+                  },
+                  {
+                    "tag": "span",
+                    "content": "  〔上にかぶせる〕cover"
+                  }
+                ]
+              }
+            },
+            {
+              "tag": "div",
+              "style": {
+                "marginBottom": "0.5rem"
+              },
+              "content": {
+                "tag": "div",
+                "content": [
+                  {
+                    "tag": "span",
+                    "style": {
+                      "fontWeight": "bold"
+                    },
+                    "content": {
+                      "tag": "span",
+                      "content": "2"
+                    }
+                  },
+                  {
+                    "tag": "span",
+                    "content": "  〔一面に広がる〕"
+                  }
+                ]
+              }
+            },
+            {
+              "tag": "div",
+              "style": {
+                "marginBottom": "0.5rem"
+              },
+              "content": {
+                "tag": "span",
+                "style": {
+                  "fontWeight": "bold"
+                },
+                "content": {
+                  "tag": "span",
+                  "content": "II"
+                }
+              }
+            },
+            {
+              "tag": "div",
+              "style": {
+                "marginBottom": "0.5rem"
+              },
+              "content": {
+                "tag": "div",
+                "content": [
+                  {
+                    "tag": "span",
+                    "style": {
+                      "fontWeight": "bold"
+                    },
+                    "content": {
+                      "tag": "span",
+                      "content": "1"
+                    }
+                  },
+                  {
+                    "tag": "span",
+                    "content": "  〔包み隠す〕cover up, hide, conceal⇒"
+                  },
+                  {
+                    "tag": "a",
+                    "href": "?query=%E8%A6%86%E3%81%84%E9%9A%A0%E3%81%99&wildcards=off",
+                    "content": {
+                      "tag": "span",
+                      "content": [
+                        {
+                          "tag": "span",
+                          "style": {
+                            "fontWeight": "bold"
+                          },
+                          "content": {
+                            "tag": "span",
+                            "content": "おおいかくす"
+                          }
+                        },
+                        {
+                          "tag": "span",
+                          "content": "("
+                        },
+                        {
+                          "tag": "span",
+                          "style": {
+                            "fontWeight": "bold"
+                          },
+                          "content": {
+                            "tag": "span",
+                            "content": "覆い隠す"
+                          }
+                        },
+                        {
+                          "tag": "span",
+                          "content": ")"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "tag": "div",
+              "style": {
+                "marginBottom": "1rem"
+              },
+              "content": {
+                "tag": "div",
+                "content": [
+                  {
+                    "tag": "span",
+                    "style": {
+                      "fontWeight": "bold"
+                    },
+                    "content": {
+                      "tag": "span",
+                      "content": "2"
+                    }
+                  },
+                  {
+                    "tag": "span",
+                    "content": "  〔広くゆきわたる〕"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ],
+    0,
+    ""
+  ],
+  [
+    "被う",
+    "おおう",
+    "",
+    "v5",
+    0,
+    [
+      {
+        "type": "structured-content",
+        "content": {
+          "tag": "div",
+          "content": [
+            {
+              "tag": "div",
+              "style": {
+                "marginBottom": "0.5rem",
+                "marginTop": "0.5rem"
+              },
+              "content": {
+                "tag": "span",
+                "style": {
+                  "fontWeight": "bold"
+                },
+                "content": {
+                  "tag": "span",
+                  "content": "I"
+                }
+              }
+            },
+            {
+              "tag": "div",
+              "style": {
+                "marginBottom": "0.5rem"
+              },
+              "content": {
+                "tag": "div",
+                "content": [
+                  {
+                    "tag": "span",
+                    "style": {
+                      "fontWeight": "bold"
+                    },
+                    "content": {
+                      "tag": "span",
+                      "content": "1"
+                    }
+                  },
+                  {
+                    "tag": "span",
+                    "content": "  〔上にかぶせる〕cover"
+                  }
+                ]
+              }
+            },
+            {
+              "tag": "div",
+              "style": {
+                "marginBottom": "0.5rem"
+              },
+              "content": {
+                "tag": "div",
+                "content": [
+                  {
+                    "tag": "span",
+                    "style": {
+                      "fontWeight": "bold"
+                    },
+                    "content": {
+                      "tag": "span",
+                      "content": "2"
+                    }
+                  },
+                  {
+                    "tag": "span",
+                    "content": "  〔一面に広がる〕"
+                  }
+                ]
+              }
+            },
+            {
+              "tag": "div",
+              "style": {
+                "marginBottom": "0.5rem"
+              },
+              "content": {
+                "tag": "span",
+                "style": {
+                  "fontWeight": "bold"
+                },
+                "content": {
+                  "tag": "span",
+                  "content": "II"
+                }
+              }
+            },
+            {
+              "tag": "div",
+              "style": {
+                "marginBottom": "0.5rem"
+              },
+              "content": {
+                "tag": "div",
+                "content": [
+                  {
+                    "tag": "span",
+                    "style": {
+                      "fontWeight": "bold"
+                    },
+                    "content": {
+                      "tag": "span",
+                      "content": "1"
+                    }
+                  },
+                  {
+                    "tag": "span",
+                    "content": "  〔包み隠す〕cover up, hide, conceal⇒"
+                  },
+                  {
+                    "tag": "a",
+                    "href": "?query=%E8%A6%86%E3%81%84%E9%9A%A0%E3%81%99&wildcards=off",
+                    "content": {
+                      "tag": "span",
+                      "content": [
+                        {
+                          "tag": "span",
+                          "style": {
+                            "fontWeight": "bold"
+                          },
+                          "content": {
+                            "tag": "span",
+                            "content": "おおいかくす"
+                          }
+                        },
+                        {
+                          "tag": "span",
+                          "content": "("
+                        },
+                        {
+                          "tag": "span",
+                          "style": {
+                            "fontWeight": "bold"
+                          },
+                          "content": {
+                            "tag": "span",
+                            "content": "覆い隠す"
+                          }
+                        },
+                        {
+                          "tag": "span",
+                          "content": ")"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "tag": "div",
+              "style": {
+                "marginBottom": "1rem"
+              },
+              "content": {
+                "tag": "div",
+                "content": [
+                  {
+                    "tag": "span",
+                    "style": {
+                      "fontWeight": "bold"
+                    },
+                    "content": {
+                      "tag": "span",
+                      "content": "2"
+                    }
+                  },
+                  {
+                    "tag": "span",
+                    "content": "  〔広くゆきわたる〕"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ],
+    0,
+    ""
+  ],
+  [
+    "蓋う",
+    "おおう",
+    "",
+    "v5",
+    0,
+    [
+      {
+        "type": "structured-content",
+        "content": {
+          "tag": "div",
+          "content": [
+            {
+              "tag": "div",
+              "style": {
+                "marginBottom": "0.5rem",
+                "marginTop": "0.5rem"
+              },
+              "content": {
+                "tag": "span",
+                "style": {
+                  "fontWeight": "bold"
+                },
+                "content": {
+                  "tag": "span",
+                  "content": "I"
+                }
+              }
+            },
+            {
+              "tag": "div",
+              "style": {
+                "marginBottom": "0.5rem"
+              },
+              "content": {
+                "tag": "div",
+                "content": [
+                  {
+                    "tag": "span",
+                    "style": {
+                      "fontWeight": "bold"
+                    },
+                    "content": {
+                      "tag": "span",
+                      "content": "1"
+                    }
+                  },
+                  {
+                    "tag": "span",
+                    "content": "  〔上にかぶせる〕cover"
+                  }
+                ]
+              }
+            },
+            {
+              "tag": "div",
+              "style": {
+                "marginBottom": "0.5rem"
+              },
+              "content": {
+                "tag": "div",
+                "content": [
+                  {
+                    "tag": "span",
+                    "style": {
+                      "fontWeight": "bold"
+                    },
+                    "content": {
+                      "tag": "span",
+                      "content": "2"
+                    }
+                  },
+                  {
+                    "tag": "span",
+                    "content": "  〔一面に広がる〕"
+                  }
+                ]
+              }
+            },
+            {
+              "tag": "div",
+              "style": {
+                "marginBottom": "0.5rem"
+              },
+              "content": {
+                "tag": "span",
+                "style": {
+                  "fontWeight": "bold"
+                },
+                "content": {
+                  "tag": "span",
+                  "content": "II"
+                }
+              }
+            },
+            {
+              "tag": "div",
+              "style": {
+                "marginBottom": "0.5rem"
+              },
+              "content": {
+                "tag": "div",
+                "content": [
+                  {
+                    "tag": "span",
+                    "style": {
+                      "fontWeight": "bold"
+                    },
+                    "content": {
+                      "tag": "span",
+                      "content": "1"
+                    }
+                  },
+                  {
+                    "tag": "span",
+                    "content": "  〔包み隠す〕cover up, hide, conceal⇒"
+                  },
+                  {
+                    "tag": "a",
+                    "href": "?query=%E8%A6%86%E3%81%84%E9%9A%A0%E3%81%99&wildcards=off",
+                    "content": {
+                      "tag": "span",
+                      "content": [
+                        {
+                          "tag": "span",
+                          "style": {
+                            "fontWeight": "bold"
+                          },
+                          "content": {
+                            "tag": "span",
+                            "content": "おおいかくす"
+                          }
+                        },
+                        {
+                          "tag": "span",
+                          "content": "("
+                        },
+                        {
+                          "tag": "span",
+                          "style": {
+                            "fontWeight": "bold"
+                          },
+                          "content": {
+                            "tag": "span",
+                            "content": "覆い隠す"
+                          }
+                        },
+                        {
+                          "tag": "span",
+                          "content": ")"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "tag": "div",
+              "style": {
+                "marginBottom": "1rem"
+              },
+              "content": {
+                "tag": "div",
+                "content": [
+                  {
+                    "tag": "span",
+                    "style": {
+                      "fontWeight": "bold"
+                    },
+                    "content": {
+                      "tag": "span",
+                      "content": "2"
+                    }
+                  },
+                  {
+                    "tag": "span",
+                    "content": "  〔広くゆきわたる〕"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ],
+    0,
+    ""
+  ],
+  [
+    "蔽う",
+    "おおう",
+    "",
+    "v5",
+    0,
+    [
+      {
+        "type": "structured-content",
+        "content": {
+          "tag": "div",
+          "content": [
+            {
+              "tag": "div",
+              "style": {
+                "marginBottom": "0.5rem",
+                "marginTop": "0.5rem"
+              },
+              "content": {
+                "tag": "span",
+                "style": {
+                  "fontWeight": "bold"
+                },
+                "content": {
+                  "tag": "span",
+                  "content": "I"
+                }
+              }
+            },
+            {
+              "tag": "div",
+              "style": {
+                "marginBottom": "0.5rem"
+              },
+              "content": {
+                "tag": "div",
+                "content": [
+                  {
+                    "tag": "span",
+                    "style": {
+                      "fontWeight": "bold"
+                    },
+                    "content": {
+                      "tag": "span",
+                      "content": "1"
+                    }
+                  },
+                  {
+                    "tag": "span",
+                    "content": "  〔上にかぶせる〕cover"
+                  }
+                ]
+              }
+            },
+            {
+              "tag": "div",
+              "style": {
+                "marginBottom": "0.5rem"
+              },
+              "content": {
+                "tag": "div",
+                "content": [
+                  {
+                    "tag": "span",
+                    "style": {
+                      "fontWeight": "bold"
+                    },
+                    "content": {
+                      "tag": "span",
+                      "content": "2"
+                    }
+                  },
+                  {
+                    "tag": "span",
+                    "content": "  〔一面に広がる〕"
+                  }
+                ]
+              }
+            },
+            {
+              "tag": "div",
+              "style": {
+                "marginBottom": "0.5rem"
+              },
+              "content": {
+                "tag": "span",
+                "style": {
+                  "fontWeight": "bold"
+                },
+                "content": {
+                  "tag": "span",
+                  "content": "II"
+                }
+              }
+            },
+            {
+              "tag": "div",
+              "style": {
+                "marginBottom": "0.5rem"
+              },
+              "content": {
+                "tag": "div",
+                "content": [
+                  {
+                    "tag": "span",
+                    "style": {
+                      "fontWeight": "bold"
+                    },
+                    "content": {
+                      "tag": "span",
+                      "content": "1"
+                    }
+                  },
+                  {
+                    "tag": "span",
+                    "content": "  〔包み隠す〕cover up, hide, conceal⇒"
+                  },
+                  {
+                    "tag": "a",
+                    "href": "?query=%E8%A6%86%E3%81%84%E9%9A%A0%E3%81%99&wildcards=off",
+                    "content": {
+                      "tag": "span",
+                      "content": [
+                        {
+                          "tag": "span",
+                          "style": {
+                            "fontWeight": "bold"
+                          },
+                          "content": {
+                            "tag": "span",
+                            "content": "おおいかくす"
+                          }
+                        },
+                        {
+                          "tag": "span",
+                          "content": "("
+                        },
+                        {
+                          "tag": "span",
+                          "style": {
+                            "fontWeight": "bold"
+                          },
+                          "content": {
+                            "tag": "span",
+                            "content": "覆い隠す"
+                          }
+                        },
+                        {
+                          "tag": "span",
+                          "content": ")"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "tag": "div",
+              "style": {
+                "marginBottom": "1rem"
+              },
+              "content": {
+                "tag": "div",
+                "content": [
+                  {
+                    "tag": "span",
+                    "style": {
+                      "fontWeight": "bold"
+                    },
+                    "content": {
+                      "tag": "span",
+                      "content": "2"
+                    }
+                  },
+                  {
+                    "tag": "span",
+                    "content": "  〔広くゆきわたる〕"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ],
+    0,
+    ""
+  ]
+]

@@ -1,0 +1,13 @@
+{
+  "orth": "あいがも",
+  "covers": [
+    "Heading.multiKanjiDot",
+    "Heading.notationStrip",
+    "Heading.readingAndTerm",
+    "Entry.multiHeadingShareContents",
+    "Section.plainTopLevel",
+    "Meaning.noIndex",
+    "Meaning.definition",
+    "Text.plain"
+  ]
+}

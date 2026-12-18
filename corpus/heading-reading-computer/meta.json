@@ -1,0 +1,14 @@
+{
+  "orth": "コンピュ゗タ",
+  "covers": [
+    "R-HEADING-READING",
+    "R-MEANING-PLAIN",
+    "R-EXAMPLE",
+    "R-TEXT-STYLE",
+    "R-SERIALIZE-PARENT"
+  ],
+  "issues": [],
+  "features": [
+    "FEAT-001"
+  ]
+}

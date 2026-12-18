@@ -1,0 +1,18 @@
+{
+  "orth": "しょき",
+  "covers": [
+    "Heading.readingAndTerm",
+    "Meaning.index",
+    "Meaning.noIndex",
+    "Meaning.definition",
+    "Meaning.childExample",
+    "Example.pipeSeparator",
+    "Example.underMeaning",
+    "Example.enStyled",
+    "Text.plain",
+    "Text.style.italic",
+    "Text.style.bold",
+    "Text.link",
+    "Text.link.readingOnly"
+  ]
+}

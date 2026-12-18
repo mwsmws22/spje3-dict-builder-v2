@@ -1,0 +1,171 @@
+[
+  [
+    "開院",
+    "かいいん",
+    "",
+    "",
+    0,
+    [
+      {
+        "type": "structured-content",
+        "content": {
+          "tag": "div",
+          "content": [
+            {
+              "tag": "div",
+              "style": {
+                "marginBottom": "0.5rem",
+                "marginTop": "0.5rem"
+              },
+              "content": {
+                "tag": "div",
+                "content": [
+                  {
+                    "tag": "span",
+                    "style": {
+                      "fontWeight": "bold"
+                    },
+                    "content": {
+                      "tag": "span",
+                      "content": "1"
+                    }
+                  },
+                  {
+                    "tag": "span",
+                    "content": " 〔国会の〕the opening of the Diet"
+                  }
+                ]
+              }
+            },
+            {
+              "tag": "div",
+              "style": {
+                "marginBottom": "0.5rem"
+              },
+              "content": {
+                "tag": "div",
+                "content": [
+                  {
+                    "tag": "span",
+                    "style": {
+                      "fontWeight": "bold"
+                    },
+                    "content": {
+                      "tag": "span",
+                      "content": "2"
+                    }
+                  },
+                  {
+                    "tag": "span",
+                    "content": " 〔病院などの〕"
+                  }
+                ]
+              }
+            },
+            {
+              "tag": "div",
+              "style": {
+                "borderStyle": "none none none solid",
+                "padding": "0.5rem",
+                "borderRadius": "0.4rem",
+                "borderWidth": "calc(3em / var(--font-size-no-units, 14))",
+                "marginTop": "0.5rem",
+                "marginBottom": "0.5rem",
+                "borderColor": "var(--text-color, var(--fg, #333))",
+                "backgroundColor": "color-mix(in srgb, var(--text-color, var(--fg, #333)) 5%, transparent)"
+              },
+              "content": [
+                {
+                  "tag": "div",
+                  "content": {
+                    "tag": "span",
+                    "content": "病院は9時開院だ"
+                  }
+                },
+                {
+                  "tag": "div",
+                  "style": {
+                    "marginBottom": "0rem"
+                  },
+                  "content": {
+                    "tag": "div",
+                    "content": [
+                      {
+                        "tag": "span",
+                        "content": "The hospital "
+                      },
+                      {
+                        "tag": "span",
+                        "style": {
+                          "color": "color-mix(in srgb, lime, var(--text-color, var(--fg, #333)))"
+                        },
+                        "content": {
+                          "tag": "span",
+                          "content": "opens"
+                        }
+                      },
+                      {
+                        "tag": "span",
+                        "content": " at 9 a.m."
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "style": {
+                "marginBottom": "0.5rem"
+              },
+              "content": {
+                "tag": "span",
+                "content": "〔国会の〕"
+              }
+            },
+            {
+              "tag": "div",
+              "style": {
+                "borderStyle": "none none none solid",
+                "padding": "0.5rem",
+                "borderRadius": "0.4rem",
+                "borderWidth": "calc(3em / var(--font-size-no-units, 14))",
+                "marginTop": "0.5rem",
+                "marginBottom": "1rem",
+                "borderColor": "var(--text-color, var(--fg, #333))",
+                "backgroundColor": "color-mix(in srgb, var(--text-color, var(--fg, #333)) 5%, transparent)"
+              },
+              "content": [
+                {
+                  "tag": "div",
+                  "content": {
+                    "tag": "span",
+                    "style": {
+                      "color": "color-mix(in srgb, cyan, var(--text-color, var(--fg, #333)))"
+                    },
+                    "content": {
+                      "tag": "span",
+                      "content": "開院式"
+                    }
+                  }
+                },
+                {
+                  "tag": "div",
+                  "style": {
+                    "marginBottom": "0rem"
+                  },
+                  "content": {
+                    "tag": "span",
+                    "content": "the opening ceremony of the Diet"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    0,
+    ""
+  ]
+]

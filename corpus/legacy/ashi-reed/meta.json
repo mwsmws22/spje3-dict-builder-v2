@@ -1,0 +1,19 @@
+{
+  "orth": "あし",
+  "covers": [
+    "Heading.multiKanjiDot",
+    "Heading.notationStrip",
+    "Heading.readingAndTerm",
+    "Entry.multiHeadingShareContents",
+    "Section.plainTopLevel",
+    "Meaning.noIndex",
+    "Meaning.definition",
+    "Meaning.childExample",
+    "Example.underMeaning",
+    "Example.pipeSeparator",
+    "Example.enStyled",
+    "Text.plain",
+    "Text.style.italic",
+    "Text.style.bold"
+  ]
+}

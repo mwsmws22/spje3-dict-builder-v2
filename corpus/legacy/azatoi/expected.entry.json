@@ -1,0 +1,41 @@
+[
+  {
+    "term": "あざとい",
+    "reading": "あざとい",
+    "contents": [
+      {
+        "definition": [
+          {
+            "text": "〔やり方があくどい〕unscrupulous; 〔小利口な〕clever⇒"
+          },
+          {
+            "text": "あくどい",
+            "link": {
+              "term": "あくどい",
+              "reading": "あくどい"
+            }
+          }
+        ],
+        "contents": [
+          {
+            "jp": {
+              "text": "あざとい商法"
+            },
+            "en": [
+              {
+                "text": "an "
+              },
+              {
+                "text": "unscrupulous",
+                "style": "italic"
+              },
+              {
+                "text": " business practice [method]"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

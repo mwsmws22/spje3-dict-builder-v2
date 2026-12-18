@@ -1,0 +1,436 @@
+[
+  [
+    "初期",
+    "しょき",
+    "",
+    "",
+    0,
+    [
+      {
+        "type": "structured-content",
+        "content": {
+          "tag": "div",
+          "content": [
+            {
+              "tag": "div",
+              "style": {
+                "marginBottom": "0.5rem",
+                "marginTop": "0.5rem"
+              },
+              "content": {
+                "tag": "div",
+                "content": [
+                  {
+                    "tag": "span",
+                    "style": {
+                      "fontWeight": "bold"
+                    },
+                    "content": {
+                      "tag": "span",
+                      "content": "1"
+                    }
+                  },
+                  {
+                    "tag": "span",
+                    "content": " 〔時代の〕the early days ((of))"
+                  }
+                ]
+              }
+            },
+            {
+              "tag": "div",
+              "style": {
+                "borderStyle": "none none none solid",
+                "padding": "0.5rem",
+                "borderRadius": "0.4rem",
+                "borderWidth": "calc(3em / var(--font-size-no-units, 14))",
+                "marginTop": "0.5rem",
+                "marginBottom": "0.5rem",
+                "borderColor": "var(--text-color, var(--fg, #333))",
+                "backgroundColor": "color-mix(in srgb, var(--text-color, var(--fg, #333)) 5%, transparent)"
+              },
+              "content": [
+                {
+                  "tag": "div",
+                  "content": {
+                    "tag": "span",
+                    "content": "昭和の初期に"
+                  }
+                },
+                {
+                  "tag": "div",
+                  "style": {
+                    "marginBottom": "0.7rem"
+                  },
+                  "content": {
+                    "tag": "div",
+                    "content": [
+                      {
+                        "tag": "span",
+                        "content": "in "
+                      },
+                      {
+                        "tag": "span",
+                        "style": {
+                          "color": "color-mix(in srgb, lime, var(--text-color, var(--fg, #333)))"
+                        },
+                        "content": {
+                          "tag": "span",
+                          "content": "the early"
+                        }
+                      },
+                      {
+                        "tag": "span",
+                        "content": " Showa "
+                      },
+                      {
+                        "tag": "span",
+                        "style": {
+                          "color": "color-mix(in srgb, lime, var(--text-color, var(--fg, #333)))"
+                        },
+                        "content": {
+                          "tag": "span",
+                          "content": "period"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "tag": "div",
+                  "content": {
+                    "tag": "span",
+                    "content": "19世紀の初期に"
+                  }
+                },
+                {
+                  "tag": "div",
+                  "style": {
+                    "marginBottom": "0rem"
+                  },
+                  "content": {
+                    "tag": "div",
+                    "content": [
+                      {
+                        "tag": "span",
+                        "style": {
+                          "color": "color-mix(in srgb, lime, var(--text-color, var(--fg, #333)))"
+                        },
+                        "content": {
+                          "tag": "span",
+                          "content": "early"
+                        }
+                      },
+                      {
+                        "tag": "span",
+                        "content": " in the nineteenth century"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "style": {
+                "marginBottom": "0.5rem"
+              },
+              "content": {
+                "tag": "div",
+                "content": [
+                  {
+                    "tag": "span",
+                    "style": {
+                      "fontWeight": "bold"
+                    },
+                    "content": {
+                      "tag": "span",
+                      "content": "2"
+                    }
+                  },
+                  {
+                    "tag": "span",
+                    "content": " 〔段階の〕"
+                  }
+                ]
+              }
+            },
+            {
+              "tag": "div",
+              "style": {
+                "borderStyle": "none none none solid",
+                "padding": "0.5rem",
+                "borderRadius": "0.4rem",
+                "borderWidth": "calc(3em / var(--font-size-no-units, 14))",
+                "marginTop": "0.5rem",
+                "marginBottom": "0.5rem",
+                "borderColor": "var(--text-color, var(--fg, #333))",
+                "backgroundColor": "color-mix(in srgb, var(--text-color, var(--fg, #333)) 5%, transparent)"
+              },
+              "content": [
+                {
+                  "tag": "div",
+                  "content": {
+                    "tag": "span",
+                    "content": "文明の初期"
+                  }
+                },
+                {
+                  "tag": "div",
+                  "style": {
+                    "marginBottom": "0.7rem"
+                  },
+                  "content": {
+                    "tag": "div",
+                    "content": [
+                      {
+                        "tag": "span",
+                        "style": {
+                          "color": "color-mix(in srgb, lime, var(--text-color, var(--fg, #333)))"
+                        },
+                        "content": {
+                          "tag": "span",
+                          "content": "the early"
+                        }
+                      },
+                      {
+                        "tag": "span",
+                        "content": " ["
+                      },
+                      {
+                        "tag": "span",
+                        "style": {
+                          "color": "color-mix(in srgb, lime, var(--text-color, var(--fg, #333)))"
+                        },
+                        "content": {
+                          "tag": "span",
+                          "content": "first"
+                        }
+                      },
+                      {
+                        "tag": "span",
+                        "content": "] "
+                      },
+                      {
+                        "tag": "span",
+                        "style": {
+                          "color": "color-mix(in srgb, lime, var(--text-color, var(--fg, #333)))"
+                        },
+                        "content": {
+                          "tag": "span",
+                          "content": "stages"
+                        }
+                      },
+                      {
+                        "tag": "span",
+                        "content": " of civilization"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "tag": "div",
+                  "content": {
+                    "tag": "span",
+                    "content": "彼の病気は初期の肺結核である"
+                  }
+                },
+                {
+                  "tag": "div",
+                  "style": {
+                    "marginBottom": "0.7rem"
+                  },
+                  "content": {
+                    "tag": "div",
+                    "content": [
+                      {
+                        "tag": "span",
+                        "content": "He is in "
+                      },
+                      {
+                        "tag": "span",
+                        "style": {
+                          "color": "color-mix(in srgb, lime, var(--text-color, var(--fg, #333)))"
+                        },
+                        "content": {
+                          "tag": "span",
+                          "content": "the early stages"
+                        }
+                      },
+                      {
+                        "tag": "span",
+                        "content": " of tuberculosis."
+                      }
+                    ]
+                  }
+                },
+                {
+                  "tag": "div",
+                  "content": {
+                    "tag": "span",
+                    "content": "初期の段階にある産業"
+                  }
+                },
+                {
+                  "tag": "div",
+                  "style": {
+                    "marginBottom": "0.7rem"
+                  },
+                  "content": {
+                    "tag": "div",
+                    "content": [
+                      {
+                        "tag": "span",
+                        "content": "(an) industry in its "
+                      },
+                      {
+                        "tag": "span",
+                        "style": {
+                          "color": "color-mix(in srgb, lime, var(--text-color, var(--fg, #333)))"
+                        },
+                        "content": {
+                          "tag": "span",
+                          "content": "infancy"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "tag": "div",
+                  "content": {
+                    "tag": "span",
+                    "style": {
+                      "color": "color-mix(in srgb, cyan, var(--text-color, var(--fg, #333)))"
+                    },
+                    "content": {
+                      "tag": "span",
+                      "content": "初期化"
+                    }
+                  }
+                },
+                {
+                  "tag": "div",
+                  "style": {
+                    "marginBottom": "0.7rem"
+                  },
+                  "content": {
+                    "tag": "span",
+                    "content": "〔フロッピーディスクなどの〕initialization, formatting"
+                  }
+                },
+                {
+                  "tag": "div",
+                  "content": {
+                    "tag": "span",
+                    "content": "初期化する"
+                  }
+                },
+                {
+                  "tag": "div",
+                  "style": {
+                    "marginBottom": "0.7rem"
+                  },
+                  "content": {
+                    "tag": "span",
+                    "content": "initialize, format ((a new disk))"
+                  }
+                },
+                {
+                  "tag": "div",
+                  "content": {
+                    "tag": "span",
+                    "content": "初期化済みディスク"
+                  }
+                },
+                {
+                  "tag": "div",
+                  "style": {
+                    "marginBottom": "0.7rem"
+                  },
+                  "content": {
+                    "tag": "div",
+                    "content": [
+                      {
+                        "tag": "span",
+                        "content": "a (pre) "
+                      },
+                      {
+                        "tag": "span",
+                        "style": {
+                          "color": "color-mix(in srgb, lime, var(--text-color, var(--fg, #333)))"
+                        },
+                        "content": {
+                          "tag": "span",
+                          "content": "formatted"
+                        }
+                      },
+                      {
+                        "tag": "span",
+                        "content": " disk"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "tag": "div",
+                  "content": {
+                    "tag": "span",
+                    "style": {
+                      "color": "color-mix(in srgb, cyan, var(--text-color, var(--fg, #333)))"
+                    },
+                    "content": {
+                      "tag": "span",
+                      "content": "初期設定"
+                    }
+                  }
+                },
+                {
+                  "tag": "div",
+                  "style": {
+                    "marginBottom": "0rem"
+                  },
+                  "content": {
+                    "tag": "span",
+                    "content": "initial setting"
+                  }
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "style": {
+                "marginBottom": "1rem"
+              },
+              "content": {
+                "tag": "div",
+                "content": [
+                  {
+                    "tag": "span",
+                    "content": "⇒"
+                  },
+                  {
+                    "tag": "a",
+                    "href": "?query=%E3%82%B3%E3%83%A9%E3%83%A0%E3%80%8C%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E3%83%BC%E3%82%BF%E3%80%8D&wildcards=off",
+                    "content": {
+                      "tag": "span",
+                      "style": {
+                        "fontWeight": "bold"
+                      },
+                      "content": {
+                        "tag": "span",
+                        "content": "コラム「コンピュータ」"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ],
+    0,
+    ""
+  ]
+]

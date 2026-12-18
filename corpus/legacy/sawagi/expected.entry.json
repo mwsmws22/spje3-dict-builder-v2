@@ -1,0 +1,341 @@
+[
+  {
+    "term": "騒ぎ",
+    "reading": "さわぎ",
+    "contents": [
+      {
+        "definition": [
+          {
+            "text": "〔"
+          },
+          {
+            "text": "喧騒",
+            "ruby": "けんそう"
+          },
+          {
+            "text": "〕noise; an uproar"
+          }
+        ],
+        "index": 1,
+        "contents": [
+          {
+            "jp": {
+              "text": "どんちゃん騒ぎをする"
+            },
+            "en": [
+              {
+                "text": "drink and make merry"
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "空騒ぎ (をする)"
+            },
+            "en": [
+              {
+                "text": "(raise) "
+              },
+              {
+                "text": "a",
+                "style": "italic"
+              },
+              {
+                "text": " great "
+              },
+              {
+                "text": "fuss",
+                "style": "italic"
+              },
+              {
+                "text": " about nothing"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "definition": [
+          {
+            "text": "〔ごたごた〕"
+          }
+        ],
+        "index": 2,
+        "contents": [
+          {
+            "jp": {
+              "text": "引っ越し騒ぎ"
+            },
+            "en": [
+              {
+                "text": "the "
+              },
+              {
+                "text": "tumult",
+                "style": "italic"
+              },
+              {
+                "text": " of moving"
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "離婚騒ぎ"
+            },
+            "en": [
+              {
+                "text": "the "
+              },
+              {
+                "text": "fuss",
+                "style": "italic"
+              },
+              {
+                "text": " surrounding a divorce"
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "新聞のスクープがこの騒ぎの発端となった"
+            },
+            "en": [
+              {
+                "text": "The newspaper scoop touched off this "
+              },
+              {
+                "text": "commotion",
+                "style": "italic"
+              },
+              {
+                "text": "."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "definition": [
+          {
+            "text": "〔騒動〕a tumult; an uproar"
+          }
+        ],
+        "index": 3,
+        "contents": [
+          {
+            "jp": {
+              "text": "大騒ぎをする"
+            },
+            "en": [
+              {
+                "text": "make "
+              },
+              {
+                "text": "a fuss",
+                "style": "italic"
+              },
+              {
+                "text": " ((over))"
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "そのニュースで家中大騒ぎになった"
+            },
+            "en": [
+              {
+                "text": "The news caused great "
+              },
+              {
+                "text": "excitement",
+                "style": "italic"
+              },
+              {
+                "text": " in the family."
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "町中上を下への大騒ぎだった"
+            },
+            "en": [
+              {
+                "text": "The whole town was in great "
+              },
+              {
+                "text": "confusion",
+                "style": "italic"
+              },
+              {
+                "text": "."
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "集会は大騒ぎであった"
+            },
+            "en": [
+              {
+                "text": "The assembly was in "
+              },
+              {
+                "text": "an uproar",
+                "style": "italic"
+              },
+              {
+                "text": "."
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "この騒ぎで演奏会は途中で中止された"
+            },
+            "en": [
+              {
+                "text": "The concert was canceled in the middle because of the "
+              },
+              {
+                "text": "disturbance",
+                "style": "italic"
+              },
+              {
+                "text": "."
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "警官が来て聴衆の騒ぎはようやくおさまった"
+            },
+            "en": [
+              {
+                "text": "With the arrival of the police, order was restored in the audience."
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "騒ぎに巻き込まれて1人の少女が死亡した"
+            },
+            "en": [
+              {
+                "text": "A girl was killed in the midst of "
+              },
+              {
+                "text": "the tumult",
+                "style": "italic"
+              },
+              {
+                "text": "."
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "裏通りで発砲騒ぎがあった"
+            },
+            "en": [
+              {
+                "text": "There was "
+              },
+              {
+                "text": "a",
+                "style": "italic"
+              },
+              {
+                "text": " big "
+              },
+              {
+                "text": "uproar",
+                "style": "italic"
+              },
+              {
+                "text": " about a shooting incident in the alley."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "definition": [
+          {
+            "text": "〔騒乱〕a disturbance; 〔動乱〕a commotion"
+          }
+        ],
+        "index": 4,
+        "contents": [
+          {
+            "jp": {
+              "text": "騒ぎを起こす"
+            },
+            "en": [
+              {
+                "text": "cause "
+              },
+              {
+                "text": "a disturbance",
+                "style": "italic"
+              },
+              {
+                "text": " ["
+              },
+              {
+                "text": "commotion",
+                "style": "italic"
+              },
+              {
+                "text": "]"
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "騒ぎを鎮める"
+            },
+            "en": [
+              {
+                "text": "suppress [put down] "
+              },
+              {
+                "text": "a disturbance",
+                "style": "italic"
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "…どころの騒ぎではない",
+              "style": "bold"
+            },
+            "en": []
+          },
+          {
+            "jp": {
+              "text": "ところが彼らにとっては笑うどころの騒ぎではなかった"
+            },
+            "en": [
+              {
+                "text": "But it was no laughing matter for them."
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "その事故のため宴会どころの騒ぎではなくなった"
+            },
+            "en": [
+              {
+                "text": "The accident wiped all thought of the party from our minds."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

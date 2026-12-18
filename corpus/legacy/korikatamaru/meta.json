@@ -1,0 +1,12 @@
+{
+  "orth": "こりかたまる",
+  "covers": [
+    "Heading.readingAndTerm",
+    "Section.plainTopLevel",
+    "Meaning.noIndex",
+    "Meaning.definition",
+    "Sense.nestedNumeralChild",
+    "Text.plain",
+    "Text.link"
+  ]
+}

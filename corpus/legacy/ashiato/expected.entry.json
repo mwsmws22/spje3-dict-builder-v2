@@ -1,0 +1,82 @@
+[
+  {
+    "term": "足跡",
+    "reading": "あしあと",
+    "contents": [
+      {
+        "definition": [
+          {
+            "text": "〔後に残る足の跡〕a footprint, a footmark; 〔人や動物の足跡〕tracks"
+          }
+        ],
+        "numeral": "I",
+        "contents": [
+          {
+            "jp": {
+              "text": "道に大きな足跡が残されていた"
+            },
+            "en": [
+              {
+                "text": "There were large "
+              },
+              {
+                "text": "footprints",
+                "style": "italic"
+              },
+              {
+                "text": " on the path."
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "我々は猟犬の足跡を追った"
+            },
+            "en": [
+              {
+                "text": "We followed "
+              },
+              {
+                "text": "the tracks",
+                "style": "italic"
+              },
+              {
+                "text": " left by the hounds."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "numeral": "II",
+        "contents": [
+          {
+            "definition": [
+              {
+                "text": " 〔逃げた行方〕"
+              }
+            ],
+            "index": 1,
+            "contents": []
+          },
+          {
+            "definition": [
+              {
+                "text": " 〔業績〕⇒"
+              },
+              {
+                "text": "そくせき(足跡)II",
+                "link": {
+                  "term": "足跡",
+                  "reading": "そくせき"
+                }
+              }
+            ],
+            "index": 2,
+            "contents": []
+          }
+        ]
+      }
+    ]
+  }
+]

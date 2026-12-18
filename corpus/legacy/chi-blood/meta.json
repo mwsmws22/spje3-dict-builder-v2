@@ -1,0 +1,16 @@
+{
+  "orth": "ち",
+  "covers": [
+    "Heading.readingAndTerm",
+    "Meaning.index",
+    "Meaning.definition",
+    "Meaning.childExample",
+    "Example.underMeaning",
+    "Example.pipeSeparator",
+    "Example.bulletOnly",
+    "Example.enStyled",
+    "Text.style.italic",
+    "Text.style.bold",
+    "Text.plain"
+  ]
+}

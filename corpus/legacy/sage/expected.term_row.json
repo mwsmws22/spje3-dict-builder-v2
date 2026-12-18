@@ -1,0 +1,216 @@
+[
+  [
+    "下げ",
+    "さげ",
+    "",
+    "",
+    0,
+    [
+      {
+        "type": "structured-content",
+        "content": {
+          "tag": "div",
+          "content": [
+            {
+              "tag": "div",
+              "style": {
+                "marginBottom": "0.5rem",
+                "marginTop": "0.5rem"
+              },
+              "content": {
+                "tag": "div",
+                "content": [
+                  {
+                    "tag": "span",
+                    "style": {
+                      "fontWeight": "bold"
+                    },
+                    "content": {
+                      "tag": "span",
+                      "content": "1"
+                    }
+                  },
+                  {
+                    "tag": "span",
+                    "content": " 〔相場の〕⇒"
+                  },
+                  {
+                    "tag": "a",
+                    "href": "?query=%E4%B8%8B%E8%90%BD&wildcards=off",
+                    "content": {
+                      "tag": "span",
+                      "content": [
+                        {
+                          "tag": "span",
+                          "style": {
+                            "fontWeight": "bold"
+                          },
+                          "content": {
+                            "tag": "span",
+                            "content": "げらく"
+                          }
+                        },
+                        {
+                          "tag": "span",
+                          "content": "("
+                        },
+                        {
+                          "tag": "span",
+                          "style": {
+                            "fontWeight": "bold"
+                          },
+                          "content": {
+                            "tag": "span",
+                            "content": "下落"
+                          }
+                        },
+                        {
+                          "tag": "span",
+                          "content": ")"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "tag": "div",
+              "style": {
+                "marginBottom": "0.5rem"
+              },
+              "content": {
+                "tag": "div",
+                "content": [
+                  {
+                    "tag": "span",
+                    "style": {
+                      "fontWeight": "bold"
+                    },
+                    "content": {
+                      "tag": "span",
+                      "content": "2"
+                    }
+                  },
+                  {
+                    "tag": "span",
+                    "content": " 〔落語の〕⇒"
+                  },
+                  {
+                    "tag": "a",
+                    "href": "?query=%E8%90%BD%E3%81%A1&wildcards=off",
+                    "content": {
+                      "tag": "span",
+                      "content": [
+                        {
+                          "tag": "span",
+                          "style": {
+                            "fontWeight": "bold"
+                          },
+                          "content": {
+                            "tag": "span",
+                            "content": "おち"
+                          }
+                        },
+                        {
+                          "tag": "span",
+                          "content": "("
+                        },
+                        {
+                          "tag": "span",
+                          "style": {
+                            "fontWeight": "bold"
+                          },
+                          "content": {
+                            "tag": "span",
+                            "content": "落ち"
+                          }
+                        },
+                        {
+                          "tag": "span",
+                          "content": ")II 2"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "tag": "div",
+              "style": {
+                "borderStyle": "none none none solid",
+                "padding": "0.5rem",
+                "borderRadius": "0.4rem",
+                "borderWidth": "calc(3em / var(--font-size-no-units, 14))",
+                "marginTop": "0.5rem",
+                "marginBottom": "1rem",
+                "borderColor": "var(--text-color, var(--fg, #333))",
+                "backgroundColor": "color-mix(in srgb, var(--text-color, var(--fg, #333)) 5%, transparent)"
+              },
+              "content": [
+                {
+                  "tag": "div",
+                  "content": {
+                    "tag": "span",
+                    "style": {
+                      "color": "color-mix(in srgb, cyan, var(--text-color, var(--fg, #333)))"
+                    },
+                    "content": {
+                      "tag": "span",
+                      "content": "下げ幅"
+                    }
+                  }
+                },
+                {
+                  "tag": "div",
+                  "style": {
+                    "marginBottom": "0.7rem"
+                  },
+                  "content": {
+                    "tag": "span",
+                    "content": ""
+                  }
+                },
+                {
+                  "tag": "div",
+                  "content": {
+                    "tag": "span",
+                    "content": "公定歩合の下げ幅は0.3％になろう"
+                  }
+                },
+                {
+                  "tag": "div",
+                  "style": {
+                    "marginBottom": "0rem"
+                  },
+                  "content": {
+                    "tag": "div",
+                    "content": [
+                      {
+                        "tag": "span",
+                        "style": {
+                          "color": "color-mix(in srgb, lime, var(--text-color, var(--fg, #333)))"
+                        },
+                        "content": {
+                          "tag": "span",
+                          "content": "The range of the cut"
+                        }
+                      },
+                      {
+                        "tag": "span",
+                        "content": " in the official rate is expected to be 0.3 percent."
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    0,
+    ""
+  ]
+]

@@ -1,0 +1,11 @@
+{
+  "orth": "アゕガイル",
+  "covers": [
+    "R-APPENDIX-STOP"
+  ],
+  "issues": [],
+  "features": [
+    "FEAT-001"
+  ],
+  "expectsNoEntry": "APPENDIX_STOP"
+}

@@ -1,0 +1,74 @@
+[
+  [
+    "酒手",
+    "さかて",
+    "",
+    "",
+    0,
+    [
+      {
+        "type": "structured-content",
+        "content": {
+          "tag": "div",
+          "content": [
+            {
+              "tag": "div",
+              "style": {
+                "marginBottom": "1rem",
+                "marginTop": "0.5rem"
+              },
+              "content": {
+                "tag": "div",
+                "content": [
+                  {
+                    "tag": "span",
+                    "content": "⇒"
+                  },
+                  {
+                    "tag": "a",
+                    "href": "?query=%E9%85%92%E4%BB%A3&wildcards=off",
+                    "content": {
+                      "tag": "span",
+                      "content": [
+                        {
+                          "tag": "span",
+                          "style": {
+                            "fontWeight": "bold"
+                          },
+                          "content": {
+                            "tag": "span",
+                            "content": "さかだい"
+                          }
+                        },
+                        {
+                          "tag": "span",
+                          "content": "("
+                        },
+                        {
+                          "tag": "span",
+                          "style": {
+                            "fontWeight": "bold"
+                          },
+                          "content": {
+                            "tag": "span",
+                            "content": "酒代"
+                          }
+                        },
+                        {
+                          "tag": "span",
+                          "content": ")II"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ],
+    0,
+    ""
+  ]
+]

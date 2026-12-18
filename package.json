@@ -1,0 +1,60 @@
+{
+  "name": "spje3-dict-builder-v2",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Fresh jawikt-style Yomitan dictionary builder for Shogakukan Progressive Japanese-English Dictionary 3rd ed. (SPJE3) Kindle HTML — green theme, no dict server",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "fetch": "node scripts/fetch.mjs",
+    "ensure-yomitan": "node scripts/ensure-yomitan.mjs",
+    "ref:index": "node scripts/ref-index.mjs",
+    "validate": "node scripts/validate.mjs",
+    "snapshot": "node scripts/snapshot.mjs",
+    "sample": "node scripts/sample.mjs",
+    "report": "node scripts/report.mjs",
+    "status": "node scripts/status.mjs",
+    "docs:types": "tsx scripts/docs-types.mjs",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint . && npm run guard:expected && npm run guard:data",
+    "guard:expected": "node scripts/guard-expected.mjs",
+    "guard:data": "node scripts/guard-data.mjs",
+    "test": "node --test --import tsx --test-reporter=dot",
+    "test:verbose": "node --test --import tsx --test-reporter=spec",
+    "corpus:add": "tsx scripts/corpus.mjs add",
+    "corpus:diff": "tsx scripts/corpus.mjs diff",
+    "corpus:freeze": "tsx scripts/corpus.mjs freeze",
+    "legacy:diff": "tsx scripts/legacy-diff.mjs",
+    "coverage:strict": "tsx scripts/coverage-strict.mjs",
+    "trace:check": "tsx scripts/trace.mjs",
+    "lint:css": "tsx scripts/css-lint.mjs",
+    "lint:leak": "node scripts/leak-lint.mjs",
+    "budget:check": "node scripts/verify.mjs --budget",
+    "visual": "tsx scripts/visual.mjs",
+    "build": "tsx scripts/build.mjs",
+    "build:sample": "tsx scripts/build.mjs --sample",
+    "verify": "node scripts/verify.mjs",
+    "pretest": "node scripts/ref-index.mjs"
+  },
+  "dependencies": {
+    "@mwsmws22/yomitan-dict-common": "github:mwsmws22/yomitan-dict-common#7aa41b486324c85585af9b244517b76ab91fb1eb",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@types/jsdom": "^27.0.0",
+    "@types/node": "22.20.8",
+    "@zip.js/zip.js": "^2.27.0",
+    "ajv": "^8.20.0",
+    "eslint": "10.17.0",
+    "globals": "17.15.0",
+    "jsdom": "^25.0.1",
+    "prettier": "3.10.3",
+    "tsx": "4.23.16",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.75.0"
+  }
+}

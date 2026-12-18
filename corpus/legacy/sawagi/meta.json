@@ -1,0 +1,16 @@
+{
+  "orth": "さわぎ",
+  "covers": [
+    "Heading.readingAndTerm",
+    "Meaning.index",
+    "Meaning.definition",
+    "Meaning.childExample",
+    "Example.underMeaning",
+    "Example.pipeSeparator",
+    "Example.bulletOnly",
+    "Example.enStyled",
+    "Text.ruby",
+    "Text.style.italic",
+    "Text.plain"
+  ]
+}

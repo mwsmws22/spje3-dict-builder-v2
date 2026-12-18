@@ -1,0 +1,122 @@
+[
+  {
+    "term": "葦",
+    "reading": "あし",
+    "contents": [
+      {
+        "definition": [
+          {
+            "text": "a reed"
+          }
+        ],
+        "contents": [
+          {
+            "jp": {
+              "text": "葦の生い茂った沼地"
+            },
+            "en": [
+              {
+                "text": "a marsh overgrown with "
+              },
+              {
+                "text": "reeds",
+                "style": "italic"
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "葦笛",
+              "style": "bold"
+            },
+            "en": [
+              {
+                "text": "a reed pipe"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "芦",
+    "reading": "あし",
+    "contents": [
+      {
+        "definition": [
+          {
+            "text": "a reed"
+          }
+        ],
+        "contents": [
+          {
+            "jp": {
+              "text": "葦の生い茂った沼地"
+            },
+            "en": [
+              {
+                "text": "a marsh overgrown with "
+              },
+              {
+                "text": "reeds",
+                "style": "italic"
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "葦笛",
+              "style": "bold"
+            },
+            "en": [
+              {
+                "text": "a reed pipe"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "蘆",
+    "reading": "あし",
+    "contents": [
+      {
+        "definition": [
+          {
+            "text": "a reed"
+          }
+        ],
+        "contents": [
+          {
+            "jp": {
+              "text": "葦の生い茂った沼地"
+            },
+            "en": [
+              {
+                "text": "a marsh overgrown with "
+              },
+              {
+                "text": "reeds",
+                "style": "italic"
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "葦笛",
+              "style": "bold"
+            },
+            "en": [
+              {
+                "text": "a reed pipe"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

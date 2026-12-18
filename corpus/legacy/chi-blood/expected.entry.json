@@ -1,0 +1,653 @@
+[
+  {
+    "term": "血",
+    "reading": "ち",
+    "contents": [
+      {
+        "definition": [
+          {
+            "text": "〔血液〕blood"
+          }
+        ],
+        "index": 1,
+        "contents": [
+          {
+            "jp": {
+              "text": "血の (ような)"
+            },
+            "en": [
+              {
+                "text": "bloody"
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "血を吐く"
+            },
+            "en": [
+              {
+                "text": "〔口から〕spit "
+              },
+              {
+                "text": "blood",
+                "style": "italic"
+              },
+              {
+                "text": "／ 〔肺・咽喉から〕cough up "
+              },
+              {
+                "text": "blood",
+                "style": "italic"
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "血を流す"
+            },
+            "en": [
+              {
+                "text": "shed "
+              },
+              {
+                "text": "blood",
+                "style": "italic"
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "血を抜く"
+            },
+            "en": [
+              {
+                "text": "let "
+              },
+              {
+                "text": "blood",
+                "style": "italic"
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "血に飢えた"
+            },
+            "en": [
+              {
+                "text": "bloodthirsty"
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "ハンカチに血がついていた"
+            },
+            "en": [
+              {
+                "text": "The handkerchief was stained with "
+              },
+              {
+                "text": "blood",
+                "style": "italic"
+              },
+              {
+                "text": "."
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "血の付いたシャツ"
+            },
+            "en": [
+              {
+                "text": "a bloodstained ["
+              },
+              {
+                "text": "bloody",
+                "style": "italic"
+              },
+              {
+                "text": "] shirt"
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "彼は唇から血を流していた"
+            },
+            "en": [
+              {
+                "text": "His lip "
+              },
+              {
+                "text": "was bleeding",
+                "style": "italic"
+              },
+              {
+                "text": "."
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "傷に包帯をして血を止める"
+            },
+            "en": [
+              {
+                "text": "bandage a wound to stop [staunch ／ stem] "
+              },
+              {
+                "text": "the bleeding",
+                "style": "italic"
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "妻に輸血するため血を400ccとった"
+            },
+            "en": [
+              {
+                "text": "I gave 400cc of "
+              },
+              {
+                "text": "blood",
+                "style": "italic"
+              },
+              {
+                "text": " as a transfusion for my wife."
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "我々が着く前に彼は血を流して死んでしまっていた"
+            },
+            "en": [
+              {
+                "text": "He had "
+              },
+              {
+                "text": "bled",
+                "style": "italic"
+              },
+              {
+                "text": " to death before we got there."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "definition": [
+          {
+            "text": "〔血統〕blood"
+          }
+        ],
+        "index": 2,
+        "contents": [
+          {
+            "jp": {
+              "text": "彼との間には血のつながりがある"
+            },
+            "en": [
+              {
+                "text": "He and I are "
+              },
+              {
+                "text": "blood",
+                "style": "italic"
+              },
+              {
+                "text": " relatives. ／ He is related to me (by "
+              },
+              {
+                "text": "blood",
+                "style": "italic"
+              },
+              {
+                "text": ")."
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "姉は母の血を引いて手先が器用だ"
+            },
+            "en": [
+              {
+                "text": "My sister takes after our mother in being clever with her fingers."
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "彼は貴族の血を引いている"
+            },
+            "en": [
+              {
+                "text": "He is descended from a noble family."
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "彼女には詩人の血が流れている"
+            },
+            "en": [
+              {
+                "text": "A poet's "
+              },
+              {
+                "text": "blood",
+                "style": "italic"
+              },
+              {
+                "text": " runs in her veins."
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "血は争えない"
+            },
+            "en": [
+              {
+                "text": "Like father, like son."
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "血は水よりも濃い"
+            },
+            "en": [
+              {
+                "text": "((諺))"
+              },
+              {
+                "text": "Blood",
+                "style": "italic"
+              },
+              {
+                "text": " is thicker than water."
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "血が通う",
+              "style": "bold"
+            },
+            "en": [
+              {
+                "text": "be made of flesh and blood"
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "血のかよった政治"
+            },
+            "en": [
+              {
+                "text": "humane",
+                "style": "italic"
+              },
+              {
+                "text": " government [politics]"
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "血が凍る",
+              "style": "bold"
+            },
+            "en": []
+          },
+          {
+            "jp": {
+              "text": "血も凍るような話"
+            },
+            "en": [
+              {
+                "text": "a "
+              },
+              {
+                "text": "bloodcurdling",
+                "style": "italic"
+              },
+              {
+                "text": " story"
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "血が騒ぐ",
+              "style": "bold"
+            },
+            "en": [
+              {
+                "text": "tingle with excitement ／ be thrilled"
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "(頭に)血が上る〔興奮する〕get all excited ／ 〔動転する〕get upset"
+            },
+            "en": []
+          },
+          {
+            "jp": {
+              "text": "頭に血がのぼって［かっとして］銃の引き金を引いた"
+            },
+            "en": [
+              {
+                "text": "He fired the gun in "
+              },
+              {
+                "text": "hot blood",
+                "style": "italic"
+              },
+              {
+                "text": "."
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "血が沸く",
+              "style": "bold"
+            },
+            "en": []
+          },
+          {
+            "jp": {
+              "text": "血沸き肉躍る経験"
+            },
+            "en": [
+              {
+                "text": "a "
+              },
+              {
+                "text": "thrilling",
+                "style": "italic"
+              },
+              {
+                "text": " experience"
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "早慶戦に血が沸いた"
+            },
+            "en": [
+              {
+                "text": "The baseball game between Waseda and Keio "
+              },
+              {
+                "text": "was really thrilling",
+                "style": "italic"
+              },
+              {
+                "text": "."
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "血で血を洗う",
+              "style": "bold"
+            },
+            "en": []
+          },
+          {
+            "jp": {
+              "text": "血を血で洗う争いとなった"
+            },
+            "en": [
+              {
+                "text": "〔肉親同士の争い〕They fought "
+              },
+              {
+                "text": "with",
+                "style": "italic"
+              },
+              {
+                "text": " 「"
+              },
+              {
+                "text": "their blood",
+                "style": "italic"
+              },
+              {
+                "text": " relatives [their own flesh and blood]. ／ 〔殺傷に対して殺傷で報いる〕They retaliated "
+              },
+              {
+                "text": "for the violence with more violence",
+                "style": "italic"
+              },
+              {
+                "text": "."
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "血と汗の結晶",
+              "style": "bold"
+            },
+            "en": [
+              {
+                "text": "the result of "
+              },
+              {
+                "text": "one's",
+                "style": "italic"
+              },
+              {
+                "text": " 「great effort and perseverance [blood, sweat, and tears]"
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "1万人の人の血と汗の結晶として出来た海底トンネルである"
+            },
+            "en": [
+              {
+                "text": "Ten thousand people "
+              },
+              {
+                "text": "sweated blood",
+                "style": "italic"
+              },
+              {
+                "text": " to build this undersea tunnel."
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "血となり肉となる",
+              "style": "bold"
+            },
+            "en": []
+          },
+          {
+            "jp": {
+              "text": "森神父の教えは彼女の血となり肉となった"
+            },
+            "en": [
+              {
+                "text": "Father Mori's teachings nourished [enriched] her body and soul."
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "血の海",
+              "style": "bold"
+            },
+            "en": [
+              {
+                "text": "a sea of blood"
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "血の出る［にじむ］ような",
+              "style": "bold"
+            },
+            "en": []
+          },
+          {
+            "jp": {
+              "text": "血の出るような金です"
+            },
+            "en": [
+              {
+                "text": "I sweated "
+              },
+              {
+                "text": "blood",
+                "style": "italic"
+              },
+              {
+                "text": " to earn this money."
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "血のにじむような努力"
+            },
+            "en": [
+              {
+                "text": "desperate effort(s)"
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "血も涙もない",
+              "style": "bold"
+            },
+            "en": []
+          },
+          {
+            "jp": {
+              "text": "血も涙もない男だ"
+            },
+            "en": [
+              {
+                "text": "He is "
+              },
+              {
+                "text": "cold-blooded",
+                "style": "italic"
+              },
+              {
+                "text": " ["
+              },
+              {
+                "text": "merciless",
+                "style": "italic"
+              },
+              {
+                "text": "／"
+              },
+              {
+                "text": "pitiless",
+                "style": "italic"
+              },
+              {
+                "text": "／"
+              },
+              {
+                "text": "inhuman",
+                "style": "italic"
+              },
+              {
+                "text": "]."
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "血を吐く思い",
+              "style": "bold"
+            },
+            "en": []
+          },
+          {
+            "jp": {
+              "text": "血を吐く思いで妻子に別れを告げて戦地に向かった"
+            },
+            "en": [
+              {
+                "text": "He bade farewell to his wife and children "
+              },
+              {
+                "text": "with a bleeding heart",
+                "style": "italic"
+              },
+              {
+                "text": " and left for the front."
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "血を見る",
+              "style": "bold"
+            },
+            "en": []
+          },
+          {
+            "jp": {
+              "text": "ついに血を見るに至った"
+            },
+            "en": [
+              {
+                "text": "It finally came to "
+              },
+              {
+                "text": "bloodshed",
+                "style": "italic"
+              },
+              {
+                "text": "."
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "血を分ける",
+              "style": "bold"
+            },
+            "en": []
+          },
+          {
+            "jp": {
+              "text": "血を分けた兄弟のことだ．許してやれ"
+            },
+            "en": [
+              {
+                "text": "Forgive him. He is your own brother."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

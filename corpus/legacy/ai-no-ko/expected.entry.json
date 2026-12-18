@@ -1,0 +1,65 @@
+[
+  {
+    "term": "合いの子",
+    "reading": "あいのこ",
+    "contents": [
+      {
+        "numeral": "I",
+        "contents": [
+          {
+            "definition": [
+              {
+                "text": " ⇒"
+              },
+              {
+                "text": "こんけつじ(混血児)",
+                "link": {
+                  "term": "混血児",
+                  "reading": "こんけつじ"
+                }
+              }
+            ],
+            "index": 1,
+            "contents": []
+          },
+          {
+            "definition": [
+              {
+                "text": " 〔動物・植物の〕a cross; a hybrid⇒"
+              },
+              {
+                "text": "ざっしゅ(雑種)",
+                "link": {
+                  "term": "雑種",
+                  "reading": "ざっしゅ"
+                }
+              }
+            ],
+            "index": 2,
+            "contents": []
+          }
+        ]
+      },
+      {
+        "definition": [
+          {
+            "text": "〔どっちともつかないもの〕a cross"
+          }
+        ],
+        "numeral": "II",
+        "contents": [
+          {
+            "jp": {
+              "text": "これは小説とエッセイの合いの子のような作品だ"
+            },
+            "en": [
+              {
+                "text": "This work is something in between a novel and an essay."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

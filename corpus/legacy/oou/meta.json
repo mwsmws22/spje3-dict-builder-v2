@@ -1,0 +1,17 @@
+{
+  "orth": "おおう",
+  "covers": [
+    "Heading.multiKanjiDot",
+    "Heading.notationStrip",
+    "Heading.readingAndTerm",
+    "Entry.multiHeadingShareContents",
+    "Sense.numeral.I",
+    "Sense.numeral.II",
+    "Sense.definitionEmpty",
+    "Sense.childMeaning",
+    "Meaning.index",
+    "Meaning.definition",
+    "Text.plain",
+    "Text.link"
+  ]
+}

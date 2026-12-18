@@ -1,0 +1,59 @@
+[
+  {
+    "term": "凝り固まる",
+    "reading": "こりかたまる",
+    "contents": [
+      {
+        "definition": [
+          {
+            "text": "⇒"
+          },
+          {
+            "text": "こる(凝る)",
+            "link": {
+              "term": "凝る",
+              "reading": "こる"
+            }
+          }
+        ],
+        "contents": []
+      },
+      {
+        "definition": [
+          {
+            "text": "〔凝固する〕congeal"
+          }
+        ],
+        "numeral": "I",
+        "contents": []
+      },
+      {
+        "definition": [
+          {
+            "text": "〔夢中になる〕"
+          }
+        ],
+        "numeral": "II",
+        "contents": [
+          {
+            "jp": {
+              "text": "その運動に凝り固まっている"
+            },
+            "en": [
+              {
+                "text": "She "
+              },
+              {
+                "text": "is deeply involved",
+                "style": "italic"
+              },
+              {
+                "text": " in the movement."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

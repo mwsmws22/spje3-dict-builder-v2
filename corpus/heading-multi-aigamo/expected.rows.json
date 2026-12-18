@@ -1,0 +1,92 @@
+[
+  [
+    "合鴨",
+    "あいがも",
+    "",
+    "",
+    0,
+    [
+      {
+        "type": "structured-content",
+        "content": {
+          "tag": "div",
+          "data": {
+            "sp": "entry"
+          },
+          "content": {
+            "tag": "div",
+            "data": {
+              "sp": "sections"
+            },
+            "content": [
+              {
+                "tag": "div",
+                "data": {
+                  "sp": "section"
+                },
+                "content": [
+                  {
+                    "tag": "div",
+                    "data": {
+                      "sp": "definition"
+                    },
+                    "content": [
+                      "〔鳥〕a crossbreed between the mallard and the domestic duck; 〔肉〕duck, duck meat"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    ],
+    0,
+    ""
+  ],
+  [
+    "間鴨",
+    "あいがも",
+    "",
+    "",
+    0,
+    [
+      {
+        "type": "structured-content",
+        "content": {
+          "tag": "div",
+          "data": {
+            "sp": "entry"
+          },
+          "content": {
+            "tag": "div",
+            "data": {
+              "sp": "sections"
+            },
+            "content": [
+              {
+                "tag": "div",
+                "data": {
+                  "sp": "section"
+                },
+                "content": [
+                  {
+                    "tag": "div",
+                    "data": {
+                      "sp": "definition"
+                    },
+                    "content": [
+                      "〔鳥〕a crossbreed between the mallard and the domestic duck; 〔肉〕duck, duck meat"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    ],
+    0,
+    ""
+  ]
+]

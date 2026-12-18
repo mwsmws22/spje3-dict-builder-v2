@@ -1,0 +1,32 @@
+[
+  [
+    "マルタン・デュ・ガール",
+    "マルタン・デュ・ガール",
+    "",
+    "",
+    0,
+    [
+      {
+        "type": "structured-content",
+        "content": {
+          "tag": "div",
+          "content": [
+            {
+              "tag": "div",
+              "style": {
+                "marginBottom": "1rem",
+                "marginTop": "0.5rem"
+              },
+              "content": {
+                "tag": "span",
+                "content": "Martin du Gard，Roger (1881-1958) (仏); 作家"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    0,
+    ""
+  ]
+]

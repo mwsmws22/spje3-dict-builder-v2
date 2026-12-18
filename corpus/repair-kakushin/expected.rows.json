@@ -1,0 +1,146 @@
+[
+  [
+    "核心",
+    "かくしん",
+    "",
+    "",
+    0,
+    [
+      {
+        "type": "structured-content",
+        "content": {
+          "tag": "div",
+          "data": {
+            "sp": "entry"
+          },
+          "content": {
+            "tag": "div",
+            "data": {
+              "sp": "sections"
+            },
+            "content": [
+              {
+                "tag": "div",
+                "data": {
+                  "sp": "section"
+                },
+                "content": [
+                  {
+                    "tag": "div",
+                    "data": {
+                      "sp": "definition"
+                    },
+                    "content": [
+                      "the core; the heart; the point"
+                    ]
+                  },
+                  {
+                    "tag": "ul",
+                    "data": {
+                      "sp": "examples"
+                    },
+                    "content": [
+                      {
+                        "tag": "li",
+                        "data": {
+                          "sp": "example"
+                        },
+                        "content": [
+                          {
+                            "tag": "div",
+                            "data": {
+                              "sp": "ex-jp"
+                            },
+                            "content": [
+                              "核心を突く"
+                            ]
+                          },
+                          {
+                            "tag": "div",
+                            "data": {
+                              "sp": "ex-en"
+                            },
+                            "content": [
+                              "get to ",
+                              {
+                                "tag": "span",
+                                "data": {
+                                  "sp": "emph"
+                                },
+                                "content": "the point"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "data": {
+                          "sp": "example"
+                        },
+                        "content": [
+                          {
+                            "tag": "div",
+                            "data": {
+                              "sp": "ex-jp"
+                            },
+                            "content": [
+                              "ようやく問題の核心に触れてきた"
+                            ]
+                          },
+                          {
+                            "tag": "div",
+                            "data": {
+                              "sp": "ex-en"
+                            },
+                            "content": [
+                              "The discussion finally came to ",
+                              {
+                                "tag": "span",
+                                "data": {
+                                  "sp": "emph"
+                                },
+                                "content": "the core"
+                              },
+                              " [",
+                              {
+                                "tag": "span",
+                                "data": {
+                                  "sp": "emph"
+                                },
+                                "content": "main point"
+                              },
+                              "] of the issue. ／ The discussion finally reached ",
+                              {
+                                "tag": "span",
+                                "data": {
+                                  "sp": "emph"
+                                },
+                                "content": "the heart"
+                              },
+                              " [",
+                              {
+                                "tag": "span",
+                                "data": {
+                                  "sp": "emph"
+                                },
+                                "content": "crux"
+                              },
+                              "] of the matter."
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    ],
+    0,
+    ""
+  ]
+]

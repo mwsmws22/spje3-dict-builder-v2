@@ -1,0 +1,11 @@
+{
+  "orth": "アゕチェリゖ",
+  "covers": [
+    "Heading.readingOnly",
+    "Section.plainTopLevel",
+    "Meaning.noIndex",
+    "Meaning.definition",
+    "Text.plain",
+    "Text.link"
+  ]
+}

@@ -1,0 +1,186 @@
+[
+  {
+    "term": "初期",
+    "reading": "しょき",
+    "contents": [
+      {
+        "definition": [
+          {
+            "text": "〔時代の〕the early days ((of))"
+          }
+        ],
+        "index": 1,
+        "contents": [
+          {
+            "jp": {
+              "text": "昭和の初期に"
+            },
+            "en": [
+              {
+                "text": "in "
+              },
+              {
+                "text": "the early",
+                "style": "italic"
+              },
+              {
+                "text": " Showa "
+              },
+              {
+                "text": "period",
+                "style": "italic"
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "19世紀の初期に"
+            },
+            "en": [
+              {
+                "text": "early",
+                "style": "italic"
+              },
+              {
+                "text": " in the nineteenth century"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "definition": [
+          {
+            "text": "〔段階の〕"
+          }
+        ],
+        "index": 2,
+        "contents": [
+          {
+            "jp": {
+              "text": "文明の初期"
+            },
+            "en": [
+              {
+                "text": "the early",
+                "style": "italic"
+              },
+              {
+                "text": " ["
+              },
+              {
+                "text": "first",
+                "style": "italic"
+              },
+              {
+                "text": "] "
+              },
+              {
+                "text": "stages",
+                "style": "italic"
+              },
+              {
+                "text": " of civilization"
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "彼の病気は初期の肺結核である"
+            },
+            "en": [
+              {
+                "text": "He is in "
+              },
+              {
+                "text": "the early stages",
+                "style": "italic"
+              },
+              {
+                "text": " of tuberculosis."
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "初期の段階にある産業"
+            },
+            "en": [
+              {
+                "text": "(an) industry in its "
+              },
+              {
+                "text": "infancy",
+                "style": "italic"
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "初期化",
+              "style": "bold"
+            },
+            "en": [
+              {
+                "text": "〔フロッピーディスクなどの〕initialization, formatting"
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "初期化する"
+            },
+            "en": [
+              {
+                "text": "initialize, format ((a new disk))"
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "初期化済みディスク"
+            },
+            "en": [
+              {
+                "text": "a (pre) "
+              },
+              {
+                "text": "formatted",
+                "style": "italic"
+              },
+              {
+                "text": " disk"
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "初期設定",
+              "style": "bold"
+            },
+            "en": [
+              {
+                "text": "initial setting"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "definition": [
+          {
+            "text": "⇒"
+          },
+          {
+            "text": "コラム「コンピュータ」",
+            "link": {
+              "term": "コラム「コンピュータ」",
+              "reading": "コラム「コンピュータ」"
+            }
+          }
+        ],
+        "contents": []
+      }
+    ]
+  }
+]

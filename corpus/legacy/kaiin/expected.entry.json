@@ -1,0 +1,63 @@
+[
+  {
+    "term": "開院",
+    "reading": "かいいん",
+    "contents": [
+      {
+        "definition": [
+          {
+            "text": "〔国会の〕the opening of the Diet"
+          }
+        ],
+        "index": 1,
+        "contents": []
+      },
+      {
+        "definition": [
+          {
+            "text": "〔病院などの〕"
+          }
+        ],
+        "index": 2,
+        "contents": [
+          {
+            "jp": {
+              "text": "病院は9時開院だ"
+            },
+            "en": [
+              {
+                "text": "The hospital "
+              },
+              {
+                "text": "opens",
+                "style": "italic"
+              },
+              {
+                "text": " at 9 a.m."
+              }
+            ]
+          },
+          {
+            "definition": [
+              {
+                "text": "〔国会の〕"
+              }
+            ],
+            "contents": []
+          },
+          {
+            "jp": {
+              "text": "開院式",
+              "style": "bold"
+            },
+            "en": [
+              {
+                "text": "the opening ceremony of the Diet"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

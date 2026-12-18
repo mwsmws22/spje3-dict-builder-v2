@@ -1,0 +1,20 @@
+{
+  "orth": "あしあと",
+  "covers": [
+    "Heading.readingAndTerm",
+    "Sense.numeral.I",
+    "Sense.numeral.II",
+    "Sense.childMeaning",
+    "Sense.childExample",
+    "Meaning.index",
+    "Meaning.definition",
+    "Example.pipeSeparator",
+    "Example.underSense",
+    "Example.enStyled",
+    "Text.link.withSenseSuffix",
+    "Text.link",
+    "Text.style.italic",
+    "Text.style.bold",
+    "Text.plain"
+  ]
+}

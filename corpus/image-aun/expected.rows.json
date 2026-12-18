@@ -1,0 +1,254 @@
+[
+  [
+    "阿吽",
+    "あうん",
+    "",
+    "",
+    0,
+    [
+      {
+        "type": "structured-content",
+        "content": {
+          "tag": "div",
+          "data": {
+            "sp": "entry"
+          },
+          "content": {
+            "tag": "div",
+            "data": {
+              "sp": "sections"
+            },
+            "content": [
+              {
+                "tag": "div",
+                "data": {
+                  "sp": "section"
+                },
+                "content": [
+                  {
+                    "tag": "div",
+                    "data": {
+                      "sp": "definition"
+                    },
+                    "content": []
+                  },
+                  {
+                    "tag": "ul",
+                    "data": {
+                      "sp": "examples"
+                    },
+                    "content": [
+                      {
+                        "tag": "li",
+                        "data": {
+                          "sp": "example"
+                        },
+                        "content": [
+                          {
+                            "tag": "div",
+                            "data": {
+                              "sp": "ex-jp"
+                            },
+                            "content": [
+                              {
+                                "tag": "span",
+                                "data": {
+                                  "sp": "hl"
+                                },
+                                "content": "あうんの呼吸"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "data": {
+                          "sp": "example"
+                        },
+                        "content": [
+                          {
+                            "tag": "div",
+                            "data": {
+                              "sp": "ex-jp"
+                            },
+                            "content": [
+                              "両者のあうんの呼吸が合っている"
+                            ]
+                          },
+                          {
+                            "tag": "div",
+                            "data": {
+                              "sp": "ex-en"
+                            },
+                            "content": [
+                              "They are on the same wavelength. ／ Their minds 「work the same way [run in the same channels]."
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "data": {
+                          "sp": "example"
+                        },
+                        "content": [
+                          {
+                            "tag": "div",
+                            "data": {
+                              "sp": "ex-jp"
+                            },
+                            "content": [
+                              "あうんの呼吸で答えた"
+                            ]
+                          },
+                          {
+                            "tag": "div",
+                            "data": {
+                              "sp": "ex-en"
+                            },
+                            "content": [
+                              "He responded immediately [without hesitation] (as if he had anticipated my question)."
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    ],
+    0,
+    ""
+  ],
+  [
+    "阿呍",
+    "あうん",
+    "",
+    "",
+    0,
+    [
+      {
+        "type": "structured-content",
+        "content": {
+          "tag": "div",
+          "data": {
+            "sp": "entry"
+          },
+          "content": {
+            "tag": "div",
+            "data": {
+              "sp": "sections"
+            },
+            "content": [
+              {
+                "tag": "div",
+                "data": {
+                  "sp": "section"
+                },
+                "content": [
+                  {
+                    "tag": "div",
+                    "data": {
+                      "sp": "definition"
+                    },
+                    "content": []
+                  },
+                  {
+                    "tag": "ul",
+                    "data": {
+                      "sp": "examples"
+                    },
+                    "content": [
+                      {
+                        "tag": "li",
+                        "data": {
+                          "sp": "example"
+                        },
+                        "content": [
+                          {
+                            "tag": "div",
+                            "data": {
+                              "sp": "ex-jp"
+                            },
+                            "content": [
+                              {
+                                "tag": "span",
+                                "data": {
+                                  "sp": "hl"
+                                },
+                                "content": "あうんの呼吸"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "data": {
+                          "sp": "example"
+                        },
+                        "content": [
+                          {
+                            "tag": "div",
+                            "data": {
+                              "sp": "ex-jp"
+                            },
+                            "content": [
+                              "両者のあうんの呼吸が合っている"
+                            ]
+                          },
+                          {
+                            "tag": "div",
+                            "data": {
+                              "sp": "ex-en"
+                            },
+                            "content": [
+                              "They are on the same wavelength. ／ Their minds 「work the same way [run in the same channels]."
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "data": {
+                          "sp": "example"
+                        },
+                        "content": [
+                          {
+                            "tag": "div",
+                            "data": {
+                              "sp": "ex-jp"
+                            },
+                            "content": [
+                              "あうんの呼吸で答えた"
+                            ]
+                          },
+                          {
+                            "tag": "div",
+                            "data": {
+                              "sp": "ex-en"
+                            },
+                            "content": [
+                              "He responded immediately [without hesitation] (as if he had anticipated my question)."
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    ],
+    0,
+    ""
+  ]
+]

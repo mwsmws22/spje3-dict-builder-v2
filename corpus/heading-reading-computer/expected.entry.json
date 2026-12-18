@@ -1,0 +1,228 @@
+[
+  {
+    "term": "コンピュータ",
+    "reading": "コンピュータ",
+    "contents": [
+      {
+        "definition": [
+          {
+            "text": "a computer"
+          }
+        ],
+        "contents": [
+          {
+            "jp": {
+              "text": "コンピュータ化する"
+            },
+            "en": [
+              {
+                "text": "computerize"
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "データをコンピュータに入れる"
+            },
+            "en": [
+              {
+                "text": "input [feed] data into "
+              },
+              {
+                "text": "a computer",
+                "style": "italic"
+              },
+              {
+                "text": "／"
+              },
+              {
+                "text": "computerize",
+                "style": "italic"
+              },
+              {
+                "text": " data"
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "コンピュータで情報検索をする"
+            },
+            "en": [
+              {
+                "text": "do a search on "
+              },
+              {
+                "text": "the computer",
+                "style": "italic"
+              },
+              {
+                "text": "／ use "
+              },
+              {
+                "text": "a computer",
+                "style": "italic"
+              },
+              {
+                "text": " to search for data"
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "コンピュータで処理する"
+            },
+            "en": [
+              {
+                "text": "process ((data)) by "
+              },
+              {
+                "text": "computer",
+                "style": "italic"
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "コンピュータアレルギー",
+              "style": "bold"
+            },
+            "en": [
+              {
+                "text": "⇒"
+              },
+              {
+                "text": "コンピュータ恐怖症",
+                "link": {
+                  "term": "コンピュータ恐怖症",
+                  "reading": "コンピュータ恐怖症"
+                }
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "コンピュータウイルス",
+              "style": "bold"
+            },
+            "en": [
+              {
+                "text": "a computer virus [((口)) bug]"
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "コンピュータ技術",
+              "style": "bold"
+            },
+            "en": [
+              {
+                "text": "computer technology"
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "コンピュータ恐怖症",
+              "style": "bold"
+            },
+            "en": [
+              {
+                "text": "computerphobia"
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "コンピュータグラフィックス",
+              "style": "bold"
+            },
+            "en": [
+              {
+                "text": "computer graphics ((略CG))"
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "コンピュータゲーム",
+              "style": "bold"
+            },
+            "en": [
+              {
+                "text": "a computer game"
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "コンピュータ言語",
+              "style": "bold"
+            },
+            "en": [
+              {
+                "text": "(a) computer language"
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "コンピュータ制御装置",
+              "style": "bold"
+            },
+            "en": [
+              {
+                "text": "a computer control system"
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "コンピュータネットワーク",
+              "style": "bold"
+            },
+            "en": [
+              {
+                "text": "a computer network"
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "コンピュータ犯罪",
+              "style": "bold"
+            },
+            "en": [
+              {
+                "text": "(a) computer crime"
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "コンピュータリテラシー",
+              "style": "bold"
+            },
+            "en": [
+              {
+                "text": "computer literacy"
+              }
+            ]
+          },
+          {
+            "jp": {
+              "text": "コンピュータワクチン",
+              "style": "bold"
+            },
+            "en": [
+              {
+                "text": "(a) computer vaccine"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

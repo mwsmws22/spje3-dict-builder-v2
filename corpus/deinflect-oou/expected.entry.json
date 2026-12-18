@@ -1,0 +1,578 @@
+[
+  {
+    "term": "覆う",
+    "reading": "おおう",
+    "contents": [
+      {
+        "numeral": "I",
+        "contents": [
+          {
+            "definition": [
+              {
+                "text": "〔上にかぶせる〕cover"
+              }
+            ],
+            "index": 1,
+            "contents": [
+              {
+                "jp": {
+                  "text": "雪が地面を覆った"
+                },
+                "en": [
+                  {
+                    "text": "Snow "
+                  },
+                  {
+                    "text": "covered",
+                    "style": "italic"
+                  },
+                  {
+                    "text": " the ground."
+                  }
+                ]
+              },
+              {
+                "jp": {
+                  "text": "ベールで顔を被う"
+                },
+                "en": [
+                  {
+                    "text": "veil one's",
+                    "style": "italic"
+                  },
+                  {
+                    "text": " face ／"
+                  },
+                  {
+                    "text": "cover one's",
+                    "style": "italic"
+                  },
+                  {
+                    "text": " face with a veil"
+                  }
+                ]
+              },
+              {
+                "jp": {
+                  "text": "目を覆う惨状であった"
+                },
+                "en": [
+                  {
+                    "text": "I could hardly bear to look at the scene of the disaster."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "definition": [
+              {
+                "text": "〔一面に広がる〕"
+              }
+            ],
+            "index": 2,
+            "contents": [
+              {
+                "jp": {
+                  "text": "雲が空を覆った"
+                },
+                "en": [
+                  {
+                    "text": "The sky "
+                  },
+                  {
+                    "text": "was overcast",
+                    "style": "italic"
+                  },
+                  {
+                    "text": "."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "numeral": "II",
+        "contents": [
+          {
+            "definition": [
+              {
+                "text": "〔包み隠す〕cover up, hide, conceal⇒"
+              },
+              {
+                "text": "おおいかくす(覆い隠す)",
+                "link": {
+                  "term": "覆い隠す",
+                  "reading": "おおいかくす"
+                }
+              }
+            ],
+            "index": 1,
+            "contents": []
+          },
+          {
+            "definition": [
+              {
+                "text": "〔広くゆきわたる〕"
+              }
+            ],
+            "index": 2,
+            "contents": [
+              {
+                "jp": {
+                  "text": "反戦気運が全国を覆った"
+                },
+                "en": [
+                  {
+                    "text": "An antiwar mood "
+                  },
+                  {
+                    "text": "permeated",
+                    "style": "italic"
+                  },
+                  {
+                    "text": " the country."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "被う",
+    "reading": "おおう",
+    "contents": [
+      {
+        "numeral": "I",
+        "contents": [
+          {
+            "definition": [
+              {
+                "text": "〔上にかぶせる〕cover"
+              }
+            ],
+            "index": 1,
+            "contents": [
+              {
+                "jp": {
+                  "text": "雪が地面を覆った"
+                },
+                "en": [
+                  {
+                    "text": "Snow "
+                  },
+                  {
+                    "text": "covered",
+                    "style": "italic"
+                  },
+                  {
+                    "text": " the ground."
+                  }
+                ]
+              },
+              {
+                "jp": {
+                  "text": "ベールで顔を被う"
+                },
+                "en": [
+                  {
+                    "text": "veil one's",
+                    "style": "italic"
+                  },
+                  {
+                    "text": " face ／"
+                  },
+                  {
+                    "text": "cover one's",
+                    "style": "italic"
+                  },
+                  {
+                    "text": " face with a veil"
+                  }
+                ]
+              },
+              {
+                "jp": {
+                  "text": "目を覆う惨状であった"
+                },
+                "en": [
+                  {
+                    "text": "I could hardly bear to look at the scene of the disaster."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "definition": [
+              {
+                "text": "〔一面に広がる〕"
+              }
+            ],
+            "index": 2,
+            "contents": [
+              {
+                "jp": {
+                  "text": "雲が空を覆った"
+                },
+                "en": [
+                  {
+                    "text": "The sky "
+                  },
+                  {
+                    "text": "was overcast",
+                    "style": "italic"
+                  },
+                  {
+                    "text": "."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "numeral": "II",
+        "contents": [
+          {
+            "definition": [
+              {
+                "text": "〔包み隠す〕cover up, hide, conceal⇒"
+              },
+              {
+                "text": "おおいかくす(覆い隠す)",
+                "link": {
+                  "term": "覆い隠す",
+                  "reading": "おおいかくす"
+                }
+              }
+            ],
+            "index": 1,
+            "contents": []
+          },
+          {
+            "definition": [
+              {
+                "text": "〔広くゆきわたる〕"
+              }
+            ],
+            "index": 2,
+            "contents": [
+              {
+                "jp": {
+                  "text": "反戦気運が全国を覆った"
+                },
+                "en": [
+                  {
+                    "text": "An antiwar mood "
+                  },
+                  {
+                    "text": "permeated",
+                    "style": "italic"
+                  },
+                  {
+                    "text": " the country."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "蓋う",
+    "reading": "おおう",
+    "contents": [
+      {
+        "numeral": "I",
+        "contents": [
+          {
+            "definition": [
+              {
+                "text": "〔上にかぶせる〕cover"
+              }
+            ],
+            "index": 1,
+            "contents": [
+              {
+                "jp": {
+                  "text": "雪が地面を覆った"
+                },
+                "en": [
+                  {
+                    "text": "Snow "
+                  },
+                  {
+                    "text": "covered",
+                    "style": "italic"
+                  },
+                  {
+                    "text": " the ground."
+                  }
+                ]
+              },
+              {
+                "jp": {
+                  "text": "ベールで顔を被う"
+                },
+                "en": [
+                  {
+                    "text": "veil one's",
+                    "style": "italic"
+                  },
+                  {
+                    "text": " face ／"
+                  },
+                  {
+                    "text": "cover one's",
+                    "style": "italic"
+                  },
+                  {
+                    "text": " face with a veil"
+                  }
+                ]
+              },
+              {
+                "jp": {
+                  "text": "目を覆う惨状であった"
+                },
+                "en": [
+                  {
+                    "text": "I could hardly bear to look at the scene of the disaster."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "definition": [
+              {
+                "text": "〔一面に広がる〕"
+              }
+            ],
+            "index": 2,
+            "contents": [
+              {
+                "jp": {
+                  "text": "雲が空を覆った"
+                },
+                "en": [
+                  {
+                    "text": "The sky "
+                  },
+                  {
+                    "text": "was overcast",
+                    "style": "italic"
+                  },
+                  {
+                    "text": "."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "numeral": "II",
+        "contents": [
+          {
+            "definition": [
+              {
+                "text": "〔包み隠す〕cover up, hide, conceal⇒"
+              },
+              {
+                "text": "おおいかくす(覆い隠す)",
+                "link": {
+                  "term": "覆い隠す",
+                  "reading": "おおいかくす"
+                }
+              }
+            ],
+            "index": 1,
+            "contents": []
+          },
+          {
+            "definition": [
+              {
+                "text": "〔広くゆきわたる〕"
+              }
+            ],
+            "index": 2,
+            "contents": [
+              {
+                "jp": {
+                  "text": "反戦気運が全国を覆った"
+                },
+                "en": [
+                  {
+                    "text": "An antiwar mood "
+                  },
+                  {
+                    "text": "permeated",
+                    "style": "italic"
+                  },
+                  {
+                    "text": " the country."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "term": "蔽う",
+    "reading": "おおう",
+    "contents": [
+      {
+        "numeral": "I",
+        "contents": [
+          {
+            "definition": [
+              {
+                "text": "〔上にかぶせる〕cover"
+              }
+            ],
+            "index": 1,
+            "contents": [
+              {
+                "jp": {
+                  "text": "雪が地面を覆った"
+                },
+                "en": [
+                  {
+                    "text": "Snow "
+                  },
+                  {
+                    "text": "covered",
+                    "style": "italic"
+                  },
+                  {
+                    "text": " the ground."
+                  }
+                ]
+              },
+              {
+                "jp": {
+                  "text": "ベールで顔を被う"
+                },
+                "en": [
+                  {
+                    "text": "veil one's",
+                    "style": "italic"
+                  },
+                  {
+                    "text": " face ／"
+                  },
+                  {
+                    "text": "cover one's",
+                    "style": "italic"
+                  },
+                  {
+                    "text": " face with a veil"
+                  }
+                ]
+              },
+              {
+                "jp": {
+                  "text": "目を覆う惨状であった"
+                },
+                "en": [
+                  {
+                    "text": "I could hardly bear to look at the scene of the disaster."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "definition": [
+              {
+                "text": "〔一面に広がる〕"
+              }
+            ],
+            "index": 2,
+            "contents": [
+              {
+                "jp": {
+                  "text": "雲が空を覆った"
+                },
+                "en": [
+                  {
+                    "text": "The sky "
+                  },
+                  {
+                    "text": "was overcast",
+                    "style": "italic"
+                  },
+                  {
+                    "text": "."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "numeral": "II",
+        "contents": [
+          {
+            "definition": [
+              {
+                "text": "〔包み隠す〕cover up, hide, conceal⇒"
+              },
+              {
+                "text": "おおいかくす(覆い隠す)",
+                "link": {
+                  "term": "覆い隠す",
+                  "reading": "おおいかくす"
+                }
+              }
+            ],
+            "index": 1,
+            "contents": []
+          },
+          {
+            "definition": [
+              {
+                "text": "〔広くゆきわたる〕"
+              }
+            ],
+            "index": 2,
+            "contents": [
+              {
+                "jp": {
+                  "text": "反戦気運が全国を覆った"
+                },
+                "en": [
+                  {
+                    "text": "An antiwar mood "
+                  },
+                  {
+                    "text": "permeated",
+                    "style": "italic"
+                  },
+                  {
+                    "text": " the country."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

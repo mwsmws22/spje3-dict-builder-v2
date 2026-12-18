@@ -1,0 +1,16 @@
+{
+  "orth": "あいのこ",
+  "covers": [
+    "R-SENSE-NUMERAL",
+    "R-MEANING-INDEX",
+    "R-MEANING-PLAIN",
+    "R-EXAMPLE",
+    "R-TEXT-STYLE",
+    "R-TEXT-LINK",
+    "R-SERIALIZE-PARENT"
+  ],
+  "issues": [],
+  "features": [
+    "FEAT-001"
+  ]
+}

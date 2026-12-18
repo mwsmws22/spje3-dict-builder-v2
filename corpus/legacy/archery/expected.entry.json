@@ -1,0 +1,23 @@
+[
+  {
+    "term": "アーチェリー",
+    "reading": "アーチェリー",
+    "contents": [
+      {
+        "definition": [
+          {
+            "text": "archery⇒"
+          },
+          {
+            "text": "ようきゅう(洋弓)",
+            "link": {
+              "term": "洋弓",
+              "reading": "ようきゅう"
+            }
+          }
+        ],
+        "contents": []
+      }
+    ]
+  }
+]

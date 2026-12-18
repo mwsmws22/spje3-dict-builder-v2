@@ -1,0 +1,11 @@
+{
+  "orth": "あいかた",
+  "covers": [
+    "Heading.readingAndTerm",
+    "Section.plainTopLevel",
+    "Meaning.noIndex",
+    "Meaning.definition",
+    "Text.ruby",
+    "Text.plain"
+  ]
+}

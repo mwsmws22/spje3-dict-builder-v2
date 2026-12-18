@@ -1,0 +1,40 @@
+[
+  {
+    "term": "凝り固まる",
+    "reading": "こりかたまる",
+    "contents": [
+      {
+        "definition": [
+          {
+            "text": "⇒"
+          },
+          {
+            "text": "こる(凝る)",
+            "link": {
+              "term": "凝る",
+              "reading": "こる"
+            }
+          }
+        ],
+        "contents": [
+          {
+            "definition": [
+              {
+                "text": " 〔凝固する〕congeal"
+              }
+            ],
+            "contents": []
+          },
+          {
+            "definition": [
+              {
+                "text": " 〔夢中になる〕"
+              }
+            ],
+            "contents": []
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,0 +1,292 @@
+{
+  "_readme": "PJE replaces missing-font kanji with Images/*.gif (or .jpeg). Keys are basenames; replaceImageKanji substitutes before heading/content parse.",
+  "images": {
+    "image05440.gif": {
+      "kanji": "呍",
+      "examples": [
+        "あうん ×阿×吽・×阿×"
+      ]
+    },
+    "image05441.gif": {
+      "kanji": "鱏",
+      "examples": [
+        "あかえい 赤×",
+        "えい ×",
+        "とびえい ×鳶×",
+        "のこぎりえい ×鋸×"
+      ]
+    },
+    "image05442.jpeg": {
+      "kanji": "蛺",
+      "examples": [
+        "あかたては 赤××蝶"
+      ]
+    },
+    "image05443.gif": {
+      "kanji": "鶍",
+      "examples": [
+        "いすか ×・▲交×喙"
+      ]
+    },
+    "image05444.gif": {
+      "kanji": "莔",
+      "examples": [
+        "いちび ×▲麻"
+      ]
+    },
+    "image05445.gif": {
+      "kanji": "螈",
+      "examples": [
+        "いもり 井守・×蠑×"
+      ]
+    },
+    "image05446.gif": {
+      "kanji": "梲",
+      "examples": [
+        "うだつ ×"
+      ]
+    },
+    "image05447.gif": {
+      "kanji": "鱓",
+      "examples": [
+        "うつぼ ×"
+      ]
+    },
+    "image05448.gif": {
+      "kanji": "鮞",
+      "examples": [
+        "うるか ×"
+      ]
+    },
+    "image05449.gif": {
+      "kanji": "醞",
+      "examples": [
+        "うんじょう ×醸"
+      ]
+    },
+    "image05450.gif": {
+      "kanji": "嗉",
+      "examples": [
+        "そのう ××嚢"
+      ]
+    },
+    "image05451.gif": {
+      "kanji": "噯",
+      "examples": [
+        "おくび ×▲気"
+      ]
+    },
+    "image05452.gif": {
+      "kanji": "魳",
+      "examples": [
+        "かます ×・×梭▲魚"
+      ]
+    },
+    "image05453.gif": {
+      "kanji": "擤",
+      "examples": [
+        "かむ ×む"
+      ]
+    },
+    "image05454.gif": {
+      "kanji": "鱲",
+      "examples": [
+        "からすみ ×子"
+      ]
+    },
+    "image05455.gif": {
+      "kanji": "樏",
+      "examples": [
+        "かんじき ×"
+      ]
+    },
+    "image05456.gif": {
+      "kanji": "顬",
+      "examples": [
+        "こめかみ ×顳×"
+      ]
+    },
+    "image05457.gif": {
+      "kanji": "蝲",
+      "examples": [
+        "ざりがに ××蛄"
+      ]
+    },
+    "image05458.gif": {
+      "kanji": "舢",
+      "examples": [
+        "サンパン 三板・×板"
+      ]
+    },
+    "image05459.gif": {
+      "kanji": "鴲",
+      "examples": [
+        "しめ ×"
+      ]
+    },
+    "image05460.gif": {
+      "kanji": "糝",
+      "examples": [
+        "しんこ 粉"
+      ]
+    },
+    "image05461.gif": {
+      "kanji": "鮬",
+      "examples": [
+        "せいご ×"
+      ]
+    },
+    "image05462.gif": {
+      "kanji": "跑",
+      "examples": [
+        "だくあし ×足"
+      ]
+    },
+    "image05463.gif": {
+      "kanji": "鱮",
+      "examples": [
+        "たなご ×"
+      ]
+    },
+    "image05464.gif": {
+      "kanji": "鷚",
+      "examples": [
+        "たひばり 田×",
+        "びんずい 木×"
+      ]
+    },
+    "image05465.gif": {
+      "kanji": "攩",
+      "examples": [
+        "たもあみ ×網"
+      ]
+    },
+    "image05466.gif": {
+      "kanji": "鵟",
+      "examples": [
+        "ちゅうひ ▲沢×",
+        "のすり ×"
+      ]
+    },
+    "image05467.gif": {
+      "kanji": "跆",
+      "examples": [
+        "テコンドー ×拳道"
+      ]
+    },
+    "image05468.gif": {
+      "kanji": "蕺",
+      "examples": [
+        "どくだみ ×▲草"
+      ]
+    },
+    "image05469.gif": {
+      "kanji": "梣",
+      "examples": [
+        "とねりこ ×"
+      ]
+    },
+    "image05470.gif": {
+      "kanji": "鵼",
+      "examples": [
+        "ぬえ ×・×鵺"
+      ]
+    },
+    "image05471.gif": {
+      "kanji": "魬",
+      "examples": [
+        "はまち ×"
+      ]
+    },
+    "image05472.gif": {
+      "kanji": "骶",
+      "examples": [
+        "びていこつ 尾×骨"
+      ]
+    },
+    "image05473.gif": {
+      "kanji": "瘭",
+      "examples": [
+        "ひょうそ(う) ××疽"
+      ]
+    },
+    "image05474.gif": {
+      "kanji": "拼",
+      "examples": [
+        "ピンイン ×音"
+      ]
+    },
+    "image05475.gif": {
+      "kanji": "鮄",
+      "examples": [
+        "ほうぼう ×魴×"
+      ]
+    },
+    "image05476.gif": {
+      "kanji": "𩸽",
+      "examples": [
+        "ほっけ ×"
+      ]
+    },
+    "image05477.gif": {
+      "kanji": "鼯",
+      "examples": [
+        "むささび ××鼠"
+      ]
+    },
+    "image05478.gif": {
+      "kanji": "鯥",
+      "examples": [
+        "むつ ×"
+      ]
+    },
+    "image05479.gif": {
+      "kanji": "踠",
+      "examples": [
+        "もがく ×く"
+      ]
+    },
+    "image05480.gif": {
+      "kanji": "捥",
+      "examples": [
+        "もぎとる ×ぎ取る",
+        "もぎり ×り",
+        "もぐ ×ぐ",
+        "もげる ×げる"
+      ]
+    },
+    "image05481.gif": {
+      "kanji": "簎",
+      "examples": [
+        "やす ×"
+      ]
+    },
+    "image05482.gif": {
+      "kanji": "蜒",
+      "examples": [
+        "やんま ▲蜻▲"
+      ]
+    },
+    "image05483.gif": {
+      "kanji": "圳",
+      "examples": [
+        "シェンチェン〈深〉",
+        "しんせん(深)"
+      ]
+    },
+    "image05484.gif": {
+      "kanji": "鄱",
+      "examples": [
+        "はようこ(陽湖)",
+        "ポーヤン〈陽〉湖"
+      ]
+    },
+    "image05485.gif": {
+      "kanji": "鄧",
+      "examples": [
+        "とうしょうへい(小平)",
+        "トン・シアオピン〈小平〉"
+      ]
+    }
+  }
+}

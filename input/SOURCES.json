@@ -1,0 +1,22 @@
+{
+  "note": "input/PJE/ is copyrighted Shogakukan data and is always gitignored. Copy PJE.html + PJE-intro.html locally; never commit them or any built zip.",
+  "inputs": {
+    "input/PJE/PJE.html": {
+      "kind": "local-copy",
+      "source": "Shogakukan Progressive Japanese-English Dictionary 3rd ed. Kindle HTML (PJE.html)",
+      "tracked": false
+    },
+    "input/PJE/PJE-intro.html": {
+      "kind": "local-copy",
+      "source": "SPJE3 凡例 (preamble) Kindle HTML",
+      "tracked": false
+    },
+    "input/Jitendex/jitendex-yomitan-2025-07-05.zip": {
+      "kind": "reference",
+      "url": "https://github.com/stephenmk/Jitendex/releases",
+      "date": "2025-07-05",
+      "sha256": "fc1f29e6ac8fbcaec9ec9c460cd977962e4cc63d5e409cedbd4dbff66f6389fc",
+      "tracked": false
+    }
+  }
+}
