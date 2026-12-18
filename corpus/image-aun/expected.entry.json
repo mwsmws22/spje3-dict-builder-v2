@@ -7,16 +7,20 @@
         "definition": [],
         "contents": [
           {
-            "jp": {
-              "text": "あうんの呼吸",
-              "style": "bold"
-            },
+            "jp": [
+              {
+                "text": "あうんの呼吸",
+                "style": "bold"
+              }
+            ],
             "en": []
           },
           {
-            "jp": {
-              "text": "両者のあうんの呼吸が合っている"
-            },
+            "jp": [
+              {
+                "text": "両者のあうんの呼吸が合っている"
+              }
+            ],
             "en": [
               {
                 "text": "They are on the same wavelength. ／ Their minds 「work the same way [run in the same channels]."
@@ -24,9 +28,11 @@
             ]
           },
           {
-            "jp": {
-              "text": "あうんの呼吸で答えた"
-            },
+            "jp": [
+              {
+                "text": "あうんの呼吸で答えた"
+              }
+            ],
             "en": [
               {
                 "text": "He responded immediately [without hesitation] (as if he had anticipated my question)."
@@ -45,16 +51,20 @@
         "definition": [],
         "contents": [
           {
-            "jp": {
-              "text": "あうんの呼吸",
-              "style": "bold"
-            },
+            "jp": [
+              {
+                "text": "あうんの呼吸",
+                "style": "bold"
+              }
+            ],
             "en": []
           },
           {
-            "jp": {
-              "text": "両者のあうんの呼吸が合っている"
-            },
+            "jp": [
+              {
+                "text": "両者のあうんの呼吸が合っている"
+              }
+            ],
             "en": [
               {
                 "text": "They are on the same wavelength. ／ Their minds 「work the same way [run in the same channels]."
@@ -62,9 +72,11 @@
             ]
           },
           {
-            "jp": {
-              "text": "あうんの呼吸で答えた"
-            },
+            "jp": [
+              {
+                "text": "あうんの呼吸で答えた"
+              }
+            ],
             "en": [
               {
                 "text": "He responded immediately [without hesitation] (as if he had anticipated my question)."

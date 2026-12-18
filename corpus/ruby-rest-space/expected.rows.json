@@ -1,0 +1,299 @@
+[
+  [
+    "愛国",
+    "あいこく",
+    "",
+    "",
+    0,
+    [
+      {
+        "type": "structured-content",
+        "content": {
+          "tag": "div",
+          "data": {
+            "sp": "entry"
+          },
+          "content": {
+            "tag": "div",
+            "data": {
+              "sp": "blocks"
+            },
+            "content": [
+              {
+                "tag": "div",
+                "data": {
+                  "sp": "meaning"
+                },
+                "content": [
+                  {
+                    "tag": "div",
+                    "data": {
+                      "sp": "meaning-head"
+                    },
+                    "content": [
+                      {
+                        "tag": "div",
+                        "data": {
+                          "sp": "definition"
+                        },
+                        "content": [
+                          "love of ",
+                          {
+                            "tag": "span",
+                            "data": {
+                              "sp": "emph"
+                            },
+                            "content": "one's"
+                          },
+                          " country"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "ol",
+                    "data": {
+                      "sp": "examples"
+                    },
+                    "content": [
+                      {
+                        "tag": "li",
+                        "data": {
+                          "sp": "example"
+                        },
+                        "content": [
+                          {
+                            "tag": "div",
+                            "data": {
+                              "sp": "ex-jp"
+                            },
+                            "content": [
+                              "愛国的"
+                            ]
+                          },
+                          {
+                            "tag": "div",
+                            "data": {
+                              "sp": "ex-en"
+                            },
+                            "content": [
+                              "patriotic"
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "data": {
+                          "sp": "example"
+                        },
+                        "content": [
+                          {
+                            "tag": "div",
+                            "data": {
+                              "sp": "ex-jp"
+                            },
+                            "content": [
+                              {
+                                "tag": "span",
+                                "data": {
+                                  "sp": "hl"
+                                },
+                                "content": "愛国者"
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "div",
+                            "data": {
+                              "sp": "ex-en"
+                            },
+                            "content": [
+                              "a patriot"
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "data": {
+                          "sp": "example"
+                        },
+                        "content": [
+                          {
+                            "tag": "div",
+                            "data": {
+                              "sp": "ex-jp"
+                            },
+                            "content": [
+                              "狂信的愛国者"
+                            ]
+                          },
+                          {
+                            "tag": "div",
+                            "data": {
+                              "sp": "ex-en"
+                            },
+                            "content": [
+                              "a chauvinist"
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "data": {
+                          "sp": "example"
+                        },
+                        "content": [
+                          {
+                            "tag": "div",
+                            "data": {
+                              "sp": "ex-jp"
+                            },
+                            "content": [
+                              {
+                                "tag": "span",
+                                "data": {
+                                  "sp": "hl"
+                                },
+                                "content": "愛国心"
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "div",
+                            "data": {
+                              "sp": "ex-en"
+                            },
+                            "content": [
+                              "patriotism; a patriotic spirit"
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "data": {
+                          "sp": "example"
+                        },
+                        "content": [
+                          {
+                            "tag": "div",
+                            "data": {
+                              "sp": "ex-jp"
+                            },
+                            "content": [
+                              "彼は愛国心が強い"
+                            ]
+                          },
+                          {
+                            "tag": "div",
+                            "data": {
+                              "sp": "ex-en"
+                            },
+                            "content": [
+                              "He is very ",
+                              {
+                                "tag": "span",
+                                "data": {
+                                  "sp": "emph"
+                                },
+                                "content": "patriotic"
+                              },
+                              ". ／ He ",
+                              {
+                                "tag": "span",
+                                "data": {
+                                  "sp": "emph"
+                                },
+                                "content": "loves his country"
+                              },
+                              " deeply."
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "data": {
+                          "sp": "example"
+                        },
+                        "content": [
+                          {
+                            "tag": "div",
+                            "data": {
+                              "sp": "ex-jp"
+                            },
+                            "content": [
+                              "愛国心を",
+                              {
+                                "tag": "ruby",
+                                "content": [
+                                  "披瀝",
+                                  {
+                                    "tag": "rt",
+                                    "content": "ひれき"
+                                  }
+                                ]
+                              },
+                              "する"
+                            ]
+                          },
+                          {
+                            "tag": "div",
+                            "data": {
+                              "sp": "ex-en"
+                            },
+                            "content": [
+                              "express ",
+                              {
+                                "tag": "span",
+                                "data": {
+                                  "sp": "emph"
+                                },
+                                "content": "patriotic sentiments"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "data": {
+                          "sp": "example"
+                        },
+                        "content": [
+                          {
+                            "tag": "div",
+                            "data": {
+                              "sp": "ex-jp"
+                            },
+                            "content": [
+                              "狂信的［盲目的］愛国心"
+                            ]
+                          },
+                          {
+                            "tag": "div",
+                            "data": {
+                              "sp": "ex-en"
+                            },
+                            "content": [
+                              "chauvinism"
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    ],
+    0,
+    ""
+  ]
+]

@@ -1,0 +1,135 @@
+[
+  {
+    "term": "愛国",
+    "reading": "あいこく",
+    "contents": [
+      {
+        "definition": [
+          {
+            "text": "love of "
+          },
+          {
+            "text": "one's",
+            "style": "italic"
+          },
+          {
+            "text": " country"
+          }
+        ],
+        "contents": [
+          {
+            "jp": [
+              {
+                "text": "愛国的"
+              }
+            ],
+            "en": [
+              {
+                "text": "patriotic"
+              }
+            ]
+          },
+          {
+            "jp": [
+              {
+                "text": "愛国者",
+                "style": "bold"
+              }
+            ],
+            "en": [
+              {
+                "text": "a patriot"
+              }
+            ]
+          },
+          {
+            "jp": [
+              {
+                "text": "狂信的愛国者"
+              }
+            ],
+            "en": [
+              {
+                "text": "a chauvinist"
+              }
+            ]
+          },
+          {
+            "jp": [
+              {
+                "text": "愛国心",
+                "style": "bold"
+              }
+            ],
+            "en": [
+              {
+                "text": "patriotism; a patriotic spirit"
+              }
+            ]
+          },
+          {
+            "jp": [
+              {
+                "text": "彼は愛国心が強い"
+              }
+            ],
+            "en": [
+              {
+                "text": "He is very "
+              },
+              {
+                "text": "patriotic",
+                "style": "italic"
+              },
+              {
+                "text": ". ／ He "
+              },
+              {
+                "text": "loves his country",
+                "style": "italic"
+              },
+              {
+                "text": " deeply."
+              }
+            ]
+          },
+          {
+            "jp": [
+              {
+                "text": "愛国心を"
+              },
+              {
+                "text": "披瀝",
+                "ruby": "ひれき"
+              },
+              {
+                "text": "する"
+              }
+            ],
+            "en": [
+              {
+                "text": "express "
+              },
+              {
+                "text": "patriotic sentiments",
+                "style": "italic"
+              }
+            ]
+          },
+          {
+            "jp": [
+              {
+                "text": "狂信的［盲目的］愛国心"
+              }
+            ],
+            "en": [
+              {
+                "text": "chauvinism"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

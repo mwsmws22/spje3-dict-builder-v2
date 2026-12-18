@@ -49,9 +49,11 @@
         "numeral": "II",
         "contents": [
           {
-            "jp": {
-              "text": "これは小説とエッセイの合いの子のような作品だ"
-            },
+            "jp": [
+              {
+                "text": "これは小説とエッセイの合いの子のような作品だ"
+              }
+            ],
             "en": [
               {
                 "text": "This work is something in between a novel and an essay."

@@ -1,0 +1,80 @@
+[
+  {
+    "term": "言いくるめる",
+    "reading": "いいくるめる",
+    "contents": [
+      {
+        "definition": [],
+        "contents": [
+          {
+            "jp": [
+              {
+                "text": "夫を言いくるめて車を買わせた"
+              }
+            ],
+            "en": [
+              {
+                "text": "I "
+              },
+              {
+                "text": "talked",
+                "style": "italic"
+              },
+              {
+                "text": " ["
+              },
+              {
+                "text": "coaxed",
+                "style": "italic"
+              },
+              {
+                "text": "] my husband "
+              },
+              {
+                "text": "into",
+                "style": "italic"
+              },
+              {
+                "text": " buying a car."
+              }
+            ]
+          },
+          {
+            "jp": [
+              {
+                "text": "鷺",
+                "ruby": "さぎ"
+              },
+              {
+                "text": "を"
+              },
+              {
+                "text": "烏",
+                "ruby": "からす"
+              },
+              {
+                "text": "と言いくるめる"
+              }
+            ],
+            "en": [
+              {
+                "text": "talk",
+                "style": "italic"
+              },
+              {
+                "text": " black "
+              },
+              {
+                "text": "into",
+                "style": "italic"
+              },
+              {
+                "text": " white"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

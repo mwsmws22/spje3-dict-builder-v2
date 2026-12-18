@@ -11,9 +11,11 @@
         ],
         "contents": [
           {
-            "jp": {
-              "text": "核心を突く"
-            },
+            "jp": [
+              {
+                "text": "核心を突く"
+              }
+            ],
             "en": [
               {
                 "text": "get to "
@@ -25,9 +27,11 @@
             ]
           },
           {
-            "jp": {
-              "text": "ようやく問題の核心に触れてきた"
-            },
+            "jp": [
+              {
+                "text": "ようやく問題の核心に触れてきた"
+              }
+            ],
             "en": [
               {
                 "text": "The discussion finally came to "

@@ -1,0 +1,83 @@
+[
+  {
+    "term": "味付け",
+    "reading": "あじつけ",
+    "contents": [
+      {
+        "definition": [
+          {
+            "text": "seasoning"
+          }
+        ],
+        "contents": [
+          {
+            "jp": [
+              {
+                "text": "ここの店は味付けがいい［悪い］"
+              }
+            ],
+            "en": [
+              {
+                "text": "The seasoning",
+                "style": "italic"
+              },
+              {
+                "text": " they use in [at] this restaurant is excellent [poor]."
+              }
+            ]
+          },
+          {
+            "jp": [
+              {
+                "text": "料理の味付けは母から教わりました"
+              }
+            ],
+            "en": [
+              {
+                "text": "I learned how to "
+              },
+              {
+                "text": "season",
+                "style": "italic"
+              },
+              {
+                "text": " food from my mother."
+              }
+            ]
+          },
+          {
+            "jp": [
+              {
+                "text": "味付け買い",
+                "style": "bold"
+              }
+            ],
+            "en": [
+              {
+                "text": "〔証券で〕a price-influencing purchase to attract attention to a stock; starting the ball rolling"
+              }
+            ]
+          },
+          {
+            "jp": [
+              {
+                "text": "味付け",
+                "style": "bold"
+              },
+              {
+                "text": "海苔",
+                "ruby": "のり",
+                "style": "bold"
+              }
+            ],
+            "en": [
+              {
+                "text": "seasoned laver"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]
