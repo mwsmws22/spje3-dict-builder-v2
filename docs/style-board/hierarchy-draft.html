@@ -41,7 +41,7 @@ h1{font-size:1.05rem;margin:0 0 4px;font-weight:700;letter-spacing:.01em;}
 [data-sc-sp="sense-head"]{display:flex;align-items:flex-start;gap:.42em;margin:0 0 .18em;padding-bottom:.18em;border-bottom:var(--sp-hair-w) solid var(--sp-hair);line-height:1.55;}
 [data-sc-sp="numeral"]{flex:none;margin-top:.08em;font-size:.72em;line-height:1.5;font-weight:700;color:var(--sp-accent);background:var(--sp-accent-soft);border-radius:.32em;padding:.02em .5em;letter-spacing:.06em;}
 [data-sc-sp="sense-head"]>[data-sc-sp="definition"]{flex:1 1 auto;min-width:0;}
-[data-sc-sp="sense-body"]{display:block;margin:.22em 0 0 .74em;padding-left:.62em;border-left:var(--sp-hair-w) solid var(--sp-accent-hair);}
+[data-sc-sp="sense-body"]{display:block;margin:.2em 0 0;padding-left:0;border-left:none;}
 [data-sc-sp="meaning"]{display:block;}
 [data-sc-sp="sense-body"]>[data-sc-sp="meaning"]+[data-sc-sp="meaning"]{margin-top:.42em;}
 [data-sc-sp="meaning-head"]{display:flex;align-items:flex-start;gap:.42em;}
@@ -69,7 +69,7 @@ h1{font-size:1.05rem;margin:0 0 4px;font-weight:700;letter-spacing:.01em;}
 <div class="top">
 <div>
 <h1>SPJE3 v2 — hierarchy-first draft</h1>
-<p class="sub">Same green / compact material language as jawikt, reorganized rigidly around SPJE3's tree: <b>I / II</b> header strips → <b>1–5</b> meaning badges → nested examples (JP then EN). One article card; nesting shown by indentation + a vertical rail. DRAFT ONLY — production renderer/styles untouched.</p>
+<p class="sub">Same green / compact material language as jawikt, reorganized rigidly around SPJE3's tree: <b>I / II</b> header strips → <b>1–5</b> meaning badges → nested examples (JP then EN). One article card; the I / II header strips carry the outer grouping, nested content stays flush-left (no rail, no extra indent). DRAFT ONLY — production renderer/styles untouched.</p>
 </div>
 <button class="toggle" id="themeBtn" type="button">Dark</button>
 </div>
@@ -77,7 +77,7 @@ h1{font-size:1.05rem;margin:0 0 4px;font-weight:700;letter-spacing:.01em;}
 <div class="row"><span class="k">I / II</span><span class="sw-numeral">I</span><span class="sw-numeral">II</span><span>sense header (原義 / 比喩)</span></div>
 <div class="row"><span class="k">1 2 3</span><span class="sw-index">1</span><span class="sw-index">2</span><span>numbered meaning</span></div>
 <div class="row"><span class="k">▸</span><span class="sw-bullet">▸</span><span>example: JP line, then muted EN</span></div>
-<div class="row"><span class="k">rail</span><span class="sw-rail"></span><span>nesting guide under I / II</span></div>
+<div class="row"><span class="k">plain</span><span>unnumbered definition · no badge</span></div>
 <div class="row"><span class="k">bold JP</span><span class="sw-hl">食べる</span><span>訳語 highlight</span></div>
 <div class="row"><span class="k">italic EN</span><span class="sw-emph">eat</span><span>emphasis / usage note</span></div>
 </div></div>
