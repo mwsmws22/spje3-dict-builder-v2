@@ -138,3 +138,15 @@ indenting." Keeps jawikt's green/compact material language while recreating
 SPJE3's rigid I/II → 1–5 → examples organization.
 **Source:** human review of `docs/style-board/hierarchy-draft*.html`
 (2026-12-18).
+
+## D-013 — 2026-12-18 — Restore the vertical rail under I/II senses
+
+**Decision:** Supersedes the rail-removal part of D-012: restore the vertical
+`border-left` rail and its indentation on `sense-body` (`margin: .22em 0 0 .74em;
+padding-left: .62em; border-left: var(--sp-hair-w) solid
+var(--sp-accent-hair)`). The rest of the hierarchy-first layout from D-012
+(sense header strips, meaning badges, example pairs, flush top-level blocks)
+stands unchanged.
+**Why:** human feedback after seeing the no-rail build: "actually i like the
+rail version from before better, go back to that."
+**Source:** human review 2026-12-18.
