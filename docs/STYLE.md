@@ -72,7 +72,8 @@ div[sp=entry]                              compact article card (hairline, .5em 
   rendered inside `meaning-body` when indexed (examples align under the
   definition text), or directly for unnumbered plain meanings.
 - **Examples**: contiguous examples are grouped in `ol[sp=examples]`; each
-  `li[sp=example]` has `ex-jp` (JP line) then optional `ex-en` (muted EN line).
+  `li[sp=example]` has `ex-jp` (JP line, `Example.jp: Text[]`) then optional
+  `ex-en` (muted EN line). Inline JP ruby is preserved (`ruby`/`rt`, D-014).
 - **Terms** (gold `Term`, future): `ul[sp=terms]` → `li[sp=term]` with
   `term-jp`, optional `term-en`, nested contents.
 - **Inline Text**: bold → `span[sp=hl]`, italic → `span[sp=emph]`, ruby → native

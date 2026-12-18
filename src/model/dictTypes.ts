@@ -56,8 +56,9 @@ type Term = Translation & {
     | { en?: Text[]; contents: (Example | Meaning)[] }
   );
 
-type Example = Translation & {
+type Example = {
   parent: Section | Term;
+  jp: Text[]; // inline ruby preserved (D-014); Term.jp stays single Text
   en: Text[];
 };
 

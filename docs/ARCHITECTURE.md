@@ -47,7 +47,7 @@ Section = { definition?: Text[] }
 Sense   = Section & { numeral: 'I'|'II'; contents: (Term|Example|Meaning)[] }
 Meaning = Section & { parent?: Sense; index?: 1..5; contents: (Term|Example)[] }
 Term    = { jp, parent, en?, contents: null | (Example|Meaning)[] }
-Example = { jp, parent, en: Text[] }
+Example = { jp: Text[], parent, en: Text[] }  (inline ruby preserved, D-014)
 Text    = { text, style?: 'italic'|'bold', link?: Heading, ruby?: string }
 ```
 

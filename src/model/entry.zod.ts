@@ -37,7 +37,7 @@ const IndexSchema = z.union([
 const NumeralSchema = z.union([z.literal('I'), z.literal('II')]);
 
 export const ExampleSchema = z.strictObject({
-  jp: TextSchema,
+  jp: z.array(TextSchema),
   en: z.array(TextSchema),
 });
 

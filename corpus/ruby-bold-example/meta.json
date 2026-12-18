@@ -1,0 +1,15 @@
+{
+  "orth": "あじつけ",
+  "covers": [
+    "R-TEXT-RUBY",
+    "R-TEXT-STYLE",
+    "R-EXAMPLE",
+    "R-HEADING-BR"
+  ],
+  "issues": [
+    "ISS-001"
+  ],
+  "features": [
+    "FEAT-003"
+  ]
+}

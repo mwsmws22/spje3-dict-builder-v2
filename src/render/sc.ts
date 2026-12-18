@@ -49,22 +49,23 @@ function yomitanQueryHref(term: string): string {
 }
 
 function renderText(t: Text): StructuredContentNode {
+  let node: StructuredContentNode =
+    t.ruby !== undefined
+      ? {
+          tag: 'ruby',
+          content: [t.text, { tag: 'rt', content: t.ruby }],
+        }
+      : t.text;
+  if (t.style === 'bold') node = span('hl', node);
+  else if (t.style === 'italic') node = span('emph', node);
   if (t.link !== undefined) {
-    return {
+    node = {
       tag: 'a',
       href: yomitanQueryHref(t.link.term),
-      content: t.text,
+      content: node,
     };
   }
-  if (t.ruby !== undefined) {
-    return {
-      tag: 'ruby',
-      content: [t.text, { tag: 'rt', content: t.ruby }],
-    };
-  }
-  if (t.style === 'bold') return span('hl', t.text);
-  if (t.style === 'italic') return span('emph', t.text);
-  return t.text;
+  return node;
 }
 
 function renderTexts(texts: readonly Text[]): StructuredContentNode[] {
@@ -77,7 +78,7 @@ function renderDefinition(definition: readonly Text[] | undefined): StructuredCo
 }
 
 function renderExample(example: Example): StructuredContentNode {
-  const parts: StructuredContentNode[] = [div('ex-jp', renderTexts([example.jp]))];
+  const parts: StructuredContentNode[] = [div('ex-jp', renderTexts(example.jp))];
   if (example.en.length > 0) parts.push(div('ex-en', renderTexts(example.en)));
   return li('example', parts);
 }

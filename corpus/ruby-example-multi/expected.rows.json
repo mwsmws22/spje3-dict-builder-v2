@@ -1,0 +1,158 @@
+[
+  [
+    "言いくるめる",
+    "いいくるめる",
+    "",
+    "v1",
+    0,
+    [
+      {
+        "type": "structured-content",
+        "content": {
+          "tag": "div",
+          "data": {
+            "sp": "entry"
+          },
+          "content": {
+            "tag": "div",
+            "data": {
+              "sp": "blocks"
+            },
+            "content": [
+              {
+                "tag": "div",
+                "data": {
+                  "sp": "meaning"
+                },
+                "content": [
+                  {
+                    "tag": "ol",
+                    "data": {
+                      "sp": "examples"
+                    },
+                    "content": [
+                      {
+                        "tag": "li",
+                        "data": {
+                          "sp": "example"
+                        },
+                        "content": [
+                          {
+                            "tag": "div",
+                            "data": {
+                              "sp": "ex-jp"
+                            },
+                            "content": [
+                              "夫を言いくるめて車を買わせた"
+                            ]
+                          },
+                          {
+                            "tag": "div",
+                            "data": {
+                              "sp": "ex-en"
+                            },
+                            "content": [
+                              "I ",
+                              {
+                                "tag": "span",
+                                "data": {
+                                  "sp": "emph"
+                                },
+                                "content": "talked"
+                              },
+                              " [",
+                              {
+                                "tag": "span",
+                                "data": {
+                                  "sp": "emph"
+                                },
+                                "content": "coaxed"
+                              },
+                              "] my husband ",
+                              {
+                                "tag": "span",
+                                "data": {
+                                  "sp": "emph"
+                                },
+                                "content": "into"
+                              },
+                              " buying a car."
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "data": {
+                          "sp": "example"
+                        },
+                        "content": [
+                          {
+                            "tag": "div",
+                            "data": {
+                              "sp": "ex-jp"
+                            },
+                            "content": [
+                              {
+                                "tag": "ruby",
+                                "content": [
+                                  "鷺",
+                                  {
+                                    "tag": "rt",
+                                    "content": "さぎ"
+                                  }
+                                ]
+                              },
+                              "を",
+                              {
+                                "tag": "ruby",
+                                "content": [
+                                  "烏",
+                                  {
+                                    "tag": "rt",
+                                    "content": "からす"
+                                  }
+                                ]
+                              },
+                              "と言いくるめる"
+                            ]
+                          },
+                          {
+                            "tag": "div",
+                            "data": {
+                              "sp": "ex-en"
+                            },
+                            "content": [
+                              {
+                                "tag": "span",
+                                "data": {
+                                  "sp": "emph"
+                                },
+                                "content": "talk"
+                              },
+                              " black ",
+                              {
+                                "tag": "span",
+                                "data": {
+                                  "sp": "emph"
+                                },
+                                "content": "into"
+                              },
+                              " white"
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    ],
+    0,
+    ""
+  ]
+]

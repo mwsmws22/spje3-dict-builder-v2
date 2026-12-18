@@ -48,6 +48,19 @@ void describe('structured content', () => {
     assert.equal(json.includes('"sp":"example"'), true);
   });
 
+  void it('renders styled ruby and example ruby runs', () => {
+    const html = parseCorpusHtml(`
+      <idx:entry><idx:orth value="あじつけ"></idx:orth><h3>あじつけ&nbsp;<br>味付け</h3>
+        <blockquote>である<blockquote><b>味付け海苔</b>(<span><font size="-3">のり</font></span>)｜seasoned laver</blockquote><blockquote>• 愛国心を披瀝(<span><font size="-3">ひれき</font></span>)する｜express <i>patriotic sentiments</i></blockquote></blockquote>
+      </idx:entry>`).entries[0];
+    assert.ok(html !== undefined);
+    const json = JSON.stringify(entryToStructuredContent(html));
+    assert.match(json, /"sp":"hl"/);
+    assert.match(json, /"tag":"ruby"/);
+    assert.match(json, /のり/);
+    assert.match(json, /ひれき/);
+  });
+
   void it('keeps internal links as plain anchors without data', () => {
     const html = fs.readFileSync(path.join(legacyDir, 'ai-no-ko/input.html'), 'utf8');
     const entry = parseCorpusHtml(html).entries[0];

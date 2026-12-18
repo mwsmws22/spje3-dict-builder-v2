@@ -19,14 +19,23 @@ export function parseExample(definition: Text[], parent: Sense | Meaning): Examp
   if (!texts.some((t) => t.text.includes('｜'))) {
     // Bullet, no pipe.
     // [CORPUS] 騒ぎ : `• …<b>どころの騒ぎではない</b>`
-    return { parent, jp: collapseJp(texts), en: [] };
+    return { parent, jp: buildJp(texts), en: [] };
   }
   const { before, after } = splitTextsAtPipe(texts);
   return {
     parent,
-    jp: collapseJp(before),
-    en: trimEnRuns(after),
+    jp: buildJp(before),
+    en: trimTextRuns(after),
   };
+}
+
+/**
+ * JP example runs. Without inline ruby we keep the v1 collapsed single Text;
+ * with ruby we preserve the run list so `<ruby>` survives (D-014).
+ */
+function buildJp(texts: Text[]): Text[] {
+  if (texts.some((t) => t.ruby !== undefined)) return trimTextRuns(texts);
+  return [collapseJp(texts)];
 }
 
 /** Strip a leading example bullet (`•`) from the first text element. */
@@ -95,7 +104,7 @@ function isDecorativeJpRun(text: string): boolean {
   return /^[\s…․‥⋯.．]+$/.test(text);
 }
 
-function trimEnRuns(texts: Text[]): Text[] {
+function trimTextRuns(texts: Text[]): Text[] {
   const firstRun = texts[0];
   if (firstRun === undefined) return [];
   const runs = texts.map((t) => ({ ...t }));

@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SPJE3 v2 — example JP ruby: A vs B</title>
+<style>
+  :root {
+    --page-fg:#1c2a22; --page-bg:#f6f8f5; --page-muted:#5d6e63; --page-hair:#d8e1da;
+    --sp-fg:#1c2a22; --sp-accent:#1f8a4c; --sp-accent-soft:rgba(31,138,76,.14);
+    --sp-muted:#5d6e63; --sp-hair:rgba(28,42,34,.16); --sp-hair-w:1px;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; padding:28px 22px 48px; background:var(--page-bg); color:var(--page-fg);
+         font-family:"Hiragino Mincho ProN","Yu Mincho",serif; line-height:1.55; }
+  h1 { margin:0 0 6px; font-family:"Hiragino Sans","Yu Gothic",sans-serif; font-size:22px; letter-spacing:.01em; }
+  .sub { margin:0 0 22px; color:var(--page-muted); font-family:"Hiragino Sans","Yu Gothic",sans-serif; font-size:13px; }
+  .grid { display:grid; grid-template-columns:1fr 1fr; gap:18px; align-items:start; }
+  @media (max-width:760px){ .grid{grid-template-columns:1fr;} }
+  .col-head { font-family:"Hiragino Sans","Yu Gothic",sans-serif; font-size:14px; font-weight:700;
+              color:var(--sp-accent); margin:0 0 8px; display:flex; align-items:center; gap:8px; }
+  .col-head .badge { background:var(--sp-accent); color:#fff; border-radius:5px; font-size:11px;
+                     padding:2px 7px; letter-spacing:.06em; }
+  .col-head .note { color:var(--page-muted); font-weight:400; font-size:12px; }
+  .entry-card { border:1px solid var(--sp-hair); border-radius:10px; background:rgba(28,42,34,.025);
+                padding:10px 13px 12px; margin:0 0 12px; }
+  .entry-head { display:flex; align-items:baseline; gap:8px; border-bottom:1px solid var(--sp-hair);
+                padding-bottom:5px; margin-bottom:7px; }
+  .entry-term { font-size:17px; font-weight:700; }
+  .entry-reading { font-family:"Hiragino Sans","Yu Gothic",sans-serif; font-size:11.5px; color:var(--page-muted); }
+  .example { position:relative; padding-left:16px; margin:5px 0 0; }
+  .example::before { content:"▸"; position:absolute; left:0; top:0; color:var(--sp-accent); }
+  .ex-jp { display:block; font-size:15px; }
+  .ex-en { display:block; font-size:13px; color:var(--sp-muted); margin-top:1px; }
+  .ex-jp b { font-weight:700; }
+  .hl { font-weight:700; color:var(--sp-accent); }
+  ruby { ruby-position:over; }
+  rt { font-family:"Hiragino Sans","Yu Gothic",sans-serif; font-size:.58em; color:var(--sp-muted); letter-spacing:0; }
+  .hidden-reading { color:#a0aca4; font-size:.85em; } /* only in the plain-source caption */
+  .legend { margin-top:22px; padding-top:14px; border-top:1px solid var(--page-hair);
+            font-family:"Hiragino Sans","Yu Gothic",sans-serif; font-size:12px; color:var(--page-muted); }
+  .legend code { background:rgba(31,138,76,.09); color:var(--sp-accent); padding:1px 5px; border-radius:4px;
+                 font-family:ui-monospace,Menlo,monospace; font-size:11.5px; }
+  .json { margin-top:14px; display:grid; grid-template-columns:1fr 1fr; gap:18px;
+          font-family:ui-monospace,Menlo,monospace; font-size:11.5px; color:var(--page-fg); }
+  .json pre { margin:0; background:rgba(28,42,34,.04); border:1px solid var(--sp-hair);
+              border-radius:8px; padding:10px 12px; overflow:auto; white-space:pre-wrap; }
+  .json .lbl { font-family:"Hiragino Sans","Yu Gothic",sans-serif; font-weight:700; color:var(--sp-accent);
+               font-size:12px; margin-bottom:4px; }
+</style>
+</head>
+<body>
+<h1>Example JP furigana — Option A vs Option B</h1>
+<p class="sub">Real SPJE3 <code>EXAMPLE_UNEXPECTED</code> lines after the ruby parser fix. Same green card / example-rail style; only the JP example annotation differs.</p>
+
+<div class="grid">
+  <div>
+    <div class="col-head"><span class="badge">A</span> Flatten <span class="note">— drop inline ruby in example JP (no schema change)</span></div>
+    <div class="entry-card">
+      <div class="entry-head"><span class="entry-term">愛国心</span><span class="entry-reading">あいこくしん</span></div>
+      <div class="example"><span class="ex-jp">愛国心を披瀝する</span><span class="ex-en">express <i>patriotic sentiments</i></span></div>
+    </div>
+    <div class="entry-card">
+      <div class="entry-head"><span class="entry-term">味付け海苔</span><span class="entry-reading">あじつけのり</span></div>
+      <div class="example"><span class="ex-jp"><b>味付け海苔</b></span><span class="ex-en">seasoned laver</span></div>
+    </div>
+    <div class="entry-card">
+      <div class="entry-head"><span class="entry-term">曖昧模糊</span><span class="entry-reading">あいまいもこ</span></div>
+      <div class="example"><span class="ex-jp"><b>曖昧模糊</b></span><span class="ex-en"></span></div>
+    </div>
+    <div class="entry-card">
+      <div class="entry-head"><span class="entry-term">言いくるめる</span><span class="entry-reading">いいくるめる</span></div>
+      <div class="example"><span class="ex-jp">鷺を烏と言いくるめる</span><span class="ex-en"><i>talk</i> black <i>into</i> white</span></div>
+    </div>
+    <div class="entry-card">
+      <div class="entry-head"><span class="entry-term">瓜</span><span class="entry-reading">うり</span></div>
+      <div class="example"><span class="ex-jp"><b>瓜の蔓</b>には<b>茄子</b><b>はならぬ</b></span><span class="ex-en">Like father, like son. ／ An onion will not produce a rose.</span></div>
+    </div>
+    <div class="entry-card">
+      <div class="entry-head"><span class="entry-term">相容れない</span><span class="entry-reading">あいいれない</span></div>
+      <div class="example"><span class="ex-jp">金儲けは彼の芸術的良心と相容れない</span><span class="ex-en">Making money <i>is incompatible with</i> his artistic conscience.</span></div>
+    </div>
+  </div>
+
+  <div>
+    <div class="col-head"><span class="badge">B</span> Preserve ruby <span class="note">— <code>Example.jp: Text[]</code> (gold schema change)</span></div>
+    <div class="entry-card">
+      <div class="entry-head"><span class="entry-term">愛国心</span><span class="entry-reading">あいこくしん</span></div>
+      <div class="example"><span class="ex-jp">愛国心を<ruby>披瀝<rt>ひれき</rt></ruby>する</span><span class="ex-en">express <i>patriotic sentiments</i></span></div>
+    </div>
+    <div class="entry-card">
+      <div class="entry-head"><span class="entry-term">味付け海苔</span><span class="entry-reading">あじつけのり</span></div>
+      <div class="example"><span class="ex-jp"><span class="hl">味付け<ruby>海苔<rt>のり</rt></ruby></span></span><span class="ex-en">seasoned laver</span></div>
+    </div>
+    <div class="entry-card">
+      <div class="entry-head"><span class="entry-term">曖昧模糊</span><span class="entry-reading">あいまいもこ</span></div>
+      <div class="example"><span class="ex-jp"><span class="hl"><ruby>曖昧模糊<rt>もこ</rt></ruby></span></span><span class="ex-en"></span></div>
+    </div>
+    <div class="entry-card">
+      <div class="entry-head"><span class="entry-term">言いくるめる</span><span class="entry-reading">いいくるめる</span></div>
+      <div class="example"><span class="ex-jp"><ruby>鷺<rt>さぎ</rt></ruby>を<ruby>烏<rt>からす</rt></ruby>と言いくるめる</span><span class="ex-en"><i>talk</i> black <i>into</i> white</span></div>
+    </div>
+    <div class="entry-card">
+      <div class="entry-head"><span class="entry-term">瓜</span><span class="entry-reading">うり</span></div>
+      <div class="example"><span class="ex-jp"><span class="hl">瓜の<ruby>蔓<rt>つる</rt></ruby>には<ruby>茄子<rt>なすび</rt></ruby>はならぬ</span></span><span class="ex-en">Like father, like son. ／ An onion will not produce a rose.</span></div>
+    </div>
+    <div class="entry-card">
+      <div class="entry-head"><span class="entry-term">相容れない</span><span class="entry-reading">あいいれない</span></div>
+      <div class="example"><span class="ex-jp"><ruby>金儲<rt>もう</rt></ruby>けは彼の芸術的良心と相容れない</span><span class="ex-en">Making money <i>is incompatible with</i> his artistic conscience.</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="json">
+  <div>
+    <div class="lbl">A — Example entry (single Text, ruby dropped)</div>
+    <pre>{
+  "jp": { "text": "愛国心を披瀝する" },
+  "en": [ { "text": "express " }, { "text": "patriotic sentiments", "style": "italic" } ]
+}</pre>
+  </div>
+  <div>
+    <div class="lbl">B — Example entry (Text[] keeps ruby runs)</div>
+    <pre>{
+  "jp": [
+    { "text": "愛国心を" },
+    { "text": "披瀝", "ruby": "ひれき" },
+    { "text": "する" }
+  ],
+  "en": [ { "text": "express " }, { "text": "patriotic sentiments", "style": "italic" } ]
+}</pre>
+  </div>
+</div>
+
+<div class="legend">
+  <b>Note on 金儲け:</b> the existing rule captures the trailing kanji run as the ruby base, so B shows <code>&lt;ruby&gt;金儲&lt;rt&gt;もう&lt;/rt&gt;&lt;/ruby&gt;け</code>. That matches how plain definitions already treat <code>漢字(reading)</code>; only the example-JP representation differs between A and B.
+</div>
+</body>
+</html>

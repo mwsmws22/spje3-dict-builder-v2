@@ -11,9 +11,11 @@
         ],
         "contents": [
           {
-            "jp": {
-              "text": "コンピュータ化する"
-            },
+            "jp": [
+              {
+                "text": "コンピュータ化する"
+              }
+            ],
             "en": [
               {
                 "text": "computerize"
@@ -21,9 +23,11 @@
             ]
           },
           {
-            "jp": {
-              "text": "データをコンピュータに入れる"
-            },
+            "jp": [
+              {
+                "text": "データをコンピュータに入れる"
+              }
+            ],
             "en": [
               {
                 "text": "input [feed] data into "
@@ -45,9 +49,11 @@
             ]
           },
           {
-            "jp": {
-              "text": "コンピュータで情報検索をする"
-            },
+            "jp": [
+              {
+                "text": "コンピュータで情報検索をする"
+              }
+            ],
             "en": [
               {
                 "text": "do a search on "
@@ -69,9 +75,11 @@
             ]
           },
           {
-            "jp": {
-              "text": "コンピュータで処理する"
-            },
+            "jp": [
+              {
+                "text": "コンピュータで処理する"
+              }
+            ],
             "en": [
               {
                 "text": "process ((data)) by "
@@ -83,10 +91,12 @@
             ]
           },
           {
-            "jp": {
-              "text": "コンピュータアレルギー",
-              "style": "bold"
-            },
+            "jp": [
+              {
+                "text": "コンピュータアレルギー",
+                "style": "bold"
+              }
+            ],
             "en": [
               {
                 "text": "⇒"
@@ -101,10 +111,12 @@
             ]
           },
           {
-            "jp": {
-              "text": "コンピュータウイルス",
-              "style": "bold"
-            },
+            "jp": [
+              {
+                "text": "コンピュータウイルス",
+                "style": "bold"
+              }
+            ],
             "en": [
               {
                 "text": "a computer virus [((口)) bug]"
@@ -112,10 +124,12 @@
             ]
           },
           {
-            "jp": {
-              "text": "コンピュータ技術",
-              "style": "bold"
-            },
+            "jp": [
+              {
+                "text": "コンピュータ技術",
+                "style": "bold"
+              }
+            ],
             "en": [
               {
                 "text": "computer technology"
@@ -123,10 +137,12 @@
             ]
           },
           {
-            "jp": {
-              "text": "コンピュータ恐怖症",
-              "style": "bold"
-            },
+            "jp": [
+              {
+                "text": "コンピュータ恐怖症",
+                "style": "bold"
+              }
+            ],
             "en": [
               {
                 "text": "computerphobia"
@@ -134,10 +150,12 @@
             ]
           },
           {
-            "jp": {
-              "text": "コンピュータグラフィックス",
-              "style": "bold"
-            },
+            "jp": [
+              {
+                "text": "コンピュータグラフィックス",
+                "style": "bold"
+              }
+            ],
             "en": [
               {
                 "text": "computer graphics ((略CG))"
@@ -145,10 +163,12 @@
             ]
           },
           {
-            "jp": {
-              "text": "コンピュータゲーム",
-              "style": "bold"
-            },
+            "jp": [
+              {
+                "text": "コンピュータゲーム",
+                "style": "bold"
+              }
+            ],
             "en": [
               {
                 "text": "a computer game"
@@ -156,10 +176,12 @@
             ]
           },
           {
-            "jp": {
-              "text": "コンピュータ言語",
-              "style": "bold"
-            },
+            "jp": [
+              {
+                "text": "コンピュータ言語",
+                "style": "bold"
+              }
+            ],
             "en": [
               {
                 "text": "(a) computer language"
@@ -167,10 +189,12 @@
             ]
           },
           {
-            "jp": {
-              "text": "コンピュータ制御装置",
-              "style": "bold"
-            },
+            "jp": [
+              {
+                "text": "コンピュータ制御装置",
+                "style": "bold"
+              }
+            ],
             "en": [
               {
                 "text": "a computer control system"
@@ -178,10 +202,12 @@
             ]
           },
           {
-            "jp": {
-              "text": "コンピュータネットワーク",
-              "style": "bold"
-            },
+            "jp": [
+              {
+                "text": "コンピュータネットワーク",
+                "style": "bold"
+              }
+            ],
             "en": [
               {
                 "text": "a computer network"
@@ -189,10 +215,12 @@
             ]
           },
           {
-            "jp": {
-              "text": "コンピュータ犯罪",
-              "style": "bold"
-            },
+            "jp": [
+              {
+                "text": "コンピュータ犯罪",
+                "style": "bold"
+              }
+            ],
             "en": [
               {
                 "text": "(a) computer crime"
@@ -200,10 +228,12 @@
             ]
           },
           {
-            "jp": {
-              "text": "コンピュータリテラシー",
-              "style": "bold"
-            },
+            "jp": [
+              {
+                "text": "コンピュータリテラシー",
+                "style": "bold"
+              }
+            ],
             "en": [
               {
                 "text": "computer literacy"
@@ -211,10 +241,12 @@
             ]
           },
           {
-            "jp": {
-              "text": "コンピュータワクチン",
-              "style": "bold"
-            },
+            "jp": [
+              {
+                "text": "コンピュータワクチン",
+                "style": "bold"
+              }
+            ],
             "en": [
               {
                 "text": "(a) computer vaccine"

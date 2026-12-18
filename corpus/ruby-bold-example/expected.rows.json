@@ -1,0 +1,210 @@
+[
+  [
+    "味付け",
+    "あじつけ",
+    "",
+    "",
+    0,
+    [
+      {
+        "type": "structured-content",
+        "content": {
+          "tag": "div",
+          "data": {
+            "sp": "entry"
+          },
+          "content": {
+            "tag": "div",
+            "data": {
+              "sp": "blocks"
+            },
+            "content": [
+              {
+                "tag": "div",
+                "data": {
+                  "sp": "meaning"
+                },
+                "content": [
+                  {
+                    "tag": "div",
+                    "data": {
+                      "sp": "meaning-head"
+                    },
+                    "content": [
+                      {
+                        "tag": "div",
+                        "data": {
+                          "sp": "definition"
+                        },
+                        "content": [
+                          "seasoning"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "ol",
+                    "data": {
+                      "sp": "examples"
+                    },
+                    "content": [
+                      {
+                        "tag": "li",
+                        "data": {
+                          "sp": "example"
+                        },
+                        "content": [
+                          {
+                            "tag": "div",
+                            "data": {
+                              "sp": "ex-jp"
+                            },
+                            "content": [
+                              "ここの店は味付けがいい［悪い］"
+                            ]
+                          },
+                          {
+                            "tag": "div",
+                            "data": {
+                              "sp": "ex-en"
+                            },
+                            "content": [
+                              {
+                                "tag": "span",
+                                "data": {
+                                  "sp": "emph"
+                                },
+                                "content": "The seasoning"
+                              },
+                              " they use in [at] this restaurant is excellent [poor]."
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "data": {
+                          "sp": "example"
+                        },
+                        "content": [
+                          {
+                            "tag": "div",
+                            "data": {
+                              "sp": "ex-jp"
+                            },
+                            "content": [
+                              "料理の味付けは母から教わりました"
+                            ]
+                          },
+                          {
+                            "tag": "div",
+                            "data": {
+                              "sp": "ex-en"
+                            },
+                            "content": [
+                              "I learned how to ",
+                              {
+                                "tag": "span",
+                                "data": {
+                                  "sp": "emph"
+                                },
+                                "content": "season"
+                              },
+                              " food from my mother."
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "data": {
+                          "sp": "example"
+                        },
+                        "content": [
+                          {
+                            "tag": "div",
+                            "data": {
+                              "sp": "ex-jp"
+                            },
+                            "content": [
+                              {
+                                "tag": "span",
+                                "data": {
+                                  "sp": "hl"
+                                },
+                                "content": "味付け買い"
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "div",
+                            "data": {
+                              "sp": "ex-en"
+                            },
+                            "content": [
+                              "〔証券で〕a price-influencing purchase to attract attention to a stock; starting the ball rolling"
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "li",
+                        "data": {
+                          "sp": "example"
+                        },
+                        "content": [
+                          {
+                            "tag": "div",
+                            "data": {
+                              "sp": "ex-jp"
+                            },
+                            "content": [
+                              {
+                                "tag": "span",
+                                "data": {
+                                  "sp": "hl"
+                                },
+                                "content": "味付け"
+                              },
+                              {
+                                "tag": "span",
+                                "data": {
+                                  "sp": "hl"
+                                },
+                                "content": {
+                                  "tag": "ruby",
+                                  "content": [
+                                    "海苔",
+                                    {
+                                      "tag": "rt",
+                                      "content": "のり"
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "div",
+                            "data": {
+                              "sp": "ex-en"
+                            },
+                            "content": [
+                              "seasoned laver"
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    ],
+    0,
+    ""
+  ]
+]
