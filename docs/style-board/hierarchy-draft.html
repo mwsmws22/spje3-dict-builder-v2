@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ja" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SPJE3 v2 — hierarchy draft (review)</title>
+<style>
+:root{--font-size-no-units:14;--font-size:14px;--line-height:1.55;--text-color:#242723;--background-color:#fff;--link-color:#1f8a4c;--page-bg:#f4f5f2;--page-muted:#6d756c;--page-hair:#e2e6df;--page-accent:#1f8a4c;--page-accent-soft:rgba(31,138,76,.14);}
+:root[data-theme="dark"]{--text-color:#e7ece6;--background-color:#1b1f1b;--link-color:#63c98d;--page-bg:#111411;--page-muted:#98a398;--page-hair:#2a302a;--page-accent:#63c98d;--page-accent-soft:rgba(99,201,141,.16);}
+*{box-sizing:border-box;}
+body{margin:0;font-family:"Noto Sans JP","Hiragino Sans","Yu Gothic",system-ui,sans-serif;font-size:14px;line-height:1.55;color:var(--text-color);background:var(--page-bg);}
+.page{max-width:720px;margin:0 auto;padding:28px 18px 80px;}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:16px;}
+h1{font-size:1.05rem;margin:0 0 4px;font-weight:700;letter-spacing:.01em;}
+.sub{color:var(--page-muted);font-size:.78rem;margin:0;max-width:54em;}
+.toggle{border:1px solid var(--page-hair);background:var(--background-color);color:var(--text-color);border-radius:.45em;padding:.35em .75em;font:inherit;font-size:.75rem;cursor:pointer;white-space:nowrap;}
+.legend{border:1px solid var(--page-hair);background:var(--background-color);border-radius:.55em;padding:.7em .85em;font-size:.76rem;display:grid;grid-template-columns:1fr 1fr;gap:.42em 1.2em;color:var(--text-color);}
+.legend .row{display:flex;align-items:center;gap:.5em;min-width:0;}
+.legend .k{flex:none;width:5.6em;color:var(--page-muted);font-size:.92em;}
+.sw-numeral{display:inline-block;font-size:.68rem;line-height:1.5;font-weight:700;color:var(--page-accent);background:var(--page-accent-soft);border-radius:.32em;padding:.02em .5em;letter-spacing:.06em;}
+.sw-index{display:inline-block;min-width:1.4em;height:1.4em;line-height:1.4em;text-align:center;font-size:.64rem;font-weight:700;border-radius:.32em;background:var(--page-accent);color:var(--background-color);padding:0 .16em;}
+.sw-hl{font-weight:700;color:var(--page-accent);}
+.sw-emph{font-style:italic;color:var(--page-accent);}
+.sw-rail{display:inline-block;width:0;height:1.15em;border-left:1px solid var(--page-accent);opacity:.55;}
+.sw-bullet{color:var(--page-accent);}
+.sample{margin:26px 0 0;}
+.headword{display:flex;align-items:baseline;gap:.45em;margin:0 0 5px 2px;}
+.headword .term{font-size:1.15rem;font-weight:700;margin:0;}
+.headword .kana{font-size:.78rem;color:var(--page-muted);font-weight:400;}
+.caption{color:var(--page-muted);font-size:.71rem;margin:.38em 0 0 2px;}
+.section-label{font-size:.74rem;color:var(--page-muted);letter-spacing:.04em;text-transform:uppercase;margin:0 0 6px 2px;font-weight:600;}
+
+
+[data-sc-sp="entry"]{--sp-fg:var(--text-color,#222);--sp-accent:color-mix(in srgb,#1f8a4c 78%,var(--sp-fg));--sp-accent-soft:color-mix(in srgb,#1f8a4c 22%,transparent);--sp-accent-hair:color-mix(in srgb,#1f8a4c 40%,transparent);--sp-muted:color-mix(in srgb,var(--sp-fg) 62%,transparent);--sp-hair:color-mix(in srgb,var(--sp-fg) 18%,transparent);--sp-hair-w:calc(1em / var(--font-size-no-units,14));}
+[data-sc-sp="entry"]{display:block;line-height:1.55;border:var(--sp-hair-w) solid var(--sp-hair);border-radius:.5em;background:color-mix(in srgb,var(--sp-fg) 2.5%,transparent);padding:.42em .62em .5em;}
+[data-sc-sp="blocks"]{display:block;}
+[data-sc-sp="blocks"]>[data-sc-sp="meaning"]+[data-sc-sp="meaning"]{margin-top:.45em;}
+[data-sc-sp="blocks"]>[data-sc-sp="meaning"]+[data-sc-sp="sense"]{margin-top:.45em;}
+[data-sc-sp="sense"]{display:block;}
+[data-sc-sp="blocks"]>[data-sc-sp="sense"]+[data-sc-sp="sense"]{margin-top:.55em;}
+[data-sc-sp="sense-head"]{display:flex;align-items:flex-start;gap:.42em;margin:0 0 .18em;padding-bottom:.18em;border-bottom:var(--sp-hair-w) solid var(--sp-hair);line-height:1.55;}
+[data-sc-sp="numeral"]{flex:none;margin-top:.08em;font-size:.72em;line-height:1.5;font-weight:700;color:var(--sp-accent);background:var(--sp-accent-soft);border-radius:.32em;padding:.02em .5em;letter-spacing:.06em;}
+[data-sc-sp="sense-head"]>[data-sc-sp="definition"]{flex:1 1 auto;min-width:0;}
+[data-sc-sp="sense-body"]{display:block;margin:.22em 0 0 .74em;padding-left:.62em;border-left:var(--sp-hair-w) solid var(--sp-accent-hair);}
+[data-sc-sp="meaning"]{display:block;}
+[data-sc-sp="sense-body"]>[data-sc-sp="meaning"]+[data-sc-sp="meaning"]{margin-top:.42em;}
+[data-sc-sp="meaning-head"]{display:flex;align-items:flex-start;gap:.42em;}
+[data-sc-sp="index"]{flex:none;display:inline-block;min-width:1.45em;height:1.45em;line-height:1.45em;margin-top:.1em;padding:0 .18em;border-radius:.32em;background:var(--sp-accent);color:var(--background-color,#fff);font-size:.68em;font-weight:700;text-align:center;}
+[data-sc-sp="meaning-head"]>[data-sc-sp="definition"]{flex:1 1 auto;min-width:0;}
+[data-sc-sp="definition"]{display:block;text-indent:0;}
+[data-sc-sp="meaning-body"]{display:block;margin-left:1.42em;}
+[data-sc-sp="examples"]{display:block;list-style:none;margin:.24em 0 0;padding-left:0;text-indent:0;}
+[data-sc-sp="example"]{position:relative;margin:.3em 0 0;padding-left:1.05em;text-indent:0;}
+[data-sc-sp="example"]::before{content:"▸";position:absolute;left:0;top:0;color:var(--sp-accent);line-height:1.55;}
+[data-sc-sp="ex-jp"]{display:block;color:var(--sp-fg);font-size:.95em;text-indent:0;}
+[data-sc-sp="ex-en"]{display:block;color:var(--sp-muted);font-size:.88em;line-height:1.45;text-indent:0;margin-top:.04em;}
+[data-sc-sp="terms"]{display:block;list-style:none;margin:.2em 0 .1em;padding-left:0;text-indent:0;}
+[data-sc-sp="term"]{display:block;margin:.2em 0;text-indent:0;}
+[data-sc-sp="term-jp"]{display:inline;text-indent:0;}
+[data-sc-sp="term-en"]{display:inline;color:var(--sp-muted);text-indent:0;}
+[data-sc-sp="hl"]{font-weight:700;color:var(--sp-accent);}
+[data-sc-sp="emph"]{font-style:italic;color:var(--sp-accent);}
+[data-sc-sp="entry"] a{color:var(--link-color,var(--sp-accent));text-decoration:none;border-bottom:var(--sp-hair-w) dotted currentColor;}
+[data-sc-sp="entry"] rt{font-size:.6em;color:var(--sp-muted);letter-spacing:0;}
+</style>
+</head>
+<body>
+<main class="page">
+<div class="top">
+<div>
+<h1>SPJE3 v2 — hierarchy-first draft</h1>
+<p class="sub">Same green / compact material language as jawikt, reorganized rigidly around SPJE3's tree: <b>I / II</b> header strips → <b>1–5</b> meaning badges → nested examples (JP then EN). One article card; nesting shown by indentation + a vertical rail. DRAFT ONLY — production renderer/styles untouched.</p>
+</div>
+<button class="toggle" id="themeBtn" type="button">Dark</button>
+</div>
+<div class="legend">
+<div class="row"><span class="k">I / II</span><span class="sw-numeral">I</span><span class="sw-numeral">II</span><span>sense header (原義 / 比喩)</span></div>
+<div class="row"><span class="k">1 2 3</span><span class="sw-index">1</span><span class="sw-index">2</span><span>numbered meaning</span></div>
+<div class="row"><span class="k">▸</span><span class="sw-bullet">▸</span><span>example: JP line, then muted EN</span></div>
+<div class="row"><span class="k">rail</span><span class="sw-rail"></span><span>nesting guide under I / II</span></div>
+<div class="row"><span class="k">bold JP</span><span class="sw-hl">食べる</span><span>訳語 highlight</span></div>
+<div class="row"><span class="k">italic EN</span><span class="sw-emph">eat</span><span>emphasis / usage note</span></div>
+</div></div>
+<p class="caption" style="margin-top:10px">Samples use real parser output from PJE.html; headword row mimics Yomitan's own title above structured content.</p>
+<section class="sample">
+<div class="headword"><h2 class="term">合いの子</h2><span class="kana">あいのこ</span></div>
+<div data-sc-sp="entry"><div data-sc-sp="blocks"><div data-sc-sp="sense"><div data-sc-sp="sense-head"><span data-sc-sp="numeral">I</span></div><div data-sc-sp="sense-body"><div data-sc-sp="meaning"><div data-sc-sp="meaning-head"><span data-sc-sp="index">1</span><div data-sc-sp="definition">⇒<a href="?query=%E6%B7%B7%E8%A1%80%E5%85%90&wildcards=off">こんけつじ(混血児)</a></div></div></div><div data-sc-sp="meaning"><div data-sc-sp="meaning-head"><span data-sc-sp="index">2</span><div data-sc-sp="definition">〔動物・植物の〕a cross; a hybrid⇒<a href="?query=%E9%9B%91%E7%A8%AE&wildcards=off">ざっしゅ(雑種)</a></div></div></div></div></div><div data-sc-sp="sense"><div data-sc-sp="sense-head"><span data-sc-sp="numeral">II</span><div data-sc-sp="definition">〔どっちともつかないもの〕a cross</div></div><div data-sc-sp="sense-body"><ol data-sc-sp="examples"><li data-sc-sp="example"><div data-sc-sp="ex-jp">これは小説とエッセイの合いの子のような作品だ</div><div data-sc-sp="ex-en">This work is something in between a novel and an essay.</div></li></ol></div></div></div></div>
+<p class="caption">I / II sense headers → meanings 1–2 → example under II</p>
+</section>
+<section class="sample">
+<div class="headword"><h2 class="term">青い</h2><span class="kana">あおい</span></div>
+<div data-sc-sp="entry"><div data-sc-sp="blocks"><div data-sc-sp="sense"><div data-sc-sp="sense-head"><span data-sc-sp="numeral">I</span></div><div data-sc-sp="sense-body"><div data-sc-sp="meaning"><div data-sc-sp="meaning-head"><span data-sc-sp="index">1</span><div data-sc-sp="definition">〔青い色の〕blue; azure</div></div><div data-sc-sp="meaning-body"><ol data-sc-sp="examples"><li data-sc-sp="example"><div data-sc-sp="ex-jp">青い目の女の子</div><div data-sc-sp="ex-en">a <span data-sc-sp="emph">blue</span>-eyed girl</div></li><li data-sc-sp="example"><div data-sc-sp="ex-jp">布を青く染めた</div><div data-sc-sp="ex-en">I dyed the cloth <span data-sc-sp="emph">blue</span>.</div></li></ol></div></div><div data-sc-sp="meaning"><div data-sc-sp="meaning-head"><span data-sc-sp="index">2</span><div data-sc-sp="definition">〔顔色が悪い〕pale</div></div><div data-sc-sp="meaning-body"><ol data-sc-sp="examples"><li data-sc-sp="example"><div data-sc-sp="ex-jp">顔が青いよ</div><div data-sc-sp="ex-en">You look <span data-sc-sp="emph">pale</span>.</div></li><li data-sc-sp="example"><div data-sc-sp="ex-jp">彼はその知らせに青くなった</div><div data-sc-sp="ex-en">He 「went <span data-sc-sp="emph">pale</span> [turned <span data-sc-sp="emph">white</span>] at the news.</div></li></ol></div></div><div data-sc-sp="meaning"><div data-sc-sp="meaning-head"><span data-sc-sp="index">3</span><div data-sc-sp="definition">〔緑色の〕green</div></div><div data-sc-sp="meaning-body"><ol data-sc-sp="examples"><li data-sc-sp="example"><div data-sc-sp="ex-jp">青い野菜をもっととらなくては</div><div data-sc-sp="ex-en">You must eat more <span data-sc-sp="emph">green</span> vegetables.</div></li></ol></div></div><div data-sc-sp="meaning"><div data-sc-sp="meaning-head"><span data-sc-sp="index">4</span><div data-sc-sp="definition">〔果物などが熟していない〕unripe; green</div></div></div></div></div><div data-sc-sp="sense"><div data-sc-sp="sense-head"><span data-sc-sp="numeral">II</span><div data-sc-sp="definition">〔未熟な〕inexperienced; immature; ((口)) green</div></div><div data-sc-sp="sense-body"><ol data-sc-sp="examples"><li data-sc-sp="example"><div data-sc-sp="ex-jp">君のすることはまだ青い</div><div data-sc-sp="ex-en">What you do shows how <span data-sc-sp="emph">green</span> you still are. ／ Your <span data-sc-sp="emph">inexperience</span> shows in what you do.</div></li></ol></div></div></div></div>
+<p class="caption">I → meanings 1–4 with examples, II → definition + example</p>
+</section>
+<section class="sample">
+<div class="headword"><h2 class="term">食べる</h2><span class="kana">たべる</span></div>
+<div data-sc-sp="entry"><div data-sc-sp="blocks"><div data-sc-sp="sense"><div data-sc-sp="sense-head"><span data-sc-sp="numeral">I</span><div data-sc-sp="definition">〔食う〕eat; have</div></div><div data-sc-sp="sense-body"><ol data-sc-sp="examples"><li data-sc-sp="example"><div data-sc-sp="ex-jp">米を常食として食べる</div><div data-sc-sp="ex-en"><span data-sc-sp="emph">eat</span> rice as a staple food</div></li><li data-sc-sp="example"><div data-sc-sp="ex-jp">一口食べる</div><div data-sc-sp="ex-en"><span data-sc-sp="emph">have</span> a bite</div></li><li data-sc-sp="example"><div data-sc-sp="ex-jp">外［家］で食べる</div><div data-sc-sp="ex-en"><span data-sc-sp="emph">eat</span> out [in]</div></li><li data-sc-sp="example"><div data-sc-sp="ex-jp">このきのこは食べられる</div><div data-sc-sp="ex-en">This mushroom 「can <span data-sc-sp="emph">be eaten</span> [is edible].</div></li><li data-sc-sp="example"><div data-sc-sp="ex-jp">子供にご飯を食べさせる</div><div data-sc-sp="ex-en"><span data-sc-sp="emph">feed</span> children</div></li><li data-sc-sp="example"><div data-sc-sp="ex-jp">急いで食べる</div><div data-sc-sp="ex-en">「<span data-sc-sp="emph">gobble</span> (<span data-sc-sp="emph">up</span>) [<span data-sc-sp="emph">bolt</span> (<span data-sc-sp="emph">down</span>)] food</div></li><li data-sc-sp="example"><div data-sc-sp="ex-jp">すっかり食べる</div><div data-sc-sp="ex-en">「<span data-sc-sp="emph">eat up</span> [((口))<span data-sc-sp="emph">polish off</span>] food</div></li><li data-sc-sp="example"><div data-sc-sp="ex-jp">朝ごはんを食べましたか</div><div data-sc-sp="ex-en"><span data-sc-sp="emph">Have</span> you <span data-sc-sp="emph">had</span> your breakfast?</div></li><li data-sc-sp="example"><div data-sc-sp="ex-jp">えさを食べる</div><div data-sc-sp="ex-en">feed</div></li><li data-sc-sp="example"><div data-sc-sp="ex-jp">牛が牧場で草を食べている</div><div data-sc-sp="ex-en">The cattle <span data-sc-sp="emph">are grazing</span> [<span data-sc-sp="emph">feeding</span>] in the pasture.</div></li><li data-sc-sp="example"><div data-sc-sp="ex-jp">ライオンは肉を食べる〔常食にしている〕</div><div data-sc-sp="ex-en">Lions <span data-sc-sp="emph">eat</span> meat.</div></li><li data-sc-sp="example"><div data-sc-sp="ex-jp">彼の料理は食べられる</div><div data-sc-sp="ex-en">〔そうまずくない〕His cooking is edible [not so bad]. ／ 〔結構おいしい〕His cooking is pretty good.</div></li></ol></div></div><div data-sc-sp="sense"><div data-sc-sp="sense-head"><span data-sc-sp="numeral">II</span><div data-sc-sp="definition">〔暮らしていく〕</div></div><div data-sc-sp="sense-body"><ol data-sc-sp="examples"><li data-sc-sp="example"><div data-sc-sp="ex-jp">こんなに薄給では食べていけない</div><div data-sc-sp="ex-en">One can hardly <span data-sc-sp="emph">live</span> on such a wretched salary.</div></li><li data-sc-sp="example"><div data-sc-sp="ex-jp">彼は彼女に食べさせてもらっている</div><div data-sc-sp="ex-en">He'<span data-sc-sp="emph">s living off</span> her. ／ She'<span data-sc-sp="emph">s supporting</span> him.</div></li></ol></div></div></div></div>
+<p class="caption">I / II header strips → definition + examples directly under sense</p>
+</section>
+<section class="sample">
+<div class="headword"><h2 class="term">凝り固まる</h2><span class="kana">こりかたまる</span></div>
+<div data-sc-sp="entry"><div data-sc-sp="blocks"><div data-sc-sp="meaning"><div data-sc-sp="meaning-head"><div data-sc-sp="definition">⇒<a href="?query=%E5%87%9D%E3%82%8B&wildcards=off">こる(凝る)</a></div></div></div><div data-sc-sp="sense"><div data-sc-sp="sense-head"><span data-sc-sp="numeral">I</span><div data-sc-sp="definition">〔凝固する〕congeal</div></div></div><div data-sc-sp="sense"><div data-sc-sp="sense-head"><span data-sc-sp="numeral">II</span><div data-sc-sp="definition">〔夢中になる〕</div></div><div data-sc-sp="sense-body"><ol data-sc-sp="examples"><li data-sc-sp="example"><div data-sc-sp="ex-jp">その運動に凝り固まっている</div><div data-sc-sp="ex-en">She <span data-sc-sp="emph">is deeply involved</span> in the movement.</div></li></ol></div></div></div></div>
+<p class="caption">plain preamble (promoted) → I / II header strips → example</p>
+</section>
+<section class="sample">
+<div class="headword"><h2 class="term">ああ</h2></div>
+<div data-sc-sp="entry"><div data-sc-sp="blocks"><div data-sc-sp="meaning"><div data-sc-sp="meaning-head"><span data-sc-sp="index">1</span><div data-sc-sp="definition">〔感動したり，嘆いたりして〕ah!; oh! (▼擬音語．ahはしばらく前から感じていた気持ちを表し，ohよりも感慨深い)</div></div><div data-sc-sp="meaning-body"><ol data-sc-sp="examples"><li data-sc-sp="example"><div data-sc-sp="ex-jp">ああ，うれしい</div><div data-sc-sp="ex-en"><span data-sc-sp="emph">Oh</span>, I'm so glad!</div></li><li data-sc-sp="example"><div data-sc-sp="ex-jp">ああ，うらやましい</div><div data-sc-sp="ex-en">(<span data-sc-sp="emph">Oh</span>, ) <span data-sc-sp="emph">How</span> I envy you!</div></li><li data-sc-sp="example"><div data-sc-sp="ex-jp">ああ，めんどうだ</div><div data-sc-sp="ex-en"><span data-sc-sp="emph">Oh</span>, what a bother!</div></li><li data-sc-sp="example"><div data-sc-sp="ex-jp">ああ，君だったのか</div><div data-sc-sp="ex-en"><span data-sc-sp="emph">Oh</span>, it's you.</div></li><li data-sc-sp="example"><div data-sc-sp="ex-jp">ああ年をとったなあ</div><div data-sc-sp="ex-en"><span data-sc-sp="emph">Ah</span>, I'm getting old.</div></li><li data-sc-sp="example"><div data-sc-sp="ex-jp">ああ，今夜は本当にきれいだよ</div><div data-sc-sp="ex-en"><span data-sc-sp="emph">Ah</span>, how lovely you look tonight!</div></li><li data-sc-sp="example"><div data-sc-sp="ex-jp">ああ，それでわかった〔得意気に〕</div><div data-sc-sp="ex-en"><span data-sc-sp="emph">Aha</span>! Now I get it!</div></li></ol></div></div><div data-sc-sp="meaning"><div data-sc-sp="meaning-head"><span data-sc-sp="index">2</span><div data-sc-sp="definition">〔呼び掛け〕</div></div><div data-sc-sp="meaning-body"><ol data-sc-sp="examples"><li data-sc-sp="example"><div data-sc-sp="ex-jp">ああ，田中さん</div><div data-sc-sp="ex-en"><span data-sc-sp="emph">Oh hello</span>, Mr. Tanaka!</div></li><li data-sc-sp="example"><div data-sc-sp="ex-jp">ああ，次郎くん</div><div data-sc-sp="ex-en"><span data-sc-sp="emph">Oh</span>, <span data-sc-sp="emph">hi there</span>, Jiro!</div></li><li data-sc-sp="example"><div data-sc-sp="ex-jp">ああ，その窓は開けちゃだめだよ</div><div data-sc-sp="ex-en"><span data-sc-sp="emph">Hey</span>, you mustn't open that window.</div></li></ol></div></div><div data-sc-sp="meaning"><div data-sc-sp="meaning-head"><span data-sc-sp="index">3</span><div data-sc-sp="definition">〔返事〕</div></div><div data-sc-sp="meaning-body"><ol data-sc-sp="examples"><li data-sc-sp="example"><div data-sc-sp="ex-jp">「もう帰ろうか」「ああ」</div><div data-sc-sp="ex-en">“Shall we go home now?” “<span data-sc-sp="emph">Yeah</span> [<span data-sc-sp="emph">OK</span>].”</div></li><li data-sc-sp="example"><div data-sc-sp="ex-jp">「気分が悪いのかい」「ああ」</div><div data-sc-sp="ex-en">“Are you feeling sick?” “<span data-sc-sp="emph">Uh huh</span>.”</div></li></ol></div></div></div></div>
+<p class="caption">top-level numbered meanings (no I/II) → examples</p>
+</section>
+<section class="sample">
+<div class="headword"><h2 class="term">騒ぎ</h2><span class="kana">さわぎ</span></div>
+<div data-sc-sp="entry"><div data-sc-sp="blocks"><div data-sc-sp="meaning"><div data-sc-sp="meaning-head"><span data-sc-sp="index">1</span><div data-sc-sp="definition">〔<ruby>喧騒<rt>けんそう</rt></ruby>〕noise; an uproar</div></div><div data-sc-sp="meaning-body"><ol data-sc-sp="examples"><li data-sc-sp="example"><div data-sc-sp="ex-jp">どんちゃん騒ぎをする</div><div data-sc-sp="ex-en">drink and make merry</div></li><li data-sc-sp="example"><div data-sc-sp="ex-jp">空騒ぎ (をする)</div><div data-sc-sp="ex-en">(raise) <span data-sc-sp="emph">a</span> great <span data-sc-sp="emph">fuss</span> about nothing</div></li></ol></div></div><div data-sc-sp="meaning"><div data-sc-sp="meaning-head"><span data-sc-sp="index">2</span><div data-sc-sp="definition">〔ごたごた〕</div></div><div data-sc-sp="meaning-body"><ol data-sc-sp="examples"><li data-sc-sp="example"><div data-sc-sp="ex-jp">引っ越し騒ぎ</div><div data-sc-sp="ex-en">the <span data-sc-sp="emph">tumult</span> of moving</div></li><li data-sc-sp="example"><div data-sc-sp="ex-jp">離婚騒ぎ</div><div data-sc-sp="ex-en">the <span data-sc-sp="emph">fuss</span> surrounding a divorce</div></li><li data-sc-sp="example"><div data-sc-sp="ex-jp">新聞のスクープがこの騒ぎの発端となった</div><div data-sc-sp="ex-en">The newspaper scoop touched off this <span data-sc-sp="emph">commotion</span>.</div></li></ol></div></div><div data-sc-sp="meaning"><div data-sc-sp="meaning-head"><span data-sc-sp="index">3</span><div data-sc-sp="definition">〔騒動〕a tumult; an uproar</div></div><div data-sc-sp="meaning-body"><ol data-sc-sp="examples"><li data-sc-sp="example"><div data-sc-sp="ex-jp">大騒ぎをする</div><div data-sc-sp="ex-en">make <span data-sc-sp="emph">a fuss</span> ((over))</div></li><li data-sc-sp="example"><div data-sc-sp="ex-jp">そのニュースで家中大騒ぎになった</div><div data-sc-sp="ex-en">The news caused great <span data-sc-sp="emph">excitement</span> in the family.</div></li><li data-sc-sp="example"><div data-sc-sp="ex-jp">町中上を下への大騒ぎだった</div><div data-sc-sp="ex-en">The whole town was in great <span data-sc-sp="emph">confusion</span>.</div></li><li data-sc-sp="example"><div data-sc-sp="ex-jp">集会は大騒ぎであった</div><div data-sc-sp="ex-en">The assembly was in <span data-sc-sp="emph">an uproar</span>.</div></li><li data-sc-sp="example"><div data-sc-sp="ex-jp">この騒ぎで演奏会は途中で中止された</div><div data-sc-sp="ex-en">The concert was canceled in the middle because of the <span data-sc-sp="emph">disturbance</span>.</div></li><li data-sc-sp="example"><div data-sc-sp="ex-jp">警官が来て聴衆の騒ぎはようやくおさまった</div><div data-sc-sp="ex-en">With the arrival of the police, order was restored in the audience.</div></li><li data-sc-sp="example"><div data-sc-sp="ex-jp">騒ぎに巻き込まれて1人の少女が死亡した</div><div data-sc-sp="ex-en">A girl was killed in the midst of <span data-sc-sp="emph">the tumult</span>.</div></li><li data-sc-sp="example"><div data-sc-sp="ex-jp">裏通りで発砲騒ぎがあった</div><div data-sc-sp="ex-en">There was <span data-sc-sp="emph">a</span> big <span data-sc-sp="emph">uproar</span> about a shooting incident in the alley.</div></li></ol></div></div><div data-sc-sp="meaning"><div data-sc-sp="meaning-head"><span data-sc-sp="index">4</span><div data-sc-sp="definition">〔騒乱〕a disturbance; 〔動乱〕a commotion</div></div><div data-sc-sp="meaning-body"><ol data-sc-sp="examples"><li data-sc-sp="example"><div data-sc-sp="ex-jp">騒ぎを起こす</div><div data-sc-sp="ex-en">cause <span data-sc-sp="emph">a disturbance</span> [<span data-sc-sp="emph">commotion</span>]</div></li><li data-sc-sp="example"><div data-sc-sp="ex-jp">騒ぎを鎮める</div><div data-sc-sp="ex-en">suppress [put down] <span data-sc-sp="emph">a disturbance</span></div></li><li data-sc-sp="example"><div data-sc-sp="ex-jp"><span data-sc-sp="hl">…どころの騒ぎではない</span></div></li><li data-sc-sp="example"><div data-sc-sp="ex-jp">ところが彼らにとっては笑うどころの騒ぎではなかった</div><div data-sc-sp="ex-en">But it was no laughing matter for them.</div></li><li data-sc-sp="example"><div data-sc-sp="ex-jp">その事故のため宴会どころの騒ぎではなくなった</div><div data-sc-sp="ex-en">The accident wiped all thought of the party from our minds.</div></li></ol></div></div></div></div>
+<p class="caption">top-level meanings 1–4, ruby in definition, bold JP example</p>
+</section>
+<section class="sample">
+<div class="headword"><h2 class="term">合方</h2><span class="kana">あいかた</span></div>
+<div data-sc-sp="entry"><div data-sc-sp="blocks"><div data-sc-sp="meaning"><div data-sc-sp="meaning-head"><div data-sc-sp="definition">〔歌舞伎の〕a samisen accompaniment (to a Kabuki recitative); 〔謡曲の<ruby>囃子方<rt>はやしかた</rt></ruby>〕an accompaniment (to a Noh chant)</div></div></div></div></div>
+<p class="caption">plain unnumbered definition (minimal entry)</p>
+</section>
+</main>
+<script>
+const btn = document.getElementById('themeBtn');
+btn.addEventListener('click', () => {
+  const root = document.documentElement;
+  const dark = root.dataset.theme === 'dark';
+  root.dataset.theme = dark ? 'light' : 'dark';
+  btn.textContent = dark ? 'Dark' : 'Light';
+});
+</script>
+</body>
+</html>
