@@ -1,28 +1,26 @@
 # STYLE — visual spec ("松葉 / matsuba" green theme)
 
-Goal: the same compact, readable, modern jawikt look, **different identity**:
-jawikt's vermilion (朱 `#e0531f`) becomes SPJE3's green (`#1f8a4c`). shpped
-`styles.css` + semantic roles instead of inline styles.
+Goal: the compact, readable, modern jawikt material language — vermilion (朱
+`#e0531f`) becomes SPJE3 green (`#1f8a4c`) — **reorganized rigidly around
+SPJE3's tree** instead of jawikt's per-POS sections. Shipped `styles.css` +
+semantic roles, no inline styles.
 
 ## 0. Hard rules (lint-enforced by `npm run lint:css` + tests)
 
 1. **No `style` objects in structured content.** All styling comes from
    `src/render/styles.css` targeting `data-sc-sp-*` attributes.
-2. Every SC element that needs styling carries `data: { sp: <Role> }`. Yomitan
-   renders that as `data-sc-sp="<role>"`. The prefix is `sp`; no kind modifiers
-   in v1 (`KIND_VALUES = []`).
+2. Every SC element that needs styling carries `data: { sp: <Role> }` → Yomitan
+   renders `data-sc-sp="<role>"`. Prefix `sp`; no kind modifiers in v1
+   (`KIND_VALUES = []`).
 3. `Role` is a closed TS union in `src/render/roles.ts`. **Bijection:** every
    role has ≥1 selector in `styles.css`; every selector targets an existing
-   role (checked by the shared `lintCss` from `yomitan-dict-common`). No class
-   selectors, no element-only selectors except under a role
-   (`[data-sc-sp="entry"] a`, `[data-sc-sp="entry"] rt`).
+   role (shared `lintCss` from `yomitan-dict-common`). No class selectors, no
+   element-only selectors except under a role (`[data-sc-sp="entry"] a`, `rt`).
    **Yomitan forbids `data` on `a`** — links are styled as `entry a`.
 4. CSS is plain style rules only: no `@media`, `@import`, `@font-face`,
    `@supports`, no nesting, no `!important`, no IDs. ≤ 6 KB.
 5. Colours only via Yomitan variables + `color-mix(in srgb, …)` so light/dark
-   both work: base text `var(--text-color, #222)`, background
-   `var(--background-color, #fff)`. Never hard-code a background for text
-   containers.
+   both work. Never hard-code a background for text containers.
 6. Sizes in `em`; hairlines with `calc(1em / var(--font-size-no-units, 14))`.
 7. Must remain legible with CSS disabled: semantic `ol/li`, `ruby`, punctuation.
 8. Text never contains source markup (leak lint).
@@ -41,56 +39,74 @@ jawikt's vermilion (朱 `#e0531f`) becomes SPJE3's green (`#1f8a4c`). shpped
 }
 ```
 
-`src/render/styles.css` begins with the exact minified block produced by the
-common helper (pinned test `tests/render.test.ts`).
+`src/render/styles.css` begins with the exact minified block from the common
+helper (pinned by `tests/render.test.ts`).
 
-## 2. Structure (what `src/render/sc.ts` emits per Entry)
+## 2. Hierarchy structure (what `src/render/sc.ts` emits per Entry)
+
+One article card per entry (`entry`); the whole rigid SPJE3 tree lives inside
+`blocks`. Outer grouping is carried by **I / II header strips with a hairline**;
+nested content stays **flush-left** (no vertical rail, no extra indent).
 
 ```
-div[sp=entry]
-└─ div[sp=sections]
-   └─ div[sp=section]                    compact card (one per top-level Sense/Meaning)
-      ├─ div[sp=section-head]            (optional)
-      │  ├─ span[sp=numeral]             I / II chip (Sense)
-      │  └─ span[sp=index]               1–5 badge (indexed top-level Meaning)
-      ├─ div[sp=definition]              inline Text runs
-      └─ ol[sp=meanings] → li[sp=meaning]          nested numbered/plain Meanings
-      │                  └─ span[sp=index] + div[sp=definition] + examples/terms
-      ├─ ul[sp=terms] → li[sp=term] → span[sp=term-jp] + span[sp=term-en]
-      └─ ul[sp=examples] → li[sp=example]
-         ├─ div[sp=ex-jp]                Japanese example (Text runs)
-         └─ div[sp=ex-en]                English translation (optional)
+div[sp=entry]                              compact article card (hairline, .5em radius, 2.5% tint)
+└─ div[sp=blocks]                          top-level sections in document order
+   ├─ div[sp=sense]                        Sense I / II block
+   │  ├─ div[sp=sense-head]                header strip: hairline bottom rule
+   │  │  ├─ span[sp=numeral]               I / II soft green chip
+   │  │  └─ div[sp=definition]             optional inline sense definition
+   │  └─ div[sp=sense-body]                optional nested contents (flush-left)
+   │     ├─ div[sp=meaning]                numbered / plain meaning
+   │     │  ├─ div[sp=meaning-head]
+   │     │  │  ├─ span[sp=index]           1–5 solid green badge
+   │     │  │  └─ div[sp=definition]       definition
+   │     │  └─ div[sp=meaning-body]        (indexed meanings only; margin-left 1.42em)
+   │     └─ ol[sp=examples] → li[sp=example] → div[sp=ex-jp] + div[sp=ex-en]
+   └─ div[sp=meaning]                      top-level unnumbered / numbered Meaning
+      └─ ...                                same meaning structure (no sense-body)
 ```
 
-Inline `Text` runs: `bold` → `span[sp=hl]`, `italic` → `span[sp=emph]`,
-furigana → native `ruby` + `rt`, `link` → plain `a` (href
-`?query=<term>&wildcards=off`, no `data`). Ruby uses no role; `entry rt` styles it.
+- **Sense head**: `numeral` chip + optional inline `definition` + hairline
+  bottom border. Sense I/II with no body is just the strip.
+- **Meaning**: optional `index` badge (`1–5`) + `definition`; contents are
+  rendered inside `meaning-body` when indexed (examples align under the
+  definition text), or directly for unnumbered plain meanings.
+- **Examples**: contiguous examples are grouped in `ol[sp=examples]`; each
+  `li[sp=example]` has `ex-jp` (JP line) then optional `ex-en` (muted EN line).
+- **Terms** (gold `Term`, future): `ul[sp=terms]` → `li[sp=term]` with
+  `term-jp`, optional `term-en`, nested contents.
+- **Inline Text**: bold → `span[sp=hl]`, italic → `span[sp=emph]`, ruby → native
+  `ruby` + `rt`, link → plain `a` (href `?query=<term>&wildcards=off`, no
+  `data`).
 
 ## 3. Look (per role)
 
 | Role | Look |
 |---|---|
-| `entry` | `line-height: 1.55`; tokens root |
-| `sections` | block wrapper, `margin-top: .45em` |
-| `section` | compact card: hairline border, `.45em` radius, 3% fg tint background, `.38em .55em` padding; siblings `margin-top: .45em` |
-| `section-head` | flex tag strip, hairline bottom rule, `margin: 0 0 .18em` |
-| `numeral` | green bold chip (`.72em`, accent color on accent-soft, `.3em` radius) |
-| `index` | green number badge (`.72em`, accent background, background-color text, centered `1.3em` box) |
-| `definition` | block, `text-indent: 0` |
-| `meanings` | `list-style: none`, no padding, `margin-top: .25em` |
-| `meaning` | `.35em 0` margin; last child drops bottom margin |
-| `terms` | `list-style: none`, no padding, `.2em 0 .1em` |
-| `term` | `.2em 0` margin |
-| `term-jp` | inline, normal fg |
-| `term-en` | inline, muted fg |
-| `examples` | `list-style: none`, no padding, `.25em 0 .1em` |
-| `example` | muted, `.92em`, 1.1em hanging rail with green `▸` (`::before`) |
-| `ex-jp` | block, normal fg |
-| `ex-en` | block, `.95em`, muted |
-| `hl` | `font-weight: 700; color: var(--sp-accent)` |
-| `emph` | `font-style: italic; color: var(--sp-accent)` |
+| `entry` | tokens root; `line-height: 1.55`; hairline border, `.5em` radius, 2.5% fg tint bg, `.42em .62em .5em` padding |
+| `blocks` | block wrapper for top-level sections; sibling meanings `margin-top: .45em`; plain→sense gap `.45em` |
+| `sense` | block; sibling senses `margin-top: .55em` |
+| `sense-head` | flex header strip: `gap .42em`, hairline bottom border, `.18em` bottom padding/margin; **no rail** |
+| `numeral` | flex-none soft-green chip: `.72em`, bold accent on accent-soft, `.32em` radius, `.02em .5em` padding, `.06em` tracking |
+| `sense-body` | block, `margin-top: .2em`, **no left border, no extra indent** |
+| `meaning` | block; nested (in sense-body) siblings `margin-top: .42em` |
+| `meaning-head` | flex row: `gap .42em`, badge + definition; top-aligned |
+| `index` | flex-none solid green badge: min-width/height `1.45em`, `.68em` bold, background-color text, `.32em` radius, centered |
+| `definition` | block, `text-indent: 0`; in head rows `flex: 1 1 auto; min-width: 0` |
+| `meaning-body` | block, `margin-left: 1.42em` (aligns examples under definition text) |
+| `examples` | block list, `list-style: none`, no padding, `.24em` top margin |
+| `example` | relative, `.3em` top margin, `1.05em` left padding; green `▸` `::before` at left |
+| `ex-jp` | block, normal fg, `.95em` |
+| `ex-en` | block, muted fg, `.88em`, `line-height: 1.45`, `.04em` top margin |
+| `terms` / `term` / `term-jp` / `term-en` | same compact list/term styling as v1 (`term-en` muted) |
+| `hl` | `font-weight: 700; color: var(--sp-accent)` (JP 訳語 highlight) |
+| `emph` | `font-style: italic; color: var(--sp-accent)` (EN emphasis / usage notes) |
 | `entry a` | accent link color, no underline, dotted currentColor bottom border |
-| `entry rt` | `.6em` |
+| `entry rt` | `.6em`, muted, no letter-spacing |
+
+Removed from v1: the vertical `border-left` rail on `sense-body` and its
+`margin-left`/`padding-left` indentation (D-012). I/II header strips already
+group their contents; nested content is flush-left.
 
 ## 4. Reference renders (text form)
 
@@ -99,21 +115,27 @@ furigana → native `ruby` + `rt`, `link` → plain `a` (href
   〔歌舞伎の〕a samisen accompaniment (to a Kabuki recitative); 〔謡曲の囃子方(はやしかた)〕an accompaniment (to a Noh chant)
 
 合いの子
-  [I]
-    ① 混血児
-    ② 〔動物・植物の〕a cross; a hybrid雑種
-  [II] 〔どっちともつかないもの〕a cross
-    ▸ これは小説とエッセイの合いの子のような作品だ
-      This work is something in between a novel and an essay.
+  [I]  ────────────────────────────
+  [1] ⇒こんけつじ(混血児)
+  [2] 〔動物・植物の〕a cross; a hybrid⇒ざっしゅ(雑種)
+  [II] 〔どっちともつかないもの〕a cross ───────
+  ▸ これは小説とエッセイの合いの子のような作品だ
+    This work is something in between a novel and an essay.
 
-騒ぎ
-  ① 〔喧騒(けんそう)〕noise; an uproar
-    ▸ どんちゃん騒ぎをする / drink and make merry
+食べる
+  [I] 〔食う〕eat; have ─────────────
+  ▸ 米を常食として食べる
+    eat rice as a staple food
+  ...
+  [II] 〔暮らしていく〕─────────────
+  ▸ こんなに薄給では食べていけない
+    One can hardly live on such a wretched salary.
 ```
 
-([I]/[II] = green numeral chips; ①② = green badges; ▸ = green rail;
-bold = `hl` green; italic = `emph` green; links = dotted accent underline.)
+([I]/[II] = soft green chips inside hairline header strips; [1]/[2] = solid
+green badges; ▸ = green example rail; bold JP = `hl` green; italic EN = `emph`
+green; links = dotted accent underline.)
 
-Static reference page: `docs/style-board/green.html` (light + dark panels,
-uses the shipped `styles.css` and corpus renders). Human visual sign-off is
-pending.
+Static reference: `docs/style-board/green.html` (regenerated by `npm run visual`)
+and the design drafts `docs/style-board/hierarchy-draft.html` /
+`hierarchy-draft-variants.html`.

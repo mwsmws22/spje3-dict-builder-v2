@@ -1,5 +1,9 @@
 /**
  * SPJE3 domain tree (`dictTypes`) → Yomitan structured content.
+ *
+ * Hierarchy-first layout (STYLE.md §2): one article card holds the whole entry;
+ * I/II senses are header strips with a hairline; 1–5 meanings are nested
+ * badges; examples hang under their meaning/sense as JP then EN lines.
  * Styling is entirely in `src/render/styles.css` via `data-sc-sp` roles; this
  * module never emits inline `style` (Constitution Art. 9, STYLE.md §0).
  */
@@ -68,7 +72,7 @@ function renderTexts(texts: readonly Text[]): StructuredContentNode[] {
 }
 
 function renderDefinition(definition: readonly Text[] | undefined): StructuredContentNode | null {
-  if (definition === undefined) return null;
+  if (definition === undefined || definition.length === 0) return null;
   return div('definition', renderTexts(definition));
 }
 
@@ -76,6 +80,27 @@ function renderExample(example: Example): StructuredContentNode {
   const parts: StructuredContentNode[] = [div('ex-jp', renderTexts([example.jp]))];
   if (example.en.length > 0) parts.push(div('ex-en', renderTexts(example.en)));
   return li('example', parts);
+}
+
+function renderExamples(examples: readonly Example[]): StructuredContentNode {
+  return ol(
+    'examples',
+    examples.map(renderExample),
+  );
+}
+
+function renderTerms(terms: readonly Term[]): StructuredContentNode {
+  return ul(
+    'terms',
+    terms.map((term) => {
+      const parts: StructuredContentNode[] = [span('term-jp', renderTexts([term.jp]))];
+      if (term.en !== undefined && term.en.length > 0) {
+        parts.push(span('term-en', renderTexts(term.en)));
+      }
+      if (term.contents !== null) parts.push(...renderMixedContents(term.contents));
+      return li('term', parts);
+    }),
+  );
 }
 
 function isMeaningNode(node: Meaning | Example | Term): node is Meaning {
@@ -90,76 +115,78 @@ function isTermNode(node: Meaning | Example | Term): node is Term {
   return 'jp' in node && 'contents' in node;
 }
 
-function renderMeaningBody(meaning: Meaning): StructuredContentNode[] {
+/** Render one numbered/plain meaning row. Indexed meanings indent their body. */
+function renderMeaning(meaning: Meaning): StructuredContentNode {
   const parts: StructuredContentNode[] = [];
-  if (meaning.index !== undefined) parts.push(span('index', String(meaning.index)));
+  const head: StructuredContentNode[] = [];
+  if (meaning.index !== undefined) head.push(span('index', String(meaning.index)));
   const definition = renderDefinition(meaning.definition);
-  if (definition !== null) parts.push(definition);
-  parts.push(...renderMixedContents(meaning.contents));
-  return parts;
-}
+  if (definition !== null) head.push(definition);
+  if (head.length > 0) parts.push(div('meaning-head', head));
 
-function renderTerm(term: Term): StructuredContentNode {
-  const parts: StructuredContentNode[] = [span('term-jp', renderTexts([term.jp]))];
-  if (term.en !== undefined && term.en.length > 0) {
-    parts.push(span('term-en', renderTexts(term.en)));
+  if (meaning.contents.length > 0) {
+    const inner = renderMixedContents(meaning.contents);
+    if (meaning.index !== undefined) {
+      parts.push(div('meaning-body', inner));
+    } else {
+      parts.push(...inner);
+    }
   }
-  if (term.contents !== null) parts.push(...renderMixedContents(term.contents));
-  return li('term', parts);
+  return div('meaning', parts);
 }
 
 /**
- * Render a mixed contents list, grouping contiguous Meanings / Terms /
- * Examples into their semantic lists while preserving document order.
+ * Render a mixed contents list, preserving document order and grouping
+ * contiguous examples / terms into their semantic lists.
  */
 function renderMixedContents(
   contents: readonly (Meaning | Example | Term)[],
 ): StructuredContentNode[] {
   const out: StructuredContentNode[] = [];
-  let meanings: Meaning[] = [];
-  let terms: Term[] = [];
   let examples: Example[] = [];
+  let terms: Term[] = [];
 
-  const flushMeanings = (): void => {
-    if (meanings.length === 0) return;
-    out.push(ol('meanings', meanings.map((m) => li('meaning', renderMeaningBody(m)))));
-    meanings = [];
+  const flushExamples = (): void => {
+    if (examples.length === 0) return;
+    out.push(renderExamples(examples));
+    examples = [];
   };
   const flushTerms = (): void => {
     if (terms.length === 0) return;
-    out.push(ul('terms', terms.map(renderTerm)));
+    out.push(renderTerms(terms));
     terms = [];
-  };
-  const flushExamples = (): void => {
-    if (examples.length === 0) return;
-    out.push(ul('examples', examples.map(renderExample)));
-    examples = [];
-  };
-  const flushAll = (): void => {
-    flushMeanings();
-    flushTerms();
-    flushExamples();
   };
 
   for (const node of contents) {
     if (isMeaningNode(node)) {
-      flushTerms();
       flushExamples();
-      meanings.push(node);
+      flushTerms();
+      out.push(renderMeaning(node));
     } else if (isTermNode(node)) {
-      flushMeanings();
       flushExamples();
       terms.push(node);
     } else if (isExampleNode(node)) {
-      flushMeanings();
       flushTerms();
       examples.push(node);
     } else {
       throw new Error(`Unknown SPJE3 content node: ${JSON.stringify(node)}`);
     }
   }
-  flushAll();
+  flushExamples();
+  flushTerms();
   return out;
+}
+
+function renderSense(sense: Sense): StructuredContentNode {
+  const head: StructuredContentNode[] = [span('numeral', sense.numeral)];
+  const definition = renderDefinition(sense.definition);
+  if (definition !== null) head.push(definition);
+
+  const parts: StructuredContentNode[] = [div('sense-head', head)];
+  if (sense.contents.length > 0) {
+    parts.push(div('sense-body', renderMixedContents(sense.contents)));
+  }
+  return div('sense', parts);
 }
 
 function isSenseSection(section: Section): section is Sense {
@@ -171,30 +198,17 @@ function isMeaningSection(section: Section): section is Meaning {
 }
 
 function renderSection(section: Section): StructuredContentNode {
-  const parts: StructuredContentNode[] = [];
-  let contents: readonly (Meaning | Example | Term)[] = [];
-
-  if (isSenseSection(section)) {
-    parts.push(div('section-head', span('numeral', section.numeral)));
-    if (section.contents.length > 0) contents = section.contents;
-  } else if (isMeaningSection(section)) {
-    if (section.index !== undefined) {
-      parts.push(div('section-head', span('index', String(section.index))));
-    }
-    if (section.contents.length > 0) contents = section.contents;
-  }
-
+  if (isSenseSection(section)) return renderSense(section);
+  if (isMeaningSection(section)) return renderMeaning(section);
   const definition = renderDefinition(section.definition);
-  if (definition !== null) parts.push(definition);
-
-  if (contents.length > 0) parts.push(...renderMixedContents(contents));
-  return div('section', parts);
+  const parts: StructuredContentNode[] = definition === null ? [] : [definition];
+  return div('meaning', parts);
 }
 
 /** Entry → top-level structured-content node. */
 export function entryToStructuredContent(entry: Entry): StructuredContentNode {
   return div(
     'entry',
-    div('sections', entry.contents.map(renderSection)),
+    div('blocks', entry.contents.map(renderSection)),
   );
 }

@@ -120,3 +120,21 @@ goldens and build validation use `serialiseEntryValue`
 **Why:** `JSON.stringify` cannot serialise cyclic parents; strict Zod enforces
 the v1 schema on output without editing the gold file.
 **Source:** v1 `corpus/serializeEntry.ts`; Constitution Art. 2.
+
+## D-012 — 2026-12-18 — Hierarchy-first renderer; no vertical rail
+
+**Decision:** Replace jawikt's flat POS-section renderer with a hierarchy-first
+SPJE3 tree in one article card: `entry > blocks > sense (I/II header strip with
+hairline) > sense-body > meaning (1–5 badge) > meaning-body > examples (JP then
+EN)`. Top-level unnumbered `Meaning`s render as plain `meaning` blocks. The
+vertical rail on `sense-body` and its extra `margin-left`/`padding-left` indent
+are **removed** — the I/II header strip already groups its contents, so nested
+content stays flush-left (`docs/style-board/hierarchy-draft.html` after human
+review). Example alignment under indexed meanings (`meaning-body`,
+`margin-left: 1.42em`) is kept.
+**Why:** human feedback: "ok this is awesome, mostly perfect ... keep original
+style just drop the rail. its already in the i/ii section dont need this extra
+indenting." Keeps jawikt's green/compact material language while recreating
+SPJE3's rigid I/II → 1–5 → examples organization.
+**Source:** human review of `docs/style-board/hierarchy-draft*.html`
+(2026-12-18).
