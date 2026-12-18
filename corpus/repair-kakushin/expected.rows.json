@@ -16,26 +16,34 @@
           "content": {
             "tag": "div",
             "data": {
-              "sp": "sections"
+              "sp": "blocks"
             },
             "content": [
               {
                 "tag": "div",
                 "data": {
-                  "sp": "section"
+                  "sp": "meaning"
                 },
                 "content": [
                   {
                     "tag": "div",
                     "data": {
-                      "sp": "definition"
+                      "sp": "meaning-head"
                     },
                     "content": [
-                      "the core; the heart; the point"
+                      {
+                        "tag": "div",
+                        "data": {
+                          "sp": "definition"
+                        },
+                        "content": [
+                          "the core; the heart; the point"
+                        ]
+                      }
                     ]
                   },
                   {
-                    "tag": "ul",
+                    "tag": "ol",
                     "data": {
                       "sp": "examples"
                     },

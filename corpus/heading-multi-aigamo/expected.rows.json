@@ -16,22 +16,30 @@
           "content": {
             "tag": "div",
             "data": {
-              "sp": "sections"
+              "sp": "blocks"
             },
             "content": [
               {
                 "tag": "div",
                 "data": {
-                  "sp": "section"
+                  "sp": "meaning"
                 },
                 "content": [
                   {
                     "tag": "div",
                     "data": {
-                      "sp": "definition"
+                      "sp": "meaning-head"
                     },
                     "content": [
-                      "〔鳥〕a crossbreed between the mallard and the domestic duck; 〔肉〕duck, duck meat"
+                      {
+                        "tag": "div",
+                        "data": {
+                          "sp": "definition"
+                        },
+                        "content": [
+                          "〔鳥〕a crossbreed between the mallard and the domestic duck; 〔肉〕duck, duck meat"
+                        ]
+                      }
                     ]
                   }
                 ]
@@ -61,22 +69,30 @@
           "content": {
             "tag": "div",
             "data": {
-              "sp": "sections"
+              "sp": "blocks"
             },
             "content": [
               {
                 "tag": "div",
                 "data": {
-                  "sp": "section"
+                  "sp": "meaning"
                 },
                 "content": [
                   {
                     "tag": "div",
                     "data": {
-                      "sp": "definition"
+                      "sp": "meaning-head"
                     },
                     "content": [
-                      "〔鳥〕a crossbreed between the mallard and the domestic duck; 〔肉〕duck, duck meat"
+                      {
+                        "tag": "div",
+                        "data": {
+                          "sp": "definition"
+                        },
+                        "content": [
+                          "〔鳥〕a crossbreed between the mallard and the domestic duck; 〔肉〕duck, duck meat"
+                        ]
+                      }
                     ]
                   }
                 ]
