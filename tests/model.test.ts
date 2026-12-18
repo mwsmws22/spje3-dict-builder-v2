@@ -13,7 +13,7 @@ const meaning: Meaning = {
   definition: [{ text: '混血児' }],
   contents: [
     {
-      jp: { text: '例' },
+      jp: [{ text: '例' }],
       en: [{ text: 'example', style: 'italic' }],
       parent: sense,
     },

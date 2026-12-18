@@ -150,3 +150,37 @@ stands unchanged.
 **Why:** human feedback after seeing the no-rail build: "actually i like the
 rail version from before better, go back to that."
 **Source:** human review 2026-12-18.
+
+## D-014 — 2026-12-18 — Widen `Example.jp` to `Text[]` to preserve inline ruby
+
+**Decision:** Change the gold `Example` model from `jp: Text` to `jp: Text[]`
+(and its Zod mirror `ExampleSchema`). `Term.jp` stays `Text`. Plain example JP
+without ruby still collapses to `[Text]`; examples containing inline ruby keep
+their `Text[]` runs (ruby/style/link preserved). The renderer emits all JP runs
+into `ex-jp`, renders styled ruby as style span around `<ruby>`, and links wrap
+ruby/style content without `data`.
+**Why:** human verdict B after reviewing `docs/style-board/ruby-example-ab-draft.html`:
+"A vs B ... B". Official fix of the 1,042 `EXAMPLE_UNEXPECTED` cascade (251 old
++ 791 newly reachable after the ruby parser fix) without dropping example
+furigana.
+**Source:** human review 2026-12-18 (ISS-001 / FEAT-003).
+
+## D-015 — 2026-12-18 — Rebaseline budgets after RUBY/EXAMPLE coverage expansion
+
+**Decision:** Lower hard budgets `RUBY_UNEXPECTED` 798→0 and
+`EXAMPLE_UNEXPECTED` 251→0. Rebaseline the remaining budgets to the measured
+full build after those 1,049 previously quarantined chunks now parse:
+`CONTENT_UNEXPECTED` 343→345, `ANCHOR_UNEXPECTED` 130→136,
+`NO_REF_RULES` 40,219→41,047, `NO_REF_READING` 3,178→3,222 (all other budgets
+unchanged). Full build: 49,156 entries (was 48,047), quarantine 481 (was
+1,522), warnings 44,299 (was 43,427).
+**Why:** the old caps were measured on the pre-fix entry set, when the 1,049
+ruby/example failures stopped entries before later content; the old counts were
+not wrong for that narrower coverage, but an absolute cap cannot remain after
+coverage grows by 1,109 entries. The +2 CONTENT / +6 ANCHOR are 8 latent defects
+that were previously unreachable behind ruby/example quarantine (samples:
+ひょうほん, リンパ; き, こころ, じょうじる, て, め, われ), recorded as the next
+parser-fix target. Soft warning rates actually declined: `NO_REF_RULES`
+83.71%→83.50%, `NO_REF_READING` 6.61%→6.55%. Human verdict B (D-014) approved
+the coverage change.
+**Source:** full build / verify measurements 2026-12-18.

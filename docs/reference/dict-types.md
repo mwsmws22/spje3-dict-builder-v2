@@ -1,7 +1,8 @@
 # Gold domain model — `src/model/dictTypes.ts`
 
-Copied verbatim from `~/git/spje3-dict-builder/spje3-dict-builder/parser/dictTypes.ts`
-(gold, human-reviewed). Do not edit without review; `src/model/entry.zod.ts`
+Started from `~/git/spje3-dict-builder/spje3-dict-builder/parser/dictTypes.ts`
+(gold, human-reviewed); `Example.jp` widened from `Text` to `Text[]` for inline
+example ruby per D-014. Do not edit without review; `src/model/entry.zod.ts`
 mirrors the serialised (parent-free) view strictly.
 
 ```ts
@@ -18,7 +19,7 @@ type Term = Translation & { parent: Section } & (
   | { en: Text[]; contents: null }
   | { en?: Text[]; contents: (Example | Meaning)[] }
 );
-type Example = Translation & { parent: Section | Term; en: Text[] };
+type Example = { parent: Section | Term; jp: Text[]; en: Text[] }; // jp Text[] per D-014
 type Text = { text: string; style?: Style; link?: Heading; ruby?: string };
 ```
 

@@ -1,0 +1,14 @@
+{
+  "orth": "いいくるめる",
+  "covers": [
+    "R-TEXT-RUBY",
+    "R-EXAMPLE",
+    "R-HEADING-BR"
+  ],
+  "issues": [
+    "ISS-001"
+  ],
+  "features": [
+    "FEAT-003"
+  ]
+}

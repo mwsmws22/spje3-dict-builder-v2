@@ -4,7 +4,7 @@ import path from 'node:path';
 import { describe, it } from 'node:test';
 import { parseCorpusHtml } from '../src/source/load.js';
 import { serialiseEntryValue } from '../src/model/serialize.js';
-import type { Example, Meaning, Sense, Text } from '../src/model/dictTypes.js';
+import type { Example, Meaning, Section, Sense, Text } from '../src/model/dictTypes.js';
 
 function isSense(node: unknown): node is Sense {
   return typeof node === 'object' && node !== null && 'numeral' in node;
@@ -13,7 +13,16 @@ function isMeaning(node: unknown): node is Meaning {
   return typeof node === 'object' && node !== null && 'index' in node;
 }
 function isExample(node: unknown): node is Example {
-  return typeof node === 'object' && node !== null && 'jp' in node && 'en' in node;
+  return (
+    typeof node === 'object' &&
+    node !== null &&
+    'jp' in node &&
+    'en' in node &&
+    !('contents' in node)
+  );
+}
+function hasContents(node: Section | undefined): node is Sense | Meaning {
+  return node !== undefined && 'contents' in node;
 }
 
 const legacyDir = path.resolve(import.meta.dirname, '../corpus/legacy');
@@ -55,7 +64,7 @@ void describe('parse legacy fixtures', () => {
     assert.ok(second !== undefined && isSense(second) && second.numeral === 'II');
     const example = second.contents[0];
     assert.ok(example !== undefined && isExample(example));
-    assert.match(example.jp.text, /これは小説とエッセイ/);
+    assert.match(example.jp.map((t: Text) => t.text).join(''), /これは小説とエッセイ/);
     assert.equal(example.en.length > 0, true);
   });
 
@@ -99,6 +108,40 @@ void describe('parse legacy fixtures', () => {
     const summary = parseCorpusHtml('<idx:entry><idx:orth value="アーガイル"></idx:orth><h3>アーガイル</h3><blockquote>〔服地〕argyle</blockquote></idx:entry>');
     assert.equal(summary.entries.length, 0);
     assert.equal(summary.appendixStopped, true);
+  });
+
+  void it('preserves whitespace after ruby and bold headword ruby', () => {
+    const summary = parseCorpusHtml(`
+      <idx:entry><idx:orth value="あいこく"></idx:orth><h3>あいこく&nbsp;<br>愛国</h3>
+        <blockquote>である<blockquote>• 愛国心を披瀝(<span><font size="-3">ひれき</font></span>)する｜express <i>patriotic sentiments</i></blockquote></blockquote>
+      </idx:entry>`);
+    assert.equal(summary.quarantine.length, 0);
+    const entry = summary.entries[0];
+    assert.ok(entry !== undefined);
+    const node = entry.contents[0];
+    assert.ok(hasContents(node));
+    const example = node.contents[0];
+    assert.ok(isExample(example));
+    assert.equal(example.jp.some((t: Text) => t.ruby === 'ひれき'), true);
+  });
+
+  void it('preserves bold ruby on subentry headwords and multiple example rubies', () => {
+    const summary = parseCorpusHtml(`
+      <idx:entry><idx:orth value="あじつけ"></idx:orth><h3>あじつけ&nbsp;<br>味付け</h3>
+        <blockquote>である<blockquote><b>味付け海苔</b>(<span><font size="-3">のり</font></span>)｜seasoned laver</blockquote><blockquote>• 鷺(<span><font size="-3">さぎ</font></span>)を烏(<span><font size="-3">からす</font></span>)と言いくるめる｜<i>talk</i> black <i>into</i> white</blockquote></blockquote>
+      </idx:entry>`);
+    assert.equal(summary.quarantine.length, 0);
+    const entry = summary.entries[0];
+    assert.ok(entry !== undefined);
+    const node = entry.contents[0];
+    assert.ok(hasContents(node));
+    const examples = node.contents.filter(isExample);
+    const first = examples[0];
+    assert.ok(isExample(first));
+    assert.equal(first.jp.some((t: Text) => t.ruby === 'のり' && t.style === 'bold'), true);
+    const second = examples[1];
+    assert.ok(isExample(second));
+    assert.deepEqual(second.jp.filter((t: Text) => t.ruby !== undefined).map((t: Text) => t.ruby), ['さぎ', 'からす']);
   });
 
   void it('serialises to a parent-free JSON array', () => {

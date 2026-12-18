@@ -1,0 +1,15 @@
+{
+  "orth": "あいこく",
+  "covers": [
+    "R-TEXT-RUBY",
+    "R-TEXT-STYLE",
+    "R-EXAMPLE",
+    "R-MEANING-PLAIN"
+  ],
+  "issues": [
+    "ISS-001"
+  ],
+  "features": [
+    "FEAT-003"
+  ]
+}
